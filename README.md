@@ -37,6 +37,12 @@ Once TabTakt is available in the Chrome Web Store, install it from its official 
 
 To update an existing unpacked installation, replace its extension files with the new files, keeping the installation folder unchanged, then reload the extension in the browser's extension manager. Do not uninstall it if you want to retain its local settings and saved tabs.
 
+## What's new in version 1.0.2
+
+- Added complete third-party license notices.
+- Included corresponding Public Suffix List source data.
+- No functional changes or additional browser permissions.
+
 ## What's new in version 1.0.1
 
 - Removed the external metadata proxy used when manually adding a URL to saved tabs.
@@ -76,3 +82,6 @@ TabTakt is distributed under the MIT License and is based on [TabTabTab](https:/
 - TabTakt modifications: (c) 2026 FreePDF64 (FreePDF64@outlook.com).
 
 The original MIT copyright and license notices are preserved. See the [LICENSE](LICENSE) file for the full license text.
+
+Third-party components are subject to their respective licenses.
+See [Third-party licenses](THIRD_PARTY_LICENSES.txt) for details.
