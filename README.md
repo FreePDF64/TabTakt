@@ -73,6 +73,6 @@ Bug reports, feature requests and suggestions are welcome through the [GitHub is
 TabTakt is distributed under the MIT License and is based on [TabTabTab](https://github.com/okaryo/TabTabTab) version 2.38.6, originally developed by okaryo.
 
 - Original copyright: (c) 2023 okaryo.
-- TabTakt modifications: (c) 2026 FreePDF64.
+- TabTakt modifications: (c) 2026 FreePDF64 (FreePDF64@outlook.com).
 
 The original MIT copyright and license notices are preserved. See the [LICENSE](LICENSE) file for the full license text.
