@@ -65,3 +65,7 @@ npm test
 npm run locale-lint
 npm run build
 ```
+
+## Disclaimer
+
+The author accepts no liability for any errors or damages arising directly or indirectly from the use of this software.
