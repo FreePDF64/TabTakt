@@ -30,7 +30,7 @@ See [TAB_BADGE.md](TAB_BADGE.md) for installation, updating, and verification in
 
 TabTakt uses the browser's local session list to display and restore recently closed tabs and windows. It does not create an additional browsing history or read sessions from other devices. The `sessions` permission is required for this feature. Saved tabs and settings stay in local browser storage. There is no developer-operated data collection server or analytics service. The browser may load website favicons from their respective hosts.
 
-See [TabTakt-PRIVACY.md](TabTakt-PRIVACY.md) for details.
+See [PRIVACY.md](PRIVACY.md) for details.
 
 ## Source and attribution
 
