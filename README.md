@@ -10,7 +10,7 @@ Manage tabs and windows across your Chromium browser with a live tab counter, pe
 - The previous recently used tabs list has been removed.
 - Open the [TabTakt project page](https://github.com/FreePDF64/TabTakt) from the extension menu.
 
-See [CHANGELOG.md](CHANGELOG.md) for the release notes.
+See [Release page](https://github.com/FreePDF64/TabTakt/releases) for the release notes.
 
 ## Install / update
 
