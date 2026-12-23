@@ -8,7 +8,7 @@ Manage tabs and windows across your Chromium browser with a live tab counter, pe
 
 **Current version: 1.0.3**
 
-- [Download TabTakt 1.0.3 (ZIP, including source code and ready-to-load extension)](https://github.com/FreePDF64/TabTakt/releases/download/1.0.3/TabTakt-1.0.3-Quellcode.zip)
+- Coming soon to the Chrome Web Store...
 - [Release notes and previous versions](https://github.com/FreePDF64/TabTakt/releases)
 
 ## What's new in 1.0.3
