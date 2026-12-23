@@ -1,6 +1,6 @@
 # TabTakt – Tab & Window Manager
 
-<img src="dist/tabtakt-banner.png" alt="TabTakt icon" width="128" height="128">
+<img src="dist/TabTakt-Banner.png" alt="TabTakt icon" width="128" height="128">
 
 Manage tabs and windows across your Chromium browser with a live tab counter, per-window tooltip, customizable badge colors and multilingual settings.
 
