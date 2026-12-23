@@ -1,5 +1,7 @@
 # TabTakt – Tab & Window Manager
 
+![TabTakt – Tab & Window Manager with live tab counter](TabTakt-Banner.png)
+
 TabTakt is a free, open-source extension for Google Chrome and compatible Chromium-based browsers. It helps you keep track of open tabs, organize browser windows and tab groups, and save browsing sessions for later.
 
 The toolbar icon displays a live counter of all open tabs across your browser windows, so you can see how many tabs are open without opening the extension.
