@@ -1,8 +1,5 @@
 TABTAKT — THIRD-PARTY LICENSES AND NOTICES
 =========================================
-TabTakt 1.0.2
-Last reviewed: 2026-12-23
-
 TabTakt is based on TabTabTab 2.38.6. The original project's MIT license and
 copyright notice are retained in the separate LICENSE file. This document
 contains the notices for additional third-party material in the production
