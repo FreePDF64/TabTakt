@@ -87,7 +87,7 @@ TabTakt is designed to work locally in your browser.
 
 The browser may load website favicons from their respective hosts.
 
-For details about the data processed and the permissions used, see the [English privacy policy](PRIVACY.md) or the [German and English privacy policy](TabTakt-PRIVACY.md).
+For details about the data processed and the permissions used, see the [English privacy policy](PRIVACY.md).
 
 ---
 
