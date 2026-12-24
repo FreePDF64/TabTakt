@@ -6,17 +6,13 @@ Manage tabs and windows across your Chromium browser with a live tab counter, pe
 
 ## Download
 
-**Current version: 1.0.3**
+**Current version: 1.0.4**
 
 - Coming soon to the Chrome Web Store...
-- [Release notes and previous versions](https://github.com/FreePDF64/TabTakt/releases)
 
-## What's new in 1.0.3
+## What's new 
 
-- View recently closed tabs and windows in tab search or via the history icon and restore them with a click.
-- The previous list of recently used tabs has been removed.
-- Open the TabTakt project page from the extension menu.
-- Restoration uses the browser's native session list without additional history storage.
+- See - [Release notes and previous versions](https://github.com/FreePDF64/TabTakt/releases)
 
 ## Install / update
 
