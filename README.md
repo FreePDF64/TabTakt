@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="TabTakt-Banner.png" alt="TabTakt logo" width="640">
+<img src="dist/tabtakt_128.png" alt="TabTakt logo" width="112" height="112">
 
 # TabTakt – Tab & Window Manager
 
@@ -8,7 +8,7 @@
 
 Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open.
 
-**Version 1.0.6** · **Chrome / Chromium** · [**MIT License**](LICENSE).**
+**Version 1.0.6** · **Chrome / Chromium** · [**MIT License**](LICENSE)
 
 [Features](#features) · [What's new](#whats-new-in-106) · [How to use](#getting-started) · [Privacy](#privacy)
 
@@ -88,6 +88,7 @@ TabTakt is designed to work locally in your browser.
 The browser may load website favicons from their respective hosts.
 
 For details about the data processed and the permissions used, see the [English privacy policy](PRIVACY.md) or the [German and English privacy policy](TabTakt-PRIVACY.md).
+
 ---
 
 ## 🛠️ For developers
