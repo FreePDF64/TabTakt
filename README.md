@@ -57,6 +57,10 @@ The ready-to-load Chromium extension is built into the `dist` folder.
 
 </details>
 
+## Disclaimer
+
+TabTakt is provided “as is”, without warranty of any kind. The author accepts no liability for damages arising from its use, to the extent permitted by applicable law.
+
 ---
 
 **Less clutter. More control. Better productivity.**
