@@ -1,8 +1,5 @@
 # TabTakt – Privacy Policy
 
-**Last updated:** December 24, 2026  
-**Applies from:** TabTakt 1.0.5
-
 ### 1. Controller and contact
 
 Michael Tesch, FreePDF64@outlook.com
