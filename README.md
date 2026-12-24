@@ -4,27 +4,11 @@
 
 Manage tabs and windows across your Chromium browser with a live tab counter, customizable badge colors and multilingual settings.
 
-## What's new in 1.0.5
+## Latest improvements
 
-- Search Chrome bookmarks by title or URL, including nested folders, directly from the existing search field in the popup and side panel.
-- Bookmark results have their own section, icon and folder path. Opening a result activates an already open tab with the same URL or creates a new tab.
-- Bookmark search is local and read-only; results are loaded only when searching.
-- Localized tooltips explain the five main toolbar buttons in the popup and side panel after a one-second hover delay.
+TabTakt 1.0.5 includes local bookmark search, restoration of recently closed tabs and windows, automatic scrolling to the active tab when opening the popup, and localized tooltips for the five main toolbar buttons with a one-second delay.
 
-## What's new in 1.0.4
-
-- The Chrome Web Store package title is now TabTakt – Tab & Window Manager, with an updated localized summary.
-- The short name and toolbar tooltip remain TabTakt.
-
-## What's new in 1.0.3
-
-- View recently closed tabs and windows in tab search or via the history icon and restore them with a click.
-- The previous recently used tabs list has been removed.
-- The toolbar tooltip now shows only TabTakt; the live tab counter remains unchanged.
-- The popup automatically reveals the currently active tab when opened.
-- Open the [TabTakt project page](https://github.com/FreePDF64/TabTakt) from the extension menu.
-
-See [CHANGELOG.md](CHANGELOG.md) for the release notes.
+See [CHANGELOG.md](CHANGELOG.md) for the full release history.
 
 ## Install / update
 
@@ -44,7 +28,7 @@ See [TAB_BADGE.md](TAB_BADGE.md) for installation, updating, and verification in
 
 TabTakt uses the browser's local session list to display and restore recently closed tabs and windows. It does not create an additional browsing history or read sessions from other devices. The `sessions` permission is required for this feature. The `bookmarks` permission is used only to search bookmark titles, URLs and folder paths locally. TabTakt does not modify bookmarks, create a persistent bookmark index or request external bookmark favicons. Saved tabs and settings stay in local browser storage. There is no developer-operated data collection server or analytics service. The browser may load website favicons from their respective hosts.
 
-See [PRIVACY.md](PRIVACY.md) for the public English privacy policy, or [TabTakt-PRIVACY.md](TabTakt-PRIVACY.md) for German and English.
+See [PRIVACY.md](PRIVACY.md) for the privacy policy.
 
 ## Source and attribution
 
