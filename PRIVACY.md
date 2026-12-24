@@ -1,7 +1,7 @@
 # TabTakt – Privacy Policy
 
 **Last updated:** December 24, 2026  
-**Applies from:** TabTakt 1.0.4
+**Applies from:** TabTakt 1.0.5
 
 ### 1. Controller and contact
 
@@ -18,6 +18,7 @@ To provide these features, the extension processes:
 - tab, window and group information, such as identifiers, group names, colors and status;
 - last tab activity timestamps for display and optional automatic tab cleanup;
 - URLs, page titles and closing timestamps of recently closed tabs and windows from the local browser session list, for display and restoration;
+- names, URLs and folder paths of browser bookmarks for local search;
 - preferences selected by the user, such as tab counter colors;
 - a screenshot of the visible area of the active tab only when requested by the user. It is downloaded locally as a PNG file.
 
@@ -29,6 +30,8 @@ Preferences, saved windows, tab groups and the associated tab data are kept in t
 
 The recently closed list is read from the browser session list only while displayed and held in the view’s memory. TabTakt does not create its own history copy or access sessions from other devices. Retention and deletion of these records are controlled by the browser.
 
+Bookmarks are read only while searching and processed in the view’s memory. TabTakt does not create a persistent bookmark index, modify or delete bookmarks, or store search terms.
+
 Users can delete saved tabs, groups and windows in the extension. Session data is cleared when the browser session ends, and obsolete activity records are cleaned up when tabs close. Uninstalling the extension removes its browser storage. Downloaded PNG files remain in the selected download directory until deleted by the user.
 
 ### 4. Network access and sharing
@@ -38,6 +41,8 @@ TabTakt does not operate a server for user data and includes no analytics, track
 When a URL is manually added to a saved window or group, it is processed locally. No external service is contacted to retrieve page titles or favicons; the user can enter the title directly.
 
 For existing tabs, the HTTP(S) favicon URLs provided by the browser may be requested directly to display website icons. The respective website or icon host may receive ordinary image-request connection information, such as the IP address and requested icon URL. TabTakt requests these images without a referrer and does not send complete tab lists to those servers. The website and icon providers involved depend on the user's tabs.
+
+Bookmark search does not transmit data or request external bookmark favicons. Clicking a result opens the website normally or activates an existing tab.
 
 When users open or restore tabs, their browser loads those websites normally. The Project page menu item opens the TabTakt project page on GitHub in a new tab only when clicked; no tab list is transmitted to GitHub. The privacy policies of those websites and the browser apply to their respective processing.
 
@@ -53,6 +58,7 @@ When users open or restore tabs, their browser loads those websites normally. Th
 | `contextMenus` | Provide tab management context menu commands |
 | `sidePanel` | Display the tab manager in the browser side panel |
 | `sessions` | Display and restore recently closed tabs and windows |
+| `bookmarks` | Read-only local bookmark search in the search view |
 
 ### 6. Legal bases and rights
 

@@ -1,85 +1,61 @@
-<div align="center">
-
 # TabTakt – Tab & Window Manager
 
-![TabTakt](TabTakt-Banner.png)
+<img src="dist/tabtakt_128.png" alt="TabTakt icon" width="128" height="128">
 
-**Less tab clutter. More overview. Stay in control.**
+Manage tabs and windows across your Chromium browser with a live tab counter, customizable badge colors and multilingual settings.
 
-A convenient browser extension for finding, organizing and restoring your tabs and windows in one place.
+## What's new in 1.0.5
 
-![Chrome](https://img.shields.io/badge/Browser-Chrome-4285F4?logo=googlechrome&logoColor=white)
-[![Release](https://img.shields.io/github/v/release/FreePDF64/TabTakt)](https://github.com/FreePDF64/TabTakt/releases)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Privacy](https://img.shields.io/badge/Privacy-Local%20storage-blue)](PRIVACY.md)
+- Search Chrome bookmarks by title or URL, including nested folders, directly from the existing search field in the popup and side panel.
+- Bookmark results have their own section, icon and folder path. Opening a result activates an already open tab with the same URL or creates a new tab.
+- Bookmark search is local and read-only; results are loaded only when searching.
 
-**Coming soon to the Chrome Web Store!**
+## What's new in 1.0.4
 
-**[What's new](https://github.com/FreePDF64/TabTakt/releases) · [Privacy](PRIVACY.md)**
+- The Chrome Web Store package title is now TabTakt – Tab & Window Manager, with an updated localized summary.
+- The short name and toolbar tooltip remain TabTakt.
 
-</div>
+## What's new in 1.0.3
 
----
+- View recently closed tabs and windows in tab search or via the history icon and restore them with a click.
+- The previous recently used tabs list has been removed.
+- The toolbar tooltip now shows only TabTakt; the live tab counter remains unchanged.
+- The popup automatically reveals the currently active tab when opened.
+- Open the [TabTakt project page](https://github.com/FreePDF64/TabTakt) from the extension menu.
 
-## Why TabTakt?
+See [CHANGELOG.md](CHANGELOG.md) for the release notes.
 
-Too many open tabs? Looking for a website you opened earlier? Accidentally closed an important tab?
+## Install / update
 
-TabTakt helps you keep track of your browsing, whether you have just a few tabs or several windows full of them. Find the page you need, organize related tabs and keep useful websites for later — without having to search through every browser window manually.
+See [TAB_BADGE.md](TAB_BADGE.md) for installation, updating, and verification instructions. The ready-to-load Chromium extension is in the `dist` folder. To update an existing unpacked installation without losing its settings, copy the new contents of `dist` into the existing extension directory and reload it; do not remove the extension.
 
-## ✨ Features at a glance
+## Features
 
-| Feature | What it does for you |
-| :--- | :--- |
-| 🔢 **Live tab counter** | See how many tabs are open across your browser windows directly on the toolbar icon. |
-| 🔍 **Quick tab search** | Find the tab you need without clicking through dozens of open pages. |
-| 🪟 **Window management** | Keep track of tabs across multiple browser windows. |
-| 📂 **Tab organization** | Group and rearrange tabs to keep related websites together. |
-| 💾 **Saved tabs and sessions** | Keep useful websites and tab collections for later. |
-| 🕘 **Recently closed tabs** | Restore accidentally closed tabs and windows using the browser's own session list. |
-| ➕ **Add websites manually** | Add URLs to your saved tabs without external metadata lookups. |
-| 🎨 **Customizable appearance** | Choose the background and text colors of the toolbar counter. |
-| 🌐 **Multiple languages** | Use TabTakt in your preferred supported language. |
+- Live total tab count across available browser windows.
+- Compact toolbar tooltip showing only the extension name.
+- Configurable badge background and text colors.
+- Tab and bookmark search, grouping, rearranging and session management.
+- Recently closed tabs and windows, restored directly through the browser; available in search and via the history icon.
+- Multilingual interface and the existing TabTabTab management features.
+- Manual addition of URLs to saved tabs without external metadata lookups.
 
-## 🚀 Chrome Web Store
+## Privacy
 
-TabTakt will soon be available in the Chrome Web Store. The official store link will be added here as soon as the extension is published.
+TabTakt uses the browser's local session list to display and restore recently closed tabs and windows. It does not create an additional browsing history or read sessions from other devices. The `sessions` permission is required for this feature. The `bookmarks` permission is used only to search bookmark titles, URLs and folder paths locally. TabTakt does not modify bookmarks, create a persistent bookmark index or request external bookmark favicons. Saved tabs and settings stay in local browser storage. There is no developer-operated data collection server or analytics service. The browser may load website favicons from their respective hosts.
 
-## 🔒 Your browsing stays yours
+See [PRIVACY.md](PRIVACY.md) for the public English privacy policy, or [TabTakt-PRIVACY.md](TabTakt-PRIVACY.md) for German and English.
 
-TabTakt is designed to work without a developer-operated data collection server or analytics service.
+## Source and attribution
 
-- Saved tabs and settings are stored locally in your browser.
-- Recently closed tabs and windows are retrieved from the browser's own session list.
-- TabTakt does not create an additional browsing history or read sessions from other devices.
-- Manually added URLs do not trigger external metadata lookups.
+TabTakt is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabTab) by okaryo, distributed under the MIT license. The original copyright and the additional 2026 FreePDF64 copyright notice are retained in [LICENSE](LICENSE), also included in the distributable extension. The previous project's README, links and documentation are preserved in [README.upstream.md](README.upstream.md) for attribution and reference; its store listing and metrics refer to TabTabTab, not TabTakt. The new icon design source is [docs/TabTakt-icon.svg](docs/TabTakt-icon.svg).
 
-Website favicons may be loaded by the browser from their respective hosts.
+The source repository includes a ready-to-load unpacked build in `dist`. TabTakt will soon be available in the Chrome Web Store. For project information, see the [TabTakt project page](https://github.com/FreePDF64/TabTakt).
 
-Read the full [Privacy Policy](PRIVACY.md) for details.
+## Third-party licenses
 
-## 📦 Releases and updates
+See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for the full notices for all bundled third-party components. Corresponding Public Suffix List data source files are provided in [third-party-sources](third-party-sources/). The original MIT project license is unchanged.
 
-Visit the [Releases page](https://github.com/FreePDF64/TabTakt/releases) for release notes, previous versions and source code.
-
-## 💬 Feedback and support
-
-Found a problem or have an idea for improving TabTakt? Visit the [GitHub Issues page](https://github.com/FreePDF64/TabTakt/issues).
-
----
-
-## Open source and credits
-
-TabTakt is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabTab) by okaryo and is distributed under the MIT license.
-
-The original copyright and the additional 2026 FreePDF64 copyright notice are retained in [LICENSE](LICENSE), which is also included in the distributable extension.
-
-See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for bundled third-party license notices. Corresponding Public Suffix List data source files are provided in [third-party-sources](third-party-sources/).
-
-<details>
-<summary><strong>Build from source and run tests</strong></summary>
-
-Download and extract the source ZIP from the [Releases page](https://github.com/FreePDF64/TabTakt/releases). Open a terminal in the project directory containing `package.json` and run:
+## Build and tests
 
 ```sh
 npm ci
@@ -88,19 +64,3 @@ npm test
 npm run locale-lint
 npm run build
 ```
-
-</details>
-
-## Disclaimer
-
-The author accepts no liability for any errors or damages arising directly or indirectly from the use of this software.
-
----
-
-<div align="center">
-
-**TabTakt · A project by FreePDF64**
-
-[Project page](https://github.com/FreePDF64/TabTakt) · [Release notes](https://github.com/FreePDF64/TabTakt/releases) · [License](LICENSE)
-
-</div>
