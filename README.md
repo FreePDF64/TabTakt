@@ -8,7 +8,7 @@
 
 Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open.
 
-**Version 1.0.6** · **Chrome / Chromium** · [**MIT License**](LICENSE)
+**Version 1.0.6** · **Chrome / Chromium** · [**MIT License**](LICENSE).**
 
 [Features](#features) · [What's new](#whats-new-in-106) · [How to use](#getting-started) · [Privacy](#privacy)
 
