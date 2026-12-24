@@ -1,7 +1,7 @@
 # TabTakt – Privacy Policy
 
-**Last updated:** December 23, 2026  
-**Applies from:** TabTakt 1.0.3
+**Last updated:** December 24, 2026  
+**Applies from:** TabTakt 1.0.4
 
 ### 1. Controller and contact
 
