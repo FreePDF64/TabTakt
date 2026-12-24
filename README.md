@@ -37,14 +37,17 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 
 ## What's new in 1.0.6
 
-**Make TabTakt easier to read.**
+**Your tabs. Your preferred text size.**
 
-- Adjust the interface font size from **10 to 20 px**.
-- See text size changes immediately without restarting the extension.
-- Your chosen size is saved locally and shared across the popup, dashboard and side panel.
-- Existing icon sizes remain unchanged.
-- Font size controls are available in English and German.
-- No new browser permissions are required.
+Enjoy a more comfortable and personalized browsing experience with adjustable interface text sizes.
+
+- Customize the font size from **10 to 20 px**.
+- Adjust text size instantly using **Ctrl + mouse wheel**.
+- Restore the default font size with **Ctrl + 0**.
+- See changes immediately without restarting TabTakt.
+- Your preferred font size is automatically saved and applied across the popup, dashboard and side panel.
+- Icons retain their original size for a consistent appearance.
+- No additional browser permissions are required.
 
 | Shortcut | Action |
 | :--- | :--- |
