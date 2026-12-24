@@ -8,7 +8,7 @@ Manage tabs and windows across your Chromium browser with a live tab counter, cu
 
 TabTakt 1.0.5 includes local bookmark search, restoration of recently closed tabs and windows, automatic scrolling to the active tab when opening the popup, and localized tooltips for the five main toolbar buttons with a one-second delay.
 
-See [CHANGELOG.md](CHANGELOG.md) for the full release history.
+See the [GitHub Releases page](https://github.com/FreePDF64/TabTakt/releases) for the latest changelog and release history.
 
 ## Install / update
 
