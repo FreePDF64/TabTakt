@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="TabTakt-Banner.png" alt="TabTakt logo" width="640>
+<img src="TabTakt-Banner.png" alt="TabTakt logo" width="640">
 
 # TabTakt – Tab & Window Manager
 
