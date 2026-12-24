@@ -1,70 +1,104 @@
+<div align="center">
+
+<img src="dist/tabtakt_128.png" alt="TabTakt logo" width="112" height="112">
+
 # TabTakt – Tab & Window Manager
 
-<img src="dist/tabtakt_128.png" alt="TabTakt icon" width="128" height="128">
+**Less searching. More control over your browser tabs.**
 
-Manage tabs and windows across your Chromium browser with a live tab counter, customizable badge colors and multilingual settings.
+Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open.
 
-## What's new in 1.0.6
+**Version 1.0.6** · **Chrome / Chromium** · [**MIT License**](LICENSE)
 
-- Choose a font size from **10 to 20 px** in the popup settings or via the font size button in the dashboard.
-- Use **Ctrl + mouse wheel** to resize text immediately and **Ctrl + 0** to restore the default size.
-- Changes are saved locally and shared across the popup, dashboard and side panel. Icon sizes remain unchanged.
-- The font size controls are available in German and English. No additional browser permissions are required.
+[Features](#features) · [What's new](#whats-new-in-106) · [How to use](#getting-started) · [Privacy](#privacy)
 
-## What's new in 1.0.5
+</div>
 
-- Search Chrome bookmarks by title or URL, including nested folders, directly from the existing search field in the popup and side panel.
-- Bookmark results have their own section, icon and folder path. Opening a result activates an already open tab with the same URL or creates a new tab.
-- Bookmark search is local and read-only; results are loaded only when searching.
-- Localized tooltips explain the five main toolbar buttons in the popup and side panel after a one-second hover delay.
+---
 
-## What's new in 1.0.4
+## 🌐 Availability
 
-- The Chrome Web Store package title is now TabTakt – Tab & Window Manager, with an updated localized summary.
-- The short name and toolbar tooltip remain TabTakt.
-
-## What's new in 1.0.3
-
-- View recently closed tabs and windows in tab search or via the history icon and restore them with a click.
-- The previous recently used tabs list has been removed.
-- The toolbar tooltip now shows only TabTakt; the live tab counter remains unchanged.
-- The popup automatically reveals the currently active tab when opened.
-- Open the [TabTakt project page](https://github.com/FreePDF64/TabTakt) from the extension menu.
-
-See [CHANGELOG.md](CHANGELOG.md) for the release notes.
-
-## Install / update
-
-See [TAB_BADGE.md](TAB_BADGE.md) for installation, updating, and verification instructions. The ready-to-load Chromium extension is in the `dist` folder. To update an existing unpacked installation without losing its settings, copy the new contents of `dist` into the existing extension directory and reload it; do not remove the extension.
+> TabTakt will soon be available in the **Chrome Web Store**.
+>
+> The store link will be added here when the extension is published.
 
 ## Features
 
-- Live total tab count across available browser windows.
-- Compact toolbar tooltip showing only the extension name.
-- Configurable badge background and text colors.
-- Adjustable interface font size with keyboard and mouse shortcuts.
-- Tab and bookmark search, grouping, rearranging and session management.
-- Recently closed tabs and windows, restored directly through the browser; available in search and via the history icon.
-- Multilingual interface and the existing TabTabTab management features.
-- Manual addition of URLs to saved tabs without external metadata lookups.
+| Feature | What it does for you |
+| :--- | :--- |
+| 🔢 **Live tab counter** | Shows how many tabs are open across your browser windows directly on the toolbar. |
+| 🔍 **Find tabs & bookmarks** | Search by title or URL, including bookmarks in nested folders. Jump to an already open tab rather than opening it twice. |
+| 🗂️ **Organize your tabs** | Manage, group and rearrange tabs and windows from one convenient interface. |
+| 🕒 **Recently closed** | Quickly find and restore tabs or windows you closed, using the browser's own session history. |
+| 💾 **Save & restore** | Save tabs, groups and windows so you can return to them later. Manually add URLs to saved tabs. |
+| 🔤 **Adjustable text size** | Choose a comfortable interface font size between 10 and 20 px. |
+| 🎨 **Make it yours** | Customize the tab counter's background and text colors, and choose your preferred appearance. |
+| 🖥️ **Three ways to work** | Use the compact popup, full dashboard or convenient browser side panel. |
+
+## What's new in 1.0.6
+
+**Make TabTakt easier to read.**
+
+- Adjust the interface font size from **10 to 20 px**.
+- See text size changes immediately without restarting the extension.
+- Your chosen size is saved locally and shared across the popup, dashboard and side panel.
+- Existing icon sizes remain unchanged.
+- Font size controls are available in English and German.
+- No new browser permissions are required.
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Ctrl` + mouse wheel up | Increase text size |
+| `Ctrl` + mouse wheel down | Decrease text size |
+| `Ctrl` + `0` | Restore the default text size |
+
+For earlier improvements, including bookmark search and recently closed tabs, see the [full release history](CHANGELOG.md).
+
+## Getting started
+
+1. **Open TabTakt** by clicking its icon in your browser toolbar. Pin the extension to keep it within easy reach.
+2. **Find a tab or bookmark** by typing its title or URL into the search field.
+3. **Organize your browser** by switching between windows, grouping tabs or saving a session for later.
+4. **Restore closed tabs** with the history (clock) icon.
+5. **Personalize the interface** using the settings (gear) icon.
+
+Not sure what a toolbar button does? Hover over it for a second to see its tooltip.
+
+### Choose the view that suits you
+
+| View | Best for |
+| :--- | :--- |
+| **Popup** | Quickly finding a tab, checking the tab count and managing your current window. |
+| **Dashboard** | A larger overview of your browser windows and tabs. |
+| **Side panel** | Keeping TabTakt accessible while browsing. |
+
+### Customize the font size
+
+Open the popup settings and select **Font size**, or use the font size button in the dashboard. Select any size from 10 to 20 px or choose the default. The original defaults are 12 px in the popup and side panel and 14 px in the dashboard.
 
 ## Privacy
 
-TabTakt uses the browser's local session list to display and restore recently closed tabs and windows. It does not create an additional browsing history or read sessions from other devices. The `sessions` permission is required for this feature. The `bookmarks` permission is used only to search bookmark titles, URLs and folder paths locally. TabTakt does not modify bookmarks, create a persistent bookmark index or request external bookmark favicons. Saved tabs and settings, including the selected font size, stay in local browser storage. There is no developer-operated data collection server or analytics service. The browser may load website favicons from their respective hosts.
+TabTakt is designed to work locally in your browser.
 
-See [PRIVACY.md](PRIVACY.md) for the public English privacy policy, or [TabTakt-PRIVACY.md](TabTakt-PRIVACY.md) for German and English.
+- No developer-operated analytics or data collection server.
+- Your saved tabs and preferences are stored locally in the browser.
+- Bookmark search is read-only. TabTakt does not modify your bookmarks or create a persistent bookmark index.
+- Recently closed tabs are retrieved from the browser's native session list; TabTakt does not create an additional browsing history or read sessions from other devices.
 
-## Source and attribution
+The browser may load website favicons from their respective hosts.
 
-TabTakt is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabTab) by okaryo, distributed under the MIT license. The original copyright and the additional 2026 FreePDF64 copyright notice are retained in [LICENSE](LICENSE), also included in the distributable extension. The previous project's README, links and documentation are preserved in [README.upstream.md](README.upstream.md) for attribution and reference; its store listing and metrics refer to TabTabTab, not TabTakt. The new icon design source is [docs/TabTakt-icon.svg](docs/TabTakt-icon.svg).
+For details about the data processed and the permissions used, see the [English privacy policy](PRIVACY.md) or the [German and English privacy policy](TabTakt-PRIVACY.md).
 
-The source repository includes a ready-to-load unpacked build in `dist`. TabTakt will soon be available in the Chrome Web Store. For project information, see the [TabTakt project page](https://github.com/FreePDF64/TabTakt).
+---
 
-## Third-party licenses
+## 🛠️ For developers
 
-See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for the full notices for all bundled third-party components. Corresponding Public Suffix List data source files are provided in [third-party-sources](third-party-sources/). The original MIT project license is unchanged. The software is provided as is, without warranty, subject to the terms and limitations in [LICENSE](LICENSE).
+<details>
+<summary><strong>Local installation, updating and building from source</strong></summary>
 
-## Build and tests
+The source repository contains the ready-to-load Chromium extension in the `dist` directory.
+
+For development installations and updates, see [installation and verification instructions](TAB_BADGE.md). To preserve your existing unpacked extension's settings, keep its installation path unchanged, replace its files and reload it without removing the extension.
 
 ```sh
 npm ci
@@ -73,3 +107,32 @@ npm test
 npm run locale-lint
 npm run build
 ```
+
+</details>
+
+## 📜 License & credits
+
+TabTakt is open-source software released under the [MIT License](LICENSE).
+
+It is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabTab) by okaryo. The original copyright and the additional 2026 FreePDF64 copyright notice are preserved in the license and distributed with the extension.
+
+- [Original upstream README](README.upstream.md) — retained for attribution; the original project's store links and statistics do not refer to TabTakt.
+- [Third-party licenses](THIRD_PARTY_LICENSES.txt) — notices for bundled dependencies.
+- [Public Suffix List source data](third-party-sources/) — corresponding third-party data sources.
+- [TabTakt icon source](docs/TabTakt-icon.svg).
+
+## ⚠️ Disclaimer
+
+TabTakt is provided **“as is”**, without warranty of any kind, express or implied. To the extent permitted by applicable law, the authors and copyright holders are not liable for any claim, damages or other liability arising from the software or its use, as set out in the [MIT License](LICENSE).
+
+Use the extension at your own discretion. Keep backups of important browser data and saved sessions.
+
+---
+
+<div align="center">
+
+**TabTakt – Stay on top of your tabs.**
+
+[Project page](https://github.com/FreePDF64/TabTakt) · [Changelog](CHANGELOG.md) · [Privacy policy](PRIVACY.md) · [License](LICENSE)
+
+</div>
