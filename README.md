@@ -52,7 +52,7 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 | `Ctrl` + mouse wheel down | Decrease text size |
 | `Ctrl` + `0` | Restore the default text size |
 
-For earlier improvements, including bookmark search and recently closed tabs, see the [full release history](CHANGELOG.md).
+Earlier improvements include bookmark search and recently closed tabs.
 
 ## Getting started
 
@@ -91,35 +91,15 @@ For details about the data processed and the permissions used, see the [English 
 
 ---
 
-## 🛠️ For developers
-
-<details>
-<summary><strong>Local installation, updating and building from source</strong></summary>
-
-The source repository contains the ready-to-load Chromium extension in the `dist` directory.
-
-For development installations and updates, see [installation and verification instructions](TAB_BADGE.md). To preserve your existing unpacked extension's settings, keep its installation path unchanged, replace its files and reload it without removing the extension.
-
-```sh
-npm ci
-npm run typecheck
-npm test
-npm run locale-lint
-npm run build
-```
-
-</details>
-
 ## 📜 License & credits
 
 TabTakt is open-source software released under the [MIT License](LICENSE).
 
 It is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabTab) by okaryo. The original copyright and the additional 2026 FreePDF64 copyright notice are preserved in the license and distributed with the extension.
 
-- [Original upstream README](README.upstream.md) — retained for attribution; the original project's store links and statistics do not refer to TabTakt.
+- [Original upstream project and README](https://github.com/okaryo/TabTabTab) — the original project’s store links and statistics do not refer to TabTakt.
 - [Third-party licenses](THIRD_PARTY_LICENSES.txt) — notices for bundled dependencies.
 - [Public Suffix List source data](third-party-sources/) — corresponding third-party data sources.
-- [TabTakt icon source](docs/TabTakt-icon.svg).
 
 ## ⚠️ Disclaimer
 
@@ -133,6 +113,6 @@ Use the extension at your own discretion. Keep backups of important browser data
 
 **TabTakt – Stay on top of your tabs.**
 
-[Project page](https://github.com/FreePDF64/TabTakt) · [Changelog](CHANGELOG.md) · [Privacy policy](PRIVACY.md) · [License](LICENSE)
+[Project page](https://github.com/FreePDF64/TabTakt) · [Privacy policy](PRIVACY.md) · [License](LICENSE)
 
 </div>
