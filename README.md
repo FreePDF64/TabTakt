@@ -1,6 +1,6 @@
 # TabTakt – Tab & Window Manager
 
-<img src="dist/tabtakt_128.png" alt="TabTakt icon" width="128" height="128">
+![TabTakt – Tab & Window Manager](./TabTakt-Banner.png)
 
 Manage tabs and windows across your Chromium browser with a live tab counter, customizable badge colors and multilingual settings.
 
@@ -9,6 +9,7 @@ Manage tabs and windows across your Chromium browser with a live tab counter, cu
 - Search Chrome bookmarks by title or URL, including nested folders, directly from the existing search field in the popup and side panel.
 - Bookmark results have their own section, icon and folder path. Opening a result activates an already open tab with the same URL or creates a new tab.
 - Bookmark search is local and read-only; results are loaded only when searching.
+- Localized tooltips explain the five main toolbar buttons in the popup and side panel after a one-second hover delay.
 
 ## What's new in 1.0.4
 
