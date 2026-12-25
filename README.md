@@ -6,7 +6,7 @@
 
 **Less searching. More control over your browser tabs.**
 
-Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open.
+Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. Only for Chromium browsers.
 
 **Version 1.0.6** · **Chrome / Chromium** · [**MIT License**](LICENSE)
 
