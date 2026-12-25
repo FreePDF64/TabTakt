@@ -18,9 +18,7 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 
 ## 🌐 Availability
 
-> TabTakt will soon be available in the **Chrome Web Store**.
->
-> The store link will be added here when the extension is published.
+[**Link to Chrome Web Store add-on**](https://chromewebstore.google.com/detail/tabtakt-%E2%80%93-tab-window-mana/fhgoppbcnjcefapdncaepnjhbmammggi)
 
 ## Features
 
