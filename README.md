@@ -8,7 +8,7 @@
 
 Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. Only for Chromium browsers.
 
-**Version 1.0.6** · **Chrome / Chromium** · [**MIT License**](LICENSE)
+**Version 1.0.7** · **Chrome / Chromium** · [**MIT License**](LICENSE)
 
 [Features](#features) · [What's new](#whats-new-in-106) · [How to use](#getting-started) · [Privacy](#privacy)
 
@@ -33,12 +33,18 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 | 🎨 **Make it yours** | Customize the tab counter's background and text colors, and choose your preferred appearance. |
 | 🖥️ **Three ways to work** | Use the compact popup, full dashboard or convenient browser side panel. |
 
-## What's new in 1.0.6
+## What's new in 1.0.7
 
 **Your tabs. Your preferred text size.**
 
 Enjoy a more comfortable and personalized browsing experience with adjustable interface text sizes.
 
+- Added a dedicated bookmark view to the popup, dashboard and side panel.
+- Browse and search bookmarks by title, URL or folder path, including nested folders.
+- Unified tab and bookmark search across all three views.
+- Refined the appearance of recently closed tabs.
+- Reduced toolbar height and icon sizes for a cleaner, more compact interface.
+- Improved toolbar layout at different window sizes and display scaling settings.
 - Customize the font size from **10 to 20 px**.
 - Adjust text size instantly using **Ctrl + mouse wheel**.
 - Restore the default font size with **Ctrl + 0**.
