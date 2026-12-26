@@ -8,9 +8,9 @@
 
 Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. Only for Chromium browsers.
 
-**Version 1.0.7** · **Chrome / Chromium** · [**MIT License**](LICENSE)
+[**Version 1.0.7**](https://github.com/FreePDF64/TabTakt/releases/tag/1.0.7) · **Chrome / Chromium** · [**MIT License**](LICENSE)
 
-[Features](#features) · [What's new](#whats-new-in-106) · [How to use](#getting-started) · [Privacy](#privacy)
+[Features](#features) · [What's new](#whats-new-in-107) · [How to use](#getting-started) · [Privacy](#privacy)
 
 </div>
 
@@ -103,7 +103,7 @@ It is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabT
 
 - [Original upstream project and README](https://github.com/okaryo/TabTabTab) — the original project’s store links and statistics do not refer to TabTakt.
 - [Third-party licenses](THIRD_PARTY_LICENSES.txt) — notices for bundled dependencies.
-- [Public Suffix List source data](third-party-sources/) — corresponding third-party data sources.
+- [Public Suffix List source data](https://github.com/FreePDF64/TabTakt/tree/main/third-party-sources) — corresponding third-party data sources.
 
 ## ⚠️ Disclaimer
 
