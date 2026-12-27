@@ -8,9 +8,9 @@
 
 Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. Only for Chromium browsers.
 
-[**Version 1.0.7**](https://github.com/FreePDF64/TabTakt/releases/tag/1.0.7) · **Chrome / Chromium** · [**MIT License**](LICENSE)
+[**Version 1.0.8**](https://github.com/FreePDF64/TabTakt/releases/tag/1.0.8) · **Chrome / Chromium** · [**MIT License**](LICENSE)
 
-[Features](#features) · [What's new](#whats-new-in-107) · [How to use](#getting-started) · [Privacy](#privacy)
+[Features](#features) · [What's new](#whats-new-in-108) · [How to use](#getting-started) · [Privacy](#privacy)
 
 </div>
 
@@ -25,38 +25,24 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 | Feature | What it does for you |
 | :--- | :--- |
 | 🔢 **Live tab counter** | Shows how many tabs are open across your browser windows directly on the toolbar. |
-| 🔍 **Find tabs & bookmarks** | Search by title or URL, including bookmarks in nested folders. Jump to an already open tab rather than opening it twice. |
+| 🔍 **Find tabs & bookmarks** | Search tabs and bookmarks by title or URL, browse bookmarks in nested folders, and find bookmarks by folder path. Jump to an already open tab rather than opening it twice. |
 | 🗂️ **Organize your tabs** | Manage, group and rearrange tabs and windows from one convenient interface. |
 | 🕒 **Recently closed** | Quickly find and restore tabs or windows you closed, using the browser's own session history. |
-| 💾 **Save & restore** | Save tabs, groups and windows so you can return to them later. Manually add URLs to saved tabs. |
+| 💾 **Save & restore** | Save tabs, groups and windows so you can return to them later. Restore saved windows maximized in the foreground, and manually add URLs to saved tabs. |
 | 🔤 **Adjustable text size** | Choose a comfortable interface font size between 10 and 20 px. |
-| 🎨 **Make it yours** | Customize the tab counter's background and text colors, and choose your preferred appearance. |
+| 🎨 **Make it yours** | Choose from 24 design colors or any custom HEX color, customize the upper toolbar independently, and adjust the tab counter's background and text colors. |
 | 🖥️ **Three ways to work** | Use the compact popup, full dashboard or convenient browser side panel. |
 
-## What's new in 1.0.7
+## What's new in 1.0.8:
 
-**Your tabs. Your preferred text size.**
-
-Enjoy a more comfortable and personalized browsing experience with adjustable interface text sizes.
-
-- Added a dedicated bookmark view to the popup, dashboard and side panel.
-- Browse and search bookmarks by title, URL or folder path, including nested folders.
-- Unified tab and bookmark search across all three views.
-- Refined the appearance of recently closed tabs.
-- Reduced toolbar height and icon sizes for a cleaner, more compact interface.
-- Customize the font size from **10 to 20 px**.
-- See changes immediately without restarting TabTakt.
-- Your preferred font size is automatically saved and applied across the popup, dashboard and side panel.
-- Icons retain their original size for a consistent appearance.
-- No additional browser permissions are required.
-
-| Shortcut | Action |
-| :--- | :--- |
-| `Ctrl` + mouse wheel up | Increase text size |
-| `Ctrl` + mouse wheel down | Decrease text size |
-| `Ctrl` + `0` | Restore the default text size |
-
-Earlier improvements include bookmark search and recently closed tabs.
+- Expanded the interface palette from 9 to 24 preset colors, plus a custom color picker and HEX entry.
+- Optional independent upper toolbar color, shared across the popup, dashboard and side panel.
+- Automatic contrasting toolbar text and icons; local settings and all existing tab-group and badge colors are preserved.
+- Restored saved browser windows are maximized and focused after all tabs and groups have been created.
+- Dedicated Bookmarks view accessible via its own toolbar icon in the dashboard, popup and side panel, including browsing without a search term.
+- Unified tab and bookmark search remains available across all three views.
+- More subdued, slightly darker headings for recently closed tabs.
+- No new browser permissions are required.
 
 ## Getting started
 
@@ -76,9 +62,21 @@ Not sure what a toolbar button does? Hover over it for a second to see its toolt
 | **Dashboard** | A larger overview of your browser windows and tabs. |
 | **Side panel** | Keeping TabTakt accessible while browsing. |
 
+### Customize the appearance
+
+Open **Settings** and choose **Design colors**. Select one of 24 preset accent colors or use the color picker or HEX field to apply your own color. Enable **Custom toolbar color** to style the upper toolbar independently. These preferences are saved locally and shared across the popup, dashboard and side panel.
+
+The **Tab counter (Badge)** settings are located directly below the design colors, where you can customize the badge's background and text colors.
+
 ### Customize the font size
 
-Open the popup settings and select **Font size**, or use the font size button in the dashboard. Select any size from 10 to 20 px or choose the default. The original defaults are 12 px in the popup and side panel and 14 px in the dashboard.
+Open the popup or side panel settings and select **Font size**, or use the settings button in the dashboard. Select any size from 10 to 20 px or choose the default. The original defaults are 12 px in the popup and side panel and 14 px in the dashboard.
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Ctrl` + mouse wheel up | Increase text size |
+| `Ctrl` + mouse wheel down | Decrease text size |
+| `Ctrl` + `0` | Restore the default text size |
 
 ## Privacy
 
