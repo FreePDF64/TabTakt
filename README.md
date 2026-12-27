@@ -35,6 +35,7 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 
 ## What's new in 1.0.8:
 
+- Manage export/import sessions as JSON.
 - Expanded the interface palette from 9 to 24 preset colors, plus a custom color picker and HEX entry.
 - Optional independent upper toolbar color, shared across the popup, dashboard and side panel.
 - Automatic contrasting toolbar text and icons; local settings and all existing tab-group and badge colors are preserved.
