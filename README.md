@@ -6,9 +6,9 @@
 
 **Less searching. More control over your browser tabs.**
 
-Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. Only for Chromium browsers.
+Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. Available for Chromium-based browsers, with a Firefox edition coming soon.
 
-[**Version 1.0.8**](https://github.com/FreePDF64/TabTakt/releases/tag/1.0.8) · **Chrome / Chromium** · [**MIT License**](LICENSE)
+[**Version 1.0.8**](https://github.com/FreePDF64/TabTakt/releases/tag/1.0.8) · **Chrome / Chromium** · **Firefox (coming soon)** · [**MIT License**](LICENSE)
 
 [Features](#features) · [What's new](#whats-new-in-108) · [How to use](#getting-started) · [Privacy](#privacy)
 
@@ -18,7 +18,12 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 
 ## 🌐 Availability
 
-[**Link to Chrome Web Store add-on**](https://chromewebstore.google.com/detail/tabtakt-%E2%80%93-tab-window-mana/fhgoppbcnjcefapdncaepnjhbmammggi)
+| Browser | Availability |
+| :--- | :--- |
+| **Chrome / Chromium** | [**Available in the Chrome Web Store**](https://chromewebstore.google.com/detail/tabtakt-%E2%80%93-tab-window-mana/fhgoppbcnjcefapdncaepnjhbmammggi) |
+| **Firefox (140+)** | **Coming soon – Mozilla Add-ons Store** |
+
+The Firefox edition will be available once approved by Mozilla. The download link will be added here after publication.
 
 ## Features
 
@@ -88,7 +93,7 @@ TabTakt is designed to work locally in your browser.
 - Bookmark search is read-only. TabTakt does not modify your bookmarks or create a persistent bookmark index.
 - Recently closed tabs are retrieved from the browser's native session list; TabTakt does not create an additional browsing history or read sessions from other devices.
 
-The browser may load website favicons from their respective hosts.
+The browser may load website favicons from their respective hosts. The Firefox edition does not request external favicon images.
 
 For details about the data processed and the permissions used, see the [English privacy policy](PRIVACY.md).
 
