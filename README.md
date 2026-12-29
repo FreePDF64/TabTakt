@@ -6,11 +6,11 @@
 
 **Less searching. More control over your browser tabs.**
 
-Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. Available for Chromium-based browsers, with a Firefox edition coming soon.
+Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. TabTakt 1.0.9 is the current edition for Chromium-based browsers; the Firefox edition remains at version 1.0.8.
 
-[**Version 1.0.8**](https://github.com/FreePDF64/TabTakt/releases/tag/1.0.8) · **Chrome / Chromium** · **Firefox (coming soon)** · [**MIT License**](LICENSE)
+**Chromium 1.0.9** · **Firefox 1.0.8 (coming soon)** · [**Releases**](https://github.com/FreePDF64/TabTakt/releases) · [**MIT License**](LICENSE)
 
-[Features](#features) · [What's new](#whats-new-in-108) · [How to use](#getting-started) · [Privacy](#privacy)
+[Features](#features) · [What's new in 1.0.9](#whats-new-in-109-chromium) · [What's new in 1.0.8](#whats-new-in-108) · [How to use](#getting-started) · [Privacy](#privacy)
 
 </div>
 
@@ -18,12 +18,12 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 
 ## 🌐 Availability
 
-| Browser | Availability |
-| :--- | :--- |
-| **Chrome / Chromium** | [**Available in the Chrome Web Store**](https://chromewebstore.google.com/detail/tabtakt-%E2%80%93-tab-window-mana/fhgoppbcnjcefapdncaepnjhbmammggi) |
-| **Firefox (140+)** | **Coming soon – Mozilla Add-ons Store** |
+| Browser | Current version | Availability |
+| :--- | :---: | :--- |
+| **Chrome / Chromium-based browsers** | **1.0.9** | [**Chrome Web Store**](https://chromewebstore.google.com/detail/tabtakt-%E2%80%93-tab-window-mana/fhgoppbcnjcefapdncaepnjhbmammggi) |
+| **Firefox (140+)** | **1.0.8** | **Coming soon – Mozilla Add-ons Store** |
 
-The Firefox edition will be available once approved by Mozilla. The download link will be added here after publication.
+**Version 1.0.9 is a Chromium-only update.** Firefox remains at version 1.0.8 and does not yet include the new 1.0.9 search features. The Firefox download link will be added here once the edition is published by Mozilla.
 
 ## Features
 
@@ -31,14 +31,30 @@ The Firefox edition will be available once approved by Mozilla. The download lin
 | :--- | :--- |
 | 🔢 **Live tab counter** | Shows how many tabs are open across your browser windows directly on the toolbar. |
 | 🔍 **Find tabs & bookmarks** | Search tabs and bookmarks by title or URL, browse bookmarks in nested folders, and find bookmarks by folder path. Jump to an already open tab rather than opening it twice. |
+| 🔎 **Live search hit counts (Chromium 1.0.9)** | See separate match counts for open tabs, recently closed entries and bookmarks directly in the search field. |
 | 🗂️ **Organize your tabs** | Manage, group and rearrange tabs and windows from one convenient interface. |
-| 🕒 **Recently closed** | Quickly find and restore tabs or windows you closed, using the browser's own session history. |
+| 🕒 **Recently closed** | Quickly find and restore tabs or windows you closed, using the browser's own session history. Chromium 1.0.9 also offers a dedicated Recently search by title and URL. |
 | 💾 **Save & restore** | Save tabs, groups and windows so you can return to them later. Restore saved windows maximized in the foreground, and manually add URLs to saved tabs. |
 | 🔤 **Adjustable text size** | Choose a comfortable interface font size between 10 and 20 px. |
 | 🎨 **Make it yours** | Choose from 24 design colors or any custom HEX color, customize the upper toolbar independently, and adjust the tab counter's background and text colors. |
 | 🖥️ **Three ways to work** | Use the compact popup, full dashboard or convenient browser side panel. |
 
-## What's new in 1.0.8:
+## What's new in 1.0.9 (Chromium)
+
+**Find exactly what you are looking for.**
+
+- Live search hit counts directly in the search field, with separate icons for open tabs, recently closed entries and bookmarks.
+- Dedicated Recently search by title or URL, with its own live hit count, in the popup, dashboard and side panel.
+- The combined search now displays only matching recently closed entries instead of also showing all unrelated closed tabs and windows.
+- A recently closed window counts as one restorable entry. Bookmark counts include all matches, not just the first 100 displayed.
+- Clear the dedicated Recently search to see all recently closed entries again, or navigate its results using the arrow keys and Enter.
+- Localized tooltips in all ten supported language variants, with a one-second hover delay.
+- Search counters respect the selected interface font size and toolbar colors.
+- No additional browser permissions are required.
+
+*Firefox remains at version 1.0.8.*
+
+## What's new in 1.0.8
 
 - Manage export/import sessions as JSON.
 - Expanded the interface palette from 9 to 24 preset colors, plus a custom color picker and HEX entry.
@@ -55,7 +71,7 @@ The Firefox edition will be available once approved by Mozilla. The download lin
 1. **Open TabTakt** by clicking its icon in your browser toolbar. Pin the extension to keep it within easy reach.
 2. **Find a tab or bookmark** by typing its title or URL into the search field.
 3. **Organize your browser** by switching between windows, grouping tabs or saving a session for later.
-4. **Restore closed tabs** with the history (clock) icon.
+4. **Restore closed tabs** with the history (clock) icon. In Chromium 1.0.9, use its dedicated search field to filter closed tabs and windows.
 5. **Personalize the interface** using the settings (gear) icon.
 
 Not sure what a toolbar button does? Hover over it for a second to see its tooltip.
