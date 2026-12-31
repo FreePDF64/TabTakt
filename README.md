@@ -10,7 +10,7 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 
 **Chromium 1.1.0** · **Firefox 1.0.8 (coming soon)** · [**Releases**](https://github.com/FreePDF64/TabTakt/releases) · [**MIT License**](LICENSE)
 
-[Features](#features) · [What's new in 1.1.0](#whats-new-in-110-chromium) · [What's new in 1.0.9](#whats-new-in-109-chromium) · [What's new in 1.0.8](#whats-new-in-108) · [How to use](#getting-started) · [Privacy](#privacy)
+[Features](#features) · [What's new in 1.1.0](#whats-new-in-110-chromium) · [Previous releases](#previous-releases) · [How to use](#getting-started) · [Privacy](#privacy)
 
 </div>
 
@@ -51,32 +51,17 @@ Find tabs and bookmarks, organize your browser windows, restore closed tabs and 
 
 *Firefox remains at version 1.0.8.*
 
-## What's new in 1.0.9 (Chromium)
+## Previous releases
 
-**Find exactly what you are looking for.**
+Highlights through version **1.0.9**:
 
-- Live search hit counts directly in the search field, with separate icons for open tabs, recently closed entries and bookmarks.
-- Dedicated Recently search by title or URL, with its own live hit count, in the popup, dashboard and side panel.
-- The combined search now displays only matching recently closed entries instead of also showing all unrelated closed tabs and windows.
-- A recently closed window counts as one restorable entry. Bookmark counts include all matches, not just the first 100 displayed.
-- Clear the dedicated Recently search to see all recently closed entries again, or navigate its results using the arrow keys and Enter.
-- Localized tooltips in all ten supported language variants, with a one-second hover delay.
-- Search counters respect the selected interface font size and toolbar colors.
-- No additional browser permissions are required.
+- **Search:** Unified tab and bookmark search, a dedicated Bookmarks view, and live hit counts for open tabs, recently closed entries and bookmarks in Chromium 1.0.9. The dedicated Recently search filters by title or URL, supports keyboard navigation and lists only matching entries.
+- **Session management:** JSON import and export of saved windows and groups, maximized window restoration and manual addition of URLs to saved tabs.
+- **Appearance:** 24 preset design colors, custom HEX colors, independent toolbar color, automatic text and icon contrast, adjustable font size (10–20 px) and customizable badge colors.
+- **Usability:** Automatic reveal of the active tab, compact toolbars, clearer Recently headings and localized tooltips in all ten supported language variants.
+- **Privacy:** Local storage and read-only bookmark access; search counters require no additional browser permissions.
 
-*Firefox remains at version 1.0.8.*
-
-## What's new in 1.0.8
-
-- Manage export/import sessions as JSON.
-- Expanded the interface palette from 9 to 24 preset colors, plus a custom color picker and HEX entry.
-- Optional independent upper toolbar color, shared across the popup, dashboard and side panel.
-- Automatic contrasting toolbar text and icons; local settings and all existing tab-group and badge colors are preserved.
-- Restored saved browser windows are maximized and focused after all tabs and groups have been created.
-- Dedicated Bookmarks view accessible via its own toolbar icon in the dashboard, popup and side panel, including browsing without a search term.
-- Unified tab and bookmark search remains available across all three views.
-- More subdued, slightly darker headings for recently closed tabs.
-- No new browser permissions are required.
+See the [complete release history](https://github.com/FreePDF64/TabTakt/releases) for details.
 
 ## Getting started
 
