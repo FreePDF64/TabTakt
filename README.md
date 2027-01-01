@@ -1,139 +1,72 @@
-<div align="center">
+# TabTakt – Tab Manager & Live Tab Counter
 
-<img src="TabTakt-Banner.png" alt="TabTakt logo" width="640">
+<img src="dist/tabtakt_128.png" alt="TabTakt icon" width="128" height="128">
 
-# TabTakt – Tab & Window Manager
+Free, open-source tab manager for Chrome and Chromium: manage tabs and windows, count open tabs live, remove duplicates, search bookmarks, and save and restore sessions with local JSON backups. No analytics or tracking.
 
-**Less searching. More control over your browser tabs.**
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/fhgoppbcnjcefapdncaepnjhbmammggi)
 
-Find tabs and bookmarks, organize your browser windows, restore closed tabs and always know how many tabs are open. TabTakt 1.1.0 is the latest release for Chromium-based browsers; the Firefox edition remains at version 1.0.8.
+**Current versions:** Chromium 1.1.1 · Firefox 1.0.8 (separate release)
 
-**Chromium 1.1.0** · **Firefox 1.0.8 (coming soon)** · [**Releases**](https://github.com/FreePDF64/TabTakt/releases) · [**MIT License**](LICENSE)
+## What's new in 1.1.1
 
-[Features](#features) · [What's new in 1.1.0](#whats-new-in-110-chromium) · [Previous releases](#previous-releases) · [How to use](#getting-started) · [Privacy](#privacy)
+- New store title and localized summary for clearer discovery.
+- Restored toolbar counter tooltip: exact total and tab counts per window, translated into all ten language variants.
+- Voluntary **Rate TabTakt** menu item in the popup, side panel and dashboard. Opens the existing Chrome Web Store review page only when selected.
+- No new browser permissions; existing settings and saved sessions remain compatible.
 
-</div>
+See [CHANGELOG.md](CHANGELOG.md) for the release notes.
 
----
+## Install / update
 
-## 🌐 Availability
-
-| Browser | Current version | Availability |
-| :--- | :---: | :--- |
-| **Chrome / Chromium-based browsers** | **[1.1.0](https://github.com/FreePDF64/TabTakt/releases/tag/1.1.0)** | [**Chrome Web Store**](https://chromewebstore.google.com/detail/tabtakt-%E2%80%93-tab-window-mana/fhgoppbcnjcefapdncaepnjhbmammggi) |
-| **Firefox (140+)** | **1.0.8** | **Coming soon – Mozilla Add-ons Store** |
-
-**Version 1.1.0 is a Chromium-only update.** It is available on GitHub. The Chrome Web Store may still show the previous version until the update becomes available. Firefox remains at version 1.0.8 and does not yet include the Chromium 1.0.9 and 1.1.0 enhancements. The Firefox store link will be added once the edition is published by Mozilla.
+See [TAB_BADGE.md](TAB_BADGE.md) for installation, updating, and verification instructions. The ready-to-load Chromium extension is in the `dist` folder. To update an existing unpacked installation without losing its settings, copy the new contents of `dist` into the existing extension directory and reload it; do not remove the extension.
 
 ## Features
 
-| Feature | What it does for you |
-| :--- | :--- |
-| 🔢 **Live tab counter** | Shows how many tabs are open across your browser windows directly on the toolbar. |
-| 🔍 **Find tabs & bookmarks** | Search tabs and bookmarks by title or URL, browse bookmarks in nested folders, and find bookmarks by folder path. Jump to an already open tab rather than opening it twice. |
-| 🔎 **Live search hit counts (Chromium 1.0.9+)** | See separate match counts for open tabs, recently closed entries and bookmarks directly in the search field. |
-| 🗂️ **Organize your tabs** | Manage, group and rearrange tabs and windows from one convenient interface. |
-| 🕒 **Recently closed** | Quickly find and restore tabs or windows you closed, using the browser's own session history. Chromium 1.0.9 and later also offer a dedicated Recently search by title and URL. |
-| 💾 **Save & restore** | Save tabs, groups and windows so you can return to them later. Restore saved windows maximized in the foreground, manually add URLs to saved tabs, and export or import saved windows and groups as JSON. In Chromium 1.1.0, saved windows and groups start collapsed and each saved group has a direct Open button. |
-| 🔤 **Adjustable text size** | Choose a comfortable interface font size between 10 and 20 px. |
-| 🎨 **Make it yours** | Choose from 24 design colors or any custom HEX color, customize the upper toolbar independently, and adjust the tab counter's background and text colors. |
-| 🖥️ **Three ways to work** | Use the compact popup, full dashboard or convenient browser side panel. |
+- Live total tab count across available browser windows.
+- Localized toolbar tooltip with exact total and per-window tab counts.
+- Configurable badge background and text colors.
+- 24 theme colors, custom HEX colors and optional independent toolbar color.
+- Restore saved windows maximized in the foreground.
+- Adjustable interface font size with keyboard and mouse shortcuts.
+- Tab and bookmark search, live result counts, grouping, rearranging and session management.
+- Manual duplicate detection and removal across windows; pinned and audible tabs remain protected.
+- Popup, side panel and dashboard.
+- Recently closed tabs and windows, restored directly through the browser; available in search and via the history icon.
+- Multilingual interface and the existing TabTabTab management features.
+- Manual addition of URLs to saved tabs without external metadata lookups.
 
-## What's new in 1.1.0 (Chromium)
+## JSON backup and restore
 
-**A more compact and convenient Save & Restore view.**
+1. Open **Save and restore** in the popup or side panel (or the JSON backup icon in the dashboard).
+2. Select **Export JSON** to download a dated backup of all stored windows and groups, including tab order, pinned tabs, colors and save dates.
+3. Select **Import JSON**, choose a previously exported TabTakt backup, and review the window and group counts.
+4. Choose **Merge** (keep existing entries and skip matching saved IDs) or **Replace** (replace both saved lists after explicit confirmation). Select **Import backup**.
 
-- All saved windows and tab groups start collapsed when opening their respective views.
-- A permanently visible Open button for every saved tab group, including groups within saved windows. The popup closes after successful restoration; the side panel stays open.
-- More compact Window, Group, Export JSON and Import JSON buttons, leaving more room for saved windows and groups.
-- Text and icon sizes remain unchanged.
-- No new browser permissions are required.
-
-*Firefox remains at version 1.0.8.*
-
-## Previous releases
-
-Highlights through version **1.0.9**:
-
-- **Search:** Unified tab and bookmark search, a dedicated Bookmarks view, and live hit counts for open tabs, recently closed entries and bookmarks in Chromium 1.0.9. The dedicated Recently search filters by title or URL, supports keyboard navigation and lists only matching entries.
-- **Session management:** JSON import and export of saved windows and groups, maximized window restoration and manual addition of URLs to saved tabs.
-- **Appearance:** 24 preset design colors, custom HEX colors, independent toolbar color, automatic text and icon contrast, adjustable font size (10–20 px) and customizable badge colors.
-- **Usability:** Automatic reveal of the active tab, compact toolbars, clearer Recently headings and localized tooltips in all ten supported language variants.
-- **Privacy:** Local storage and read-only bookmark access; search counters require no additional browser permissions.
-
-See the [complete release history](https://github.com/FreePDF64/TabTakt/releases) for details.
-
-## Getting started
-
-1. **Open TabTakt** by clicking its icon in your browser toolbar. Pin the extension to keep it within easy reach.
-2. **Find a tab or bookmark** by typing its title or URL into the search field.
-3. **Organize your browser** by switching between windows, grouping tabs or saving a session for later.
-4. **Restore closed tabs** with the history (clock) icon. In Chromium 1.0.9 and later, use its dedicated search field to filter closed tabs and windows.
-5. **Personalize the interface** using the settings (gear) icon.
-
-Not sure what a toolbar button does? Hover over it for a second to see its tooltip.
-
-### Choose the view that suits you
-
-| View | Best for |
-| :--- | :--- |
-| **Popup** | Quickly finding a tab, checking the tab count and managing your current window. |
-| **Dashboard** | A larger overview of your browser windows and tabs. |
-| **Side panel** | Keeping TabTakt accessible while browsing. |
-
-### Customize the appearance
-
-Open **Settings** and choose **Design colors**. Select one of 24 preset accent colors or use the color picker or HEX field to apply your own color. Enable **Custom toolbar color** to style the upper toolbar independently. These preferences are saved locally and shared across the popup, dashboard and side panel.
-
-The **Tab counter (Badge)** settings are located directly below the design colors, where you can customize the badge's background and text colors.
-
-### Customize the font size
-
-Open the popup or side panel settings and select **Font size**, or use the settings button in the dashboard. Select any size from 10 to 20 px or choose the default. The original defaults are 12 px in the popup and side panel and 14 px in the dashboard.
-
-| Shortcut | Action |
-| :--- | :--- |
-| `Ctrl` + mouse wheel up | Increase text size |
-| `Ctrl` + mouse wheel down | Decrease text size |
-| `Ctrl` + `0` | Restore the default text size |
+The imported entries become available for normal restoration. Importing does not open or close browser tabs and does not change settings or bookmarks. The backup file contains saved URLs and titles; keep it private.
 
 ## Privacy
 
-TabTakt is designed to work locally in your browser.
+TabTakt uses the browser's local session list to display and restore recently closed tabs and windows. It does not create an additional browsing history or read sessions from other devices. The `sessions` permission is required for this feature. The `bookmarks` permission is used only to display and search bookmark titles, URLs and folder paths locally while browsing bookmarks or using search. TabTakt does not modify bookmarks, create a persistent bookmark index or request external bookmark favicons. Saved tabs and settings, including the selected font size, stay in local browser storage. There is no developer-operated data collection server or analytics service. The browser may load website favicons from their respective hosts.
 
-- No developer-operated analytics or data collection server.
-- Your saved tabs and preferences are stored locally in the browser.
-- Bookmark search is read-only. TabTakt does not modify your bookmarks or create a persistent bookmark index.
-- Recently closed tabs are retrieved from the browser's native session list; TabTakt does not create an additional browsing history or read sessions from other devices.
+See [PRIVACY.md](PRIVACY.md) for the public English privacy policy, or [TabTakt-PRIVACY.md](TabTakt-PRIVACY.md) for German and English.
 
-The browser may load website favicons from their respective hosts. The Firefox edition does not request external favicon images.
+## Source and attribution
 
-For details about the data processed and the permissions used, see the [English privacy policy](PRIVACY.md).
+TabTakt is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabTab) by okaryo, distributed under the MIT license. The original copyright and the additional 2026 FreePDF64 copyright notice are retained in [LICENSE](LICENSE), also included in the distributable extension. The previous project's README, links and documentation are preserved in [README.upstream.md](README.upstream.md) for attribution and reference; its store listing and metrics refer to TabTabTab, not TabTakt. The new icon design source is [docs/TabTakt-icon.svg](docs/TabTakt-icon.svg).
 
----
+The source repository includes a ready-to-load unpacked build in `dist`. The Chromium version is available in the Chrome Web Store. For project information, see the [TabTakt project page](https://github.com/FreePDF64/TabTakt).
 
-## 📜 License & credits
+## Third-party licenses
 
-TabTakt is open-source software released under the [MIT License](LICENSE).
+See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) for the full notices for all bundled third-party components. Corresponding Public Suffix List data source files are provided in [third-party-sources](third-party-sources/). The original MIT project license is unchanged. The software is provided as is, without warranty, subject to the terms and limitations in [LICENSE](LICENSE).
 
-It is a modified version of [TabTabTab 2.38.6](https://github.com/okaryo/TabTabTab) by okaryo. The original copyright and the additional 2026 FreePDF64 copyright notice are preserved in the license and distributed with the extension.
+## Build and tests
 
-- [Original upstream project and README](https://github.com/okaryo/TabTabTab) — the original project’s store links and statistics do not refer to TabTakt.
-- [Third-party licenses](THIRD_PARTY_LICENSES.txt) — notices for bundled dependencies.
-- [Public Suffix List source data](https://github.com/FreePDF64/TabTakt/tree/main/third-party-sources) — corresponding third-party data sources.
-
-## ⚠️ Disclaimer
-
-TabTakt is provided **“as is”**, without warranty of any kind, express or implied. To the extent permitted by applicable law, the authors and copyright holders are not liable for any claim, damages or other liability arising from the software or its use, as set out in the [MIT License](LICENSE).
-
-Use the extension at your own discretion. Keep backups of important browser data and saved sessions.
-
----
-
-<div align="center">
-
-**TabTakt – Stay on top of your tabs.**
-
-[Project page](https://github.com/FreePDF64/TabTakt) · [Privacy policy](PRIVACY.md) · [License](LICENSE)
-
-</div>
+```sh
+npm ci
+npm run typecheck
+npm test
+npm run locale-lint
+npm run build
+```
