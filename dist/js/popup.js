@@ -1,0 +1,1 @@
+import{c as o,j as t}from"./assets/tabGroupColorPalette.CMylcYXz.js";import{P as p}from"./assets/PopupApp.C4R1K1Rr.js";import"./assets/RecentlyClosedRepository.BZ2s_pU1.js";import"./assets/TabGroupSettingRepository.Cu3G-7j7.js";const r=document.getElementById("app"),e=o.createRoot(r);e.render(t.jsx(p,{}));

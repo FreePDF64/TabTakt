@@ -1,0 +1,860 @@
+{
+  "app_name": {
+    "message": "TabTakt – Tab Manager & Live Tab Counter",
+    "description": "The name of the application. Shown in the web store."
+  },
+  "app_name_short": {
+    "message": "TabTakt",
+    "description": "The short name of the application. Shown at the top of the dropdown menu."
+  },
+  "app_desc": {
+    "message": "Мениджър на раздели с брояч, групи, търсене на отметки, премахване на дубликати и възстановяване на сесии.",
+    "description": "The short description of the application. Shown in the web store."
+  },
+  "window": {
+    "message": "Прозорец",
+    "description": "Used as a heading for window tabs in the popup. For example, it is used as 'Window1', 'Window2', etc."
+  },
+  "current_window": {
+    "message": "Текущ Прозорец",
+    "description": "Used as a heading within the popup to indicate the current window in the window tabs section."
+  },
+  "add_window": {
+    "message": "Добави прозорец",
+    "description": "Text used to display the action for adding a window"
+  },
+  "save_window": {
+    "message": "Запази прозореца",
+    "description": "Text used to display the action for save a window"
+  },
+  "save_all_windows": {
+    "message": "Запази всички прозорци",
+    "description": "Text used to display the action for save all windows"
+  },
+  "merge_right_window": {
+    "message": "Сливане надясно",
+    "description": "Text used to display the action for merge a right window"
+  },
+  "merge_left_window": {
+    "message": "Сливане наляво",
+    "description": "Text used to display the action for merge a left window"
+  },
+  "close_window": {
+    "message": "Затвори прозореца",
+    "description": "Text used to display the action for closing a window"
+  },
+  "no_stored_window_header": {
+    "message": "Няма запазени прозорци",
+    "description": "Used to show when stored window is empty."
+  },
+  "no_stored_window_description": {
+    "message": "След като запазите прозорец от списъка, можете да го възстановите тук.",
+    "description": "Used to show when stored window is empty."
+  },
+  "save_current_window": {
+    "message": "Запазване на текущия прозорец",
+    "description": "Text used to display the action for save the current window"
+  },
+  "new_tab_title_form_placeholder_to_stored": {
+    "message": "Заглавие (автоматично попълнено от URL)",
+    "description": "Text used to display the action for save a new tab to stored window/group"
+  },
+  "pinned": {
+    "message": "Закачени",
+    "description": "Used as a heading for grouping and displaying pinned tabs together."
+  },
+  "tab_group": {
+    "message": "Група",
+    "description": "Used as a heading for Tab Group."
+  },
+  "no_stored_tab_group_header": {
+    "message": "Няма запазени групи",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "no_stored_tab_group_description": {
+    "message": "След като запазите група от списъка, можете да я възстановите тук.",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "month": {
+    "message": "месец",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 month ago'."
+  },
+  "months": {
+    "message": "месеци",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 months ago'."
+  },
+  "week": {
+    "message": "седмица",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 week ago'."
+  },
+  "weeks": {
+    "message": "седмици",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 weeks ago'."
+  },
+  "day": {
+    "message": "ден",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 day ago'."
+  },
+  "days": {
+    "message": "дни",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 days ago'."
+  },
+  "hour": {
+    "message": "час",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 hour ago'."
+  },
+  "hours": {
+    "message": "часа",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 hours ago'."
+  },
+  "min": {
+    "message": "мин",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 min ago'."
+  },
+  "mins": {
+    "message": "мин",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "sec": {
+    "message": "сек",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 sec ago'."
+  },
+  "secs": {
+    "message": "сек",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 secs ago'."
+  },
+  "ago": {
+    "message": "преди",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "url": {
+    "message": "URL",
+    "description": "Used for url"
+  },
+  "cancel": {
+    "message": "Отказ",
+    "description": "Used for cancel"
+  },
+  "add": {
+    "message": "Добавяне",
+    "description": "Used for add"
+  },
+  "search_tabs": {
+    "message": "Търси Раздели",
+    "description": "Displayed as a placeholder in the tab search form."
+  },
+  "no_results_found": {
+    "message": "Няма намерени резултати",
+    "description": "Displayed when no results are found during a tab search."
+  },
+  "group_tabs_search_result_tabs": {
+    "message": "Групиране на табове",
+    "description": "Displayed as a button for the search results in the tab group."
+  },
+  "group_tabs_search_result_tabs_description": {
+    "message": "Групира всички съвпадащи отворени раздели, отметки и наскоро затворени раздели в една група с името на търсенето. Закачените раздели се изключват.",
+    "description": "Displayed as a description for the button to group tabs in the search results."
+  },
+  "group_search_error": {
+    "message": "Някои или всички резултати не могат да бъдат групирани. Вече отворените раздели остават налични.",
+    "description": "Search result grouping action or feedback."
+  },
+  "group_search_confirm": {
+    "message": "Отваряне или възстановяване и групиране на до $COUNT$ страници?",
+    "description": "Search result grouping action or feedback.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "open_side_panel": {
+    "message": "Отвори страничния панел",
+    "description": "Action text to open the side panel."
+  },
+  "close_side_panel": {
+    "message": "Затвори страничния панел",
+    "description": "Action text to close the side panel."
+  },
+  "open_dashboard": {
+    "message": "Отвори таблото",
+    "description": "Action text to open the dashboard."
+  },
+  "project_page": {
+    "message": "Страница на проекта",
+    "description": "Opens the TabTakt project page on GitHub"
+  },
+  "copy_url": {
+    "message": "Копирай линк",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "duplicate_tab": {
+    "message": "Дубликат",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_next": {
+    "message": "Добавяне на нов раздел до",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_group": {
+    "message": "Добавяне на нов раздел в групата",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_window": {
+    "message": "Добавяне на нов раздел",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "pin": {
+    "message": "Закачи",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "unpin": {
+    "message": "Откачи",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_to_new_group": {
+    "message": "Добавяне към нова група",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "remove_from_group": {
+    "message": "Премахване от група",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "screenshot_visible_area": {
+    "message": "Снимай видимата област",
+    "description": "Displayed within the action menu for highlighted tab."
+  },
+  "save_tab_group": {
+    "message": "Запази групата",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "ungroup": {
+    "message": "Премахни от групата",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "close_group": {
+    "message": "Затвори групата",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "unpin_all": {
+    "message": "Откачи всички",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "close_all": {
+    "message": "Затвори всички",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "duplicated": {
+    "message": "Копирано",
+    "description": "Displayed next to the tab title if the same tab exists across the entire window."
+  },
+  "resolve_duplicates": {
+    "message": "Разрешаване на дубликати",
+    "description": "Text displayed on hover over the duplicate chip next to the tab, an action to resolve duplicate tabs."
+  },
+  "cleanup_tabs_header": {
+    "message": "Изчистване на раздели",
+    "description": "Heading for the Cleanup Tabs feature."
+  },
+  "tab_cleaner_header": {
+    "message": "Почисти автоматично неизползваните раздели",
+    "description": "Heading for the feature that automatically close tabs that have not been used for a set period of time."
+  },
+  "tab_cleaner_description": {
+    "message": "Включвайки тази опция, разделите автоматично ще се затварят, тогава когато времето за активност изтече.",
+    "description": "Description for the feature that automatically closes tabs that have not been used for a specified period of time."
+  },
+  "duration": {
+    "message": "Продължителност",
+    "description": "Heading for the input form to set the duration for automatically closing tabs that have been inactive for a specified period."
+  },
+  "unit": {
+    "message": "Мерна единица",
+    "description": "Heading for the unit input form used in the feature for automatically closing tabs after a specified period of inactivity."
+  },
+  "duration_unit_day": {
+    "message": "Ден",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "duration_unit_hour": {
+    "message": "Час",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "options_navigation_save_and_restore": {
+    "message": "Запазване и Възстановяване",
+    "description": "Navigation header for Save & Restore page in options.html"
+  },
+  "options_navigation_tidy_tabs": {
+    "message": "Подредени табове",
+    "description": "Navigation header for TidyTabs page in options.html"
+  },
+  "options_navigation_settings": {
+    "message": "Настройки",
+    "description": "Navigation header for Settings page in options.html"
+  },
+  "tab_grouping_header": {
+    "message": "Групиране на раздели",
+    "description": "The main header for the tab grouping section."
+  },
+  "tab_grouping_group_tabs_now": {
+    "message": "Групирай разделите сега",
+    "description": "Button text to trigger immediate tab grouping."
+  },
+  "tab_grouping_group_tabs_automatically": {
+    "message": "Автоматично групиране на раздели",
+    "description": "Switch label for enabling/disabling automatic tab grouping."
+  },
+  "tab_grouping_detail_settings_subheader": {
+    "message": "Детайлни настройки",
+    "description": "Subheader for detailed tab grouping settings."
+  },
+  "tab_grouping_auto_collapse_unused_tab_groups": {
+    "message": "Автоматично сгъване на неизползвани групи раздели",
+    "description": "Option to automatically collapse tab groups that are not in use."
+  },
+  "tab_grouping_auto_ungroup_single_tab_groups": {
+    "message": "Автоматично разгрупиране на групи с един раздел",
+    "description": "Option to automatically ungroup tab groups that contain only one tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only": {
+    "message": "Ограничаване на автоматичното групиране само до активния таб",
+    "description": "Option to apply automatic tab grouping only to the currently active tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only_description": {
+    "message": "Когато е активирано, новоотворените табове от текущия, като връзки или отметки, няма да бъдат автоматично групирани.",
+    "description": "Details how enabling this option will exclude tabs opened from the current one from automatic grouping."
+  },
+  "tab_grouping_sort_groups_alphabetically": {
+    "message": "Сортиране на групи по азбучен ред",
+    "description": "Label for sorting groups."
+  },
+  "tab_grouping_group_tabs_by": {
+    "message": "Групиране на раздели по",
+    "description": "Label for selecting the criterion for tab grouping."
+  },
+  "tab_grouping_group_tabs_by_menu_item_domain": {
+    "message": "Домейн",
+    "description": "Option to group tabs by domain."
+  },
+  "tab_grouping_group_tabs_by_menu_item_subdomain": {
+    "message": "Поддомейн",
+    "description": "Option to group tabs by subdomain."
+  },
+  "theme_color_setting_header": {
+    "message": "Цветове на дизайна",
+    "description": "Heading of appearance color settings."
+  },
+  "mode": {
+    "message": "Режим",
+    "description": "Label for theme mode selection."
+  },
+  "light": {
+    "message": "Светъл",
+    "description": "Light theme mode option."
+  },
+  "system": {
+    "message": "Система",
+    "description": "System theme mode option that follows OS settings."
+  },
+  "dark": {
+    "message": "Тъмен",
+    "description": "Dark theme mode option."
+  },
+  "popup_setting_header": {
+    "message": "Изскачащ прозорец",
+    "description": "The main header for the popup setting section."
+  },
+  "popup_size_header": {
+    "message": "Размер на изкачащия прозорец",
+    "description": "Heading for the popup size settings."
+  },
+  "popup_size_description": {
+    "message": "Височина: 200-600px, Ширина: 400-800px задължително.",
+    "description": "Notes or cautionary advice regarding the settings for the popup size."
+  },
+  "toolbar_setting_header": {
+    "message": "Лента с инструменти",
+    "description": "The main header for the toolbar setting section."
+  },
+  "toolbar_icon_click_behavior_setting_header": {
+    "message": "Изберете кой изглед да се отвори, когато кликнете върху иконата на лентата с инструменти.",
+    "description": "Heading for the toolbar icon click behavior settings."
+  },
+  "toolbar_icon_click_behavior_select_popup": {
+    "message": "Изскачащ прозорец",
+    "description": "Option to open the popup when the toolbar icon is clicked."
+  },
+  "toolbar_icon_click_behavior_select_side_panel": {
+    "message": "Страничен панел",
+    "description": "Option to open the side panel when the toolbar icon is clicked."
+  },
+  "scale": {
+    "message": "Скала",
+    "description": "Heading for the input form to adjust the scale of elements within the popup."
+  },
+  "height": {
+    "message": "Височина",
+    "description": "Heading for the height input form in the popup size settings."
+  },
+  "width": {
+    "message": "Ширина",
+    "description": "Heading for the width input form in the popup size settings."
+  },
+  "save": {
+    "message": "Запази",
+    "description": "Text for the save button in the settings form."
+  },
+  "saving": {
+    "message": "Запазване",
+    "description": "Text displayed on the save button in the settings form when saving is in progress."
+  },
+  "saved_successfully": {
+    "message": "Промените са запазени.",
+    "description": "Message displayed in a toast notification when settings are successfully saved in the settings form."
+  },
+  "saved_error": {
+    "message": "Промените не са запазени. Моля опитайте отново.",
+    "description": "Message displayed in a toast notification when settings fail to save in the settings form."
+  },
+  "popup_size_validation_error_value_format": {
+    "message": "Въведете число.",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "popup_size_validation_error_value_range": {
+    "message": "Стойността на височината трябва да бъде зададена между 200 и 600, а стойността на ширината трябва да бъде зададена между 400 и 800.",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "tab_cleaner_validation_error_value_format": {
+    "message": "Въведете положително число.",
+    "description": "Error message displayed for validation issues in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "add_tab": {
+    "message": "Добавяне на раздел",
+    "description": "Action to add a new tab."
+  },
+  "edit_title": {
+    "message": "Редактиране на заглавието",
+    "description": "Action to edit the title of an item."
+  },
+  "open": {
+    "message": "Отвори",
+    "description": "Action to open the selected item."
+  },
+  "remove": {
+    "message": "Премахни",
+    "description": "Action to remove the selected item."
+  },
+  "to_select": {
+    "message": "за избор",
+    "description": "Instruction for selecting an item in the search dialog footer."
+  },
+  "to_navigate": {
+    "message": "за навигация",
+    "description": "Instruction for navigating between items in the search dialog footer."
+  },
+  "to_close": {
+    "message": "за затваряне",
+    "description": "Instruction for closing the search dialog in the footer."
+  },
+  "badge_header": {
+    "message": "Брояч на раздели",
+    "description": "Heading of the tab count badge settings"
+  },
+  "badge_background_color": {
+    "message": "Цвят на фона",
+    "description": "Badge background color label"
+  },
+  "badge_text_color": {
+    "message": "Цвят на текста",
+    "description": "Badge text color label"
+  },
+  "badge_preview": {
+    "message": "Преглед",
+    "description": "Badge appearance preview label"
+  },
+  "badge_apply": {
+    "message": "Прилагане",
+    "description": "Apply badge settings"
+  },
+  "badge_reset_colors": {
+    "message": "Цветове по подразбиране",
+    "description": "Reset badge colors to defaults"
+  },
+  "badge_saved": {
+    "message": "Запазено",
+    "description": "Badge settings saved confirmation"
+  },
+  "badge_error": {
+    "message": "Настройките на брояча не можаха да бъдат заредени или запазени.",
+    "description": "Badge settings load or save error"
+  },
+  "badge_window_tab": {
+    "message": "Прозорец $WINDOW$: $COUNT$ раздел",
+    "description": "Tooltip line for a browser window containing one tab",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "badge_window_tabs": {
+    "message": "Прозорец $WINDOW$: $COUNT$ раздела",
+    "description": "Tooltip line for a browser window containing multiple tabs",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "recently_closed_header": {
+    "message": "Наскоро затворени раздели",
+    "description": "Heading for recently closed tabs"
+  },
+  "recently_closed_empty": {
+    "message": "Няма наскоро затворени раздели или прозорци.",
+    "description": "Empty state for recently closed sessions"
+  },
+  "recently_closed_load_error": {
+    "message": "Неуспешно зареждане на наскоро затворените раздели.",
+    "description": "Error loading recently closed sessions"
+  },
+  "recently_closed_restore_error": {
+    "message": "Записът не може да бъде възстановен.",
+    "description": "Error restoring a closed session"
+  },
+  "recently_closed_restore": {
+    "message": "Възстановяване",
+    "description": "Restore action for a closed session"
+  },
+  "recently_closed_untitled": {
+    "message": "Раздел без заглавие",
+    "description": "Fallback title of a closed tab"
+  },
+  "recently_closed_window": {
+    "message": "Затворен прозорец (раздели: $COUNT$)",
+    "description": "Title of a closed window",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "search_tabs_and_bookmarks": {
+    "message": "Търсене на раздели и отметки"
+  },
+  "search_bookmarks": {
+    "message": "Търсене на отметки"
+  },
+  "bookmarks_header": {
+    "message": "Отметки"
+  },
+  "bookmarks_load_error": {
+    "message": "Отметките не можаха да се заредят."
+  },
+  "bookmarks_open_error": {
+    "message": "Отметката не можа да се отвори."
+  },
+  "bookmarks_show_more": {
+    "message": "Покажи още"
+  },
+  "header_menu": {
+    "message": "Още опции"
+  },
+  "header_back": {
+    "message": "Назад"
+  },
+  "header_clear_search": {
+    "message": "Изчистване на търсенето"
+  },
+  "font_size": {
+    "message": "Font size"
+  },
+  "font_size_default": {
+    "message": "Default"
+  },
+  "font_size_shortcuts": {
+    "message": "Ctrl + mouse wheel: change font size · Ctrl + 0: restore default. Applies to popup, dashboard and side panel."
+  },
+  "theme_color_accent": {
+    "message": "Акцентен цвят",
+    "description": "Label for primary accent color."
+  },
+  "theme_color_toolbar": {
+    "message": "Отделен цвят за горната лента",
+    "description": "Toggle to select an independent upper toolbar color."
+  },
+  "theme_color_toolbar_inherited": {
+    "message": "Използва облика на темата.",
+    "description": "Hint when the toolbar follows the theme."
+  },
+  "theme_color_custom": {
+    "message": "Персонализиран цвят",
+    "description": "Accessible label for custom color picker."
+  },
+  "theme_color_apply": {
+    "message": "Приложи",
+    "description": "Button to apply a HEX color."
+  },
+  "theme_color_reset": {
+    "message": "По подразбиране",
+    "description": "Button to restore the default accent color."
+  },
+  "theme_color_invalid_hex": {
+    "message": "Въведете валиден HEX цвят (напр. #1769aa).",
+    "description": "Validation help for a six-digit HEX color."
+  },
+  "theme_color_name_grey": {
+    "message": "Сиво",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_bluegrey": {
+    "message": "Синьо-сиво",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_navy": {
+    "message": "Тъмносиньо",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_blue": {
+    "message": "Синьо",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightblue": {
+    "message": "Светлосиньо",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_indigo": {
+    "message": "Индиго",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeppurple": {
+    "message": "Тъмнолилаво",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_purple": {
+    "message": "Лилаво",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_plum": {
+    "message": "Слива",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_pink": {
+    "message": "Розово",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_burgundy": {
+    "message": "Бордо",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_red": {
+    "message": "Червено",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeporange": {
+    "message": "Червено-оранжево",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_orange": {
+    "message": "Оранжево",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_amber": {
+    "message": "Кехлибар",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_yellow": {
+    "message": "Жълто",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_olive": {
+    "message": "Маслинено",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lime": {
+    "message": "Лайм",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightgreen": {
+    "message": "Светлозелено",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_green": {
+    "message": "Зелено",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_forest": {
+    "message": "Горско зелено",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_teal": {
+    "message": "Синьо-зелено",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_cyan": {
+    "message": "Циан",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_brown": {
+    "message": "Кафяво",
+    "description": "Name of a theme color swatch."
+  },
+  "backup_title": {
+    "message": "JSON backup"
+  },
+  "backup_export": {
+    "message": "Export JSON"
+  },
+  "backup_import": {
+    "message": "Import JSON"
+  },
+  "backup_description": {
+    "message": "Back up saved windows and tab groups or transfer them to another computer. The JSON file contains tab titles and addresses. Keep it private."
+  },
+  "backup_choose": {
+    "message": "Choose JSON file"
+  },
+  "backup_merge": {
+    "message": "Merge – keep existing entries"
+  },
+  "backup_replace": {
+    "message": "Replace – overwrite existing entries"
+  },
+  "backup_replace_warning": {
+    "message": "All saved windows and groups will be replaced by the backup. Open browser tabs and other settings remain unchanged."
+  },
+  "backup_confirm": {
+    "message": "I confirm replacing the saved entries."
+  },
+  "backup_apply": {
+    "message": "Import backup"
+  },
+  "backup_invalid": {
+    "message": "The file is not a valid or supported TabTakt backup. Nothing was changed."
+  },
+  "backup_too_large": {
+    "message": "The JSON file is larger than 20 MB."
+  },
+  "backup_export_error": {
+    "message": "Could not create the JSON backup."
+  },
+  "backup_import_error": {
+    "message": "Could not import the backup. Check available browser storage."
+  },
+  "backup_imported": {
+    "message": "Import complete."
+  },
+  "backup_counts": {
+    "message": "Windows: $WINDOWS$ · Groups: $GROUPS$",
+    "placeholders": {
+      "windows": {
+        "content": "$1",
+        "example": "3"
+      },
+      "groups": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "backup_added": {
+    "message": "Import complete. Newly added:"
+  },
+  "search_matches_open_tabs": {
+    "message": "Отворени раздели: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_recently_closed": {
+    "message": "Наскоро затворени записи: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_bookmarks": {
+    "message": "Отметки: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_recently_closed": {
+    "message": "Търсене в наскоро затворени раздели",
+    "description": "Placeholder for searching recently closed tabs and windows."
+  },
+  "resolve_all_duplicates": {
+    "message": "Премахване на всички дубликати",
+    "description": "Window menu item to manually close all duplicate tabs across windows."
+  },
+  "resolve_all_duplicates_result": {
+    "message": "Затворени дублирани раздели: $COUNT$",
+    "description": "Number of duplicate tabs closed by manual cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_partial": {
+    "message": "Затворени дублирани раздели: $COUNT$. Някои раздели не можаха да бъдат затворени.",
+    "description": "Partial result of manual duplicate cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_empty": {
+    "message": "Няма дублирани раздели за затваряне.",
+    "description": "No removable duplicate tabs were found."
+  },
+  "resolve_all_duplicates_error": {
+    "message": "Неуспешно премахване на дубликатите.",
+    "description": "Manual duplicate cleanup failed."
+  },
+  "rate_tabtakt": {
+    "message": "Оценете TabTakt",
+    "description": "Open the TabTakt review page voluntarily"
+  },
+  "badge_total_tabs": {
+    "message": "Общо: $COUNT$ раздела",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  },
+  "badge_total_tab": {
+    "message": "Общо: $COUNT$ раздел",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  }
+}

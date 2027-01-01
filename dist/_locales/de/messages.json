@@ -1,0 +1,860 @@
+{
+  "app_name": {
+    "message": "TabTakt – Tab Manager & Live Tab Counter",
+    "description": "The name of the application. Shown in the web store."
+  },
+  "app_name_short": {
+    "message": "TabTakt",
+    "description": "The short name of the application. Shown at the top of the dropdown menu."
+  },
+  "app_desc": {
+    "message": "Tab-Manager mit Live-Tab-Zähler, Tab-Gruppen, Lesezeichensuche, Duplikatbereinigung, Sitzungsverwaltung und JSON-Backup.",
+    "description": "The short description of the application. Shown in the web store."
+  },
+  "window": {
+    "message": "Fenster",
+    "description": "Used as a heading for window tabs in the popup. For example, it is used as 'Window1', 'Window2', etc."
+  },
+  "current_window": {
+    "message": "Aktuelles Fenster",
+    "description": "Used as a heading within the popup to indicate the current window in the window tabs section."
+  },
+  "add_window": {
+    "message": "Fenster hinzufügen",
+    "description": "Text used to display the action for adding a window"
+  },
+  "save_window": {
+    "message": "Fenster speichern",
+    "description": "Text used to display the action for save a window"
+  },
+  "save_all_windows": {
+    "message": "Alle Fenster speichern",
+    "description": "Text used to display the action for save all windows"
+  },
+  "merge_right_window": {
+    "message": "Nach rechts zusammenführen",
+    "description": "Text used to display the action for merge a right window"
+  },
+  "merge_left_window": {
+    "message": "Nach links zusammenführen",
+    "description": "Text used to display the action for merge a left window"
+  },
+  "close_window": {
+    "message": "Fenster schließen",
+    "description": "Text used to display the action for closing a window"
+  },
+  "no_stored_window_header": {
+    "message": "Keine gespeicherten Fenster",
+    "description": "Used to show when stored window is empty."
+  },
+  "no_stored_window_description": {
+    "message": "Sobald Sie ein Fenster aus der Liste speichern, können Sie es hier wiederherstellen.",
+    "description": "Used to show when stored window is empty."
+  },
+  "save_current_window": {
+    "message": "Aktuelles Fenster speichern",
+    "description": "Text used to display the action for save the current window"
+  },
+  "new_tab_title_form_placeholder_to_stored": {
+    "message": "Titel (automatisch aus URL ausgefüllt)",
+    "description": "Text used to display the action for save a new tab to stored window/group"
+  },
+  "pinned": {
+    "message": "Angepinnt",
+    "description": "Used as a heading for grouping and displaying pinned tabs together."
+  },
+  "tab_group": {
+    "message": "Gruppe",
+    "description": "Used as a heading for Tab Group."
+  },
+  "no_stored_tab_group_header": {
+    "message": "Keine gespeicherten Gruppen",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "no_stored_tab_group_description": {
+    "message": "Sobald Sie eine Gruppe aus der Liste speichern, können Sie sie hier wiederherstellen.",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "month": {
+    "message": "Monat",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 month ago'."
+  },
+  "months": {
+    "message": "Monate",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 months ago'."
+  },
+  "week": {
+    "message": "Woche",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 week ago'."
+  },
+  "weeks": {
+    "message": "Wochen",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 weeks ago'."
+  },
+  "day": {
+    "message": "Tag",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 day ago'."
+  },
+  "days": {
+    "message": "Tage",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 days ago'."
+  },
+  "hour": {
+    "message": "Stunde",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 hour ago'."
+  },
+  "hours": {
+    "message": "Stunden",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 hours ago'."
+  },
+  "min": {
+    "message": "Minute",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 min ago'."
+  },
+  "mins": {
+    "message": "Minuten",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "sec": {
+    "message": "Sekunde",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 sec ago'."
+  },
+  "secs": {
+    "message": "Sekunden",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 secs ago'."
+  },
+  "ago": {
+    "message": "Vor",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "url": {
+    "message": "URL",
+    "description": "Used for url"
+  },
+  "cancel": {
+    "message": "Abbrechen",
+    "description": "Used for cancel"
+  },
+  "add": {
+    "message": "Hinzufügen",
+    "description": "Used for add"
+  },
+  "search_tabs": {
+    "message": "Suche Tab(s)",
+    "description": "Displayed as a placeholder in the tab search form."
+  },
+  "no_results_found": {
+    "message": "Keine Ergebnisse gefunden",
+    "description": "Displayed when no results are found during a tab search."
+  },
+  "group_tabs_search_result_tabs": {
+    "message": "Tabs gruppieren",
+    "description": "Displayed as a button for the search results in the tab group."
+  },
+  "group_tabs_search_result_tabs_description": {
+    "message": "Gruppiert alle Suchtreffer aus geöffneten Tabs, Lesezeichen und kürzlich geschlossenen Tabs in einer gemeinsamen Gruppe mit dem Suchbegriff als Namen. Angeheftete Tabs bleiben unberührt.",
+    "description": "Displayed as a description for the button to group tabs in the search results."
+  },
+  "group_search_error": {
+    "message": "Einige oder alle Treffer konnten nicht gruppiert werden. Bereits geöffnete oder wiederhergestellte Tabs bleiben erhalten.",
+    "description": "Search result grouping action or feedback."
+  },
+  "group_search_confirm": {
+    "message": "Bis zu $COUNT$ passende Seiten öffnen oder wiederherstellen und gruppieren?",
+    "description": "Search result grouping action or feedback.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "open_side_panel": {
+    "message": "Seitenpanel öffnen",
+    "description": "Action text to open the side panel."
+  },
+  "close_side_panel": {
+    "message": "Seitenleiste schließen",
+    "description": "Action text to close the side panel."
+  },
+  "open_dashboard": {
+    "message": "Dashboard öffnen",
+    "description": "Action text to open the dashboard."
+  },
+  "project_page": {
+    "message": "Projektseite",
+    "description": "Opens the TabTakt project page on GitHub"
+  },
+  "copy_url": {
+    "message": "Kopiere URL",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "duplicate_tab": {
+    "message": "Duplikat",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_next": {
+    "message": "Neuen Tab daneben hinzufügen",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_group": {
+    "message": "Neuen Tab in Gruppe hinzufügen",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_window": {
+    "message": "Neuen Tab hinzufügen",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "pin": {
+    "message": "Anpinnen",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "unpin": {
+    "message": "Lösen",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_to_new_group": {
+    "message": "Zur neuen Gruppe hinzufügen",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "remove_from_group": {
+    "message": "Aus Gruppe entfernen",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "screenshot_visible_area": {
+    "message": "Screenshot sichtbarer Bereich",
+    "description": "Displayed within the action menu for highlighted tab."
+  },
+  "save_tab_group": {
+    "message": "Gruppe speichern",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "ungroup": {
+    "message": "Gruppierung aufheben",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "close_group": {
+    "message": "Gruppe schließen",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "unpin_all": {
+    "message": "Alle lösen",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "close_all": {
+    "message": "Alle schließen",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "duplicated": {
+    "message": "Doppelt",
+    "description": "Displayed next to the tab title if the same tab exists across the entire window."
+  },
+  "resolve_duplicates": {
+    "message": "Duplikate auflösen",
+    "description": "Text displayed on hover over the duplicate chip next to the tab, an action to resolve duplicate tabs."
+  },
+  "cleanup_tabs_header": {
+    "message": "Tabs aufräumen",
+    "description": "Heading for the Cleanup Tabs feature."
+  },
+  "tab_cleaner_header": {
+    "message": "Ungenutzte Tabs automatisch bereinigen",
+    "description": "Heading for the feature that automatically close tabs that have not been used for a set period of time."
+  },
+  "tab_cleaner_description": {
+    "message": "Wenn Sie diese Einstellung aktivieren, werden die Tabs automatisch geschlossen, sobald die eingestellte Zeitspanne seit ihrer letzten Aktivierung verstrichen ist.",
+    "description": "Description for the feature that automatically closes tabs that have not been used for a specified period of time."
+  },
+  "duration": {
+    "message": "Dauer",
+    "description": "Heading for the input form to set the duration for automatically closing tabs that have been inactive for a specified period."
+  },
+  "unit": {
+    "message": "Einheit",
+    "description": "Heading for the unit input form used in the feature for automatically closing tabs after a specified period of inactivity."
+  },
+  "duration_unit_day": {
+    "message": "Tag",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "duration_unit_hour": {
+    "message": "Stunden",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "options_navigation_save_and_restore": {
+    "message": "Speichern & Wiederherstellen",
+    "description": "Navigation header for Save & Restore page in options.html"
+  },
+  "options_navigation_tidy_tabs": {
+    "message": "Tabs organisieren",
+    "description": "Navigation header for TidyTabs page in options.html"
+  },
+  "options_navigation_settings": {
+    "message": "Einstellungen",
+    "description": "Navigation header for Settings page in options.html"
+  },
+  "tab_grouping_header": {
+    "message": "Tab-Gruppierung",
+    "description": "The main header for the tab grouping section."
+  },
+  "tab_grouping_group_tabs_now": {
+    "message": "Tabs jetzt gruppieren",
+    "description": "Button text to trigger immediate tab grouping."
+  },
+  "tab_grouping_group_tabs_automatically": {
+    "message": "Tabs automatisch gruppieren",
+    "description": "Switch label for enabling/disabling automatic tab grouping."
+  },
+  "tab_grouping_detail_settings_subheader": {
+    "message": "Detaillierte Einstellungen",
+    "description": "Subheader for detailed tab grouping settings."
+  },
+  "tab_grouping_auto_collapse_unused_tab_groups": {
+    "message": "Unbenutzte Tab-Gruppen automatisch einklappen",
+    "description": "Option to automatically collapse tab groups that are not in use."
+  },
+  "tab_grouping_auto_ungroup_single_tab_groups": {
+    "message": "Einzel-Tab-Gruppen automatisch auflösen",
+    "description": "Option to automatically ungroup tab groups that contain only one tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only": {
+    "message": "Automatische Gruppierung nur auf den aktiven Tab beschränken",
+    "description": "Option to apply automatic tab grouping only to the currently active tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only_description": {
+    "message": "Wenn aktiviert, werden neu geöffnete Tabs vom aktuellen Tab, wie Links oder Lesezeichen, nicht automatisch gruppiert.",
+    "description": "Details how enabling this option will exclude tabs opened from the current one from automatic grouping."
+  },
+  "tab_grouping_sort_groups_alphabetically": {
+    "message": "Gruppen alphabetisch sortieren",
+    "description": "Label for sorting groups."
+  },
+  "tab_grouping_group_tabs_by": {
+    "message": "Tabs gruppieren nach",
+    "description": "Label for selecting the criterion for tab grouping."
+  },
+  "tab_grouping_group_tabs_by_menu_item_domain": {
+    "message": "Domain",
+    "description": "Option to group tabs by domain."
+  },
+  "tab_grouping_group_tabs_by_menu_item_subdomain": {
+    "message": "Subdomain",
+    "description": "Option to group tabs by subdomain."
+  },
+  "theme_color_setting_header": {
+    "message": "Designfarben",
+    "description": "Heading of appearance color settings."
+  },
+  "mode": {
+    "message": "Modus",
+    "description": "Label for theme mode selection."
+  },
+  "light": {
+    "message": "Hell",
+    "description": "Light theme mode option."
+  },
+  "system": {
+    "message": "System",
+    "description": "System theme mode option that follows OS settings."
+  },
+  "dark": {
+    "message": "Dunkel",
+    "description": "Dark theme mode option."
+  },
+  "popup_setting_header": {
+    "message": "Popup",
+    "description": "The main header for the popup setting section."
+  },
+  "popup_size_header": {
+    "message": "Popup-Fenstergröße",
+    "description": "Heading for the popup size settings."
+  },
+  "popup_size_description": {
+    "message": "Höhe: 200-600px, Breite: 400-800px erforderlich.",
+    "description": "Notes or cautionary advice regarding the settings for the popup size."
+  },
+  "toolbar_setting_header": {
+    "message": "Symbolleiste",
+    "description": "The main header for the toolbar setting section."
+  },
+  "toolbar_icon_click_behavior_setting_header": {
+    "message": "Wählen Sie aus, welche Ansicht geöffnet werden soll, wenn auf das Symbol in der Symbolleiste geklickt wird.",
+    "description": "Heading for the toolbar icon click behavior settings."
+  },
+  "toolbar_icon_click_behavior_select_popup": {
+    "message": "Popup",
+    "description": "Option to open the popup when the toolbar icon is clicked."
+  },
+  "toolbar_icon_click_behavior_select_side_panel": {
+    "message": "Seitenbereich",
+    "description": "Option to open the side panel when the toolbar icon is clicked."
+  },
+  "scale": {
+    "message": "Skalierung",
+    "description": "Heading for the input form to adjust the scale of elements within the popup."
+  },
+  "height": {
+    "message": "Höhe",
+    "description": "Heading for the height input form in the popup size settings."
+  },
+  "width": {
+    "message": "Breite",
+    "description": "Heading for the width input form in the popup size settings."
+  },
+  "save": {
+    "message": "Speichern",
+    "description": "Text for the save button in the settings form."
+  },
+  "saving": {
+    "message": "gespeichert",
+    "description": "Text displayed on the save button in the settings form when saving is in progress."
+  },
+  "saved_successfully": {
+    "message": "Einstellungen erfolgreich gespeichert.",
+    "description": "Message displayed in a toast notification when settings are successfully saved in the settings form."
+  },
+  "saved_error": {
+    "message": "Die Einstellung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.",
+    "description": "Message displayed in a toast notification when settings fail to save in the settings form."
+  },
+  "popup_size_validation_error_value_format": {
+    "message": "Eine ganze Zahl eingeben.",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "popup_size_validation_error_value_range": {
+    "message": "Die Höhe sollte auf einen Wert zwischen 200 und 600 und die Breite auf einen Wert zwischen 400 und 800 eingestellt werden.",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "tab_cleaner_validation_error_value_format": {
+    "message": "Eingabe einer positiven ganzen Zahl.",
+    "description": "Error message displayed for validation issues in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "add_tab": {
+    "message": "Tab hinzufügen",
+    "description": "Action to add a new tab."
+  },
+  "edit_title": {
+    "message": "Titel bearbeiten",
+    "description": "Action to edit the title of an item."
+  },
+  "open": {
+    "message": "Öffnen",
+    "description": "Action to open the selected item."
+  },
+  "remove": {
+    "message": "Entfernen",
+    "description": "Action to remove the selected item."
+  },
+  "to_select": {
+    "message": "auswählen",
+    "description": "Instruction for selecting an item in the search dialog footer."
+  },
+  "to_navigate": {
+    "message": "navigieren",
+    "description": "Instruction for navigating between items in the search dialog footer."
+  },
+  "to_close": {
+    "message": "schließen",
+    "description": "Instruction for closing the search dialog in the footer."
+  },
+  "badge_header": {
+    "message": "Tab-Zähler (Badge)",
+    "description": "Heading of the tab count badge settings"
+  },
+  "badge_background_color": {
+    "message": "Hintergrundfarbe",
+    "description": "Badge background color label"
+  },
+  "badge_text_color": {
+    "message": "Schriftfarbe",
+    "description": "Badge text color label"
+  },
+  "badge_preview": {
+    "message": "Vorschau",
+    "description": "Badge appearance preview label"
+  },
+  "badge_apply": {
+    "message": "Übernehmen",
+    "description": "Apply badge settings"
+  },
+  "badge_reset_colors": {
+    "message": "Standardfarben",
+    "description": "Reset badge colors to defaults"
+  },
+  "badge_saved": {
+    "message": "Gespeichert",
+    "description": "Badge settings saved confirmation"
+  },
+  "badge_error": {
+    "message": "Badge-Einstellungen konnten nicht geladen oder gespeichert werden.",
+    "description": "Badge settings load or save error"
+  },
+  "badge_window_tab": {
+    "message": "Fenster $WINDOW$: $COUNT$ Tab",
+    "description": "Tooltip line for a browser window containing one tab",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "badge_window_tabs": {
+    "message": "Fenster $WINDOW$: $COUNT$ Tabs",
+    "description": "Tooltip line for a browser window containing multiple tabs",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "recently_closed_header": {
+    "message": "Kürzlich geschlossene Tabs",
+    "description": "Heading for recently closed tabs"
+  },
+  "recently_closed_empty": {
+    "message": "Keine kürzlich geschlossenen Tabs oder Fenster.",
+    "description": "Empty state for recently closed sessions"
+  },
+  "recently_closed_load_error": {
+    "message": "Kürzlich geschlossene Tabs konnten nicht geladen werden.",
+    "description": "Error loading recently closed sessions"
+  },
+  "recently_closed_restore_error": {
+    "message": "Dieser Eintrag konnte nicht wiederhergestellt werden.",
+    "description": "Error restoring a closed session"
+  },
+  "recently_closed_restore": {
+    "message": "Wiederherstellen",
+    "description": "Restore action for a closed session"
+  },
+  "recently_closed_untitled": {
+    "message": "Tab ohne Titel",
+    "description": "Fallback title of a closed tab"
+  },
+  "recently_closed_window": {
+    "message": "Geschlossenes Fenster ($COUNT$ Tabs)",
+    "description": "Title of a closed window",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "search_tabs_and_bookmarks": {
+    "message": "Tabs & Lesezeichen suchen"
+  },
+  "search_bookmarks": {
+    "message": "Lesezeichen suchen"
+  },
+  "bookmarks_header": {
+    "message": "Lesezeichen"
+  },
+  "bookmarks_load_error": {
+    "message": "Lesezeichen konnten nicht geladen werden."
+  },
+  "bookmarks_open_error": {
+    "message": "Dieses Lesezeichen konnte nicht geöffnet werden."
+  },
+  "bookmarks_show_more": {
+    "message": "Mehr anzeigen"
+  },
+  "header_menu": {
+    "message": "Weitere Optionen"
+  },
+  "header_back": {
+    "message": "Zurück"
+  },
+  "header_clear_search": {
+    "message": "Suche leeren"
+  },
+  "font_size": {
+    "message": "Schriftgröße"
+  },
+  "font_size_default": {
+    "message": "Standard"
+  },
+  "font_size_shortcuts": {
+    "message": "Strg + Mausrad: Schriftgröße ändern · Strg + 0: Standard wiederherstellen. Gilt für Popup, Dashboard und Seitenleiste."
+  },
+  "theme_color_accent": {
+    "message": "Akzentfarbe",
+    "description": "Label for primary accent color."
+  },
+  "theme_color_toolbar": {
+    "message": "Eigene Farbe für die obere Symbolleiste",
+    "description": "Toggle to select an independent upper toolbar color."
+  },
+  "theme_color_toolbar_inherited": {
+    "message": "Verwendet das Design des Add-ons.",
+    "description": "Hint when the toolbar follows the theme."
+  },
+  "theme_color_custom": {
+    "message": "Benutzerdefinierte Farbe",
+    "description": "Accessible label for custom color picker."
+  },
+  "theme_color_apply": {
+    "message": "Übernehmen",
+    "description": "Button to apply a HEX color."
+  },
+  "theme_color_reset": {
+    "message": "Standard",
+    "description": "Button to restore the default accent color."
+  },
+  "theme_color_invalid_hex": {
+    "message": "Gültigen HEX-Farbwert eingeben (z. B. #1769aa).",
+    "description": "Validation help for a six-digit HEX color."
+  },
+  "theme_color_name_grey": {
+    "message": "Grau",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_bluegrey": {
+    "message": "Blaugrau",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_navy": {
+    "message": "Marineblau",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_blue": {
+    "message": "Blau",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightblue": {
+    "message": "Hellblau",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_indigo": {
+    "message": "Indigo",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeppurple": {
+    "message": "Dunkelviolett",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_purple": {
+    "message": "Violett",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_plum": {
+    "message": "Pflaume",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_pink": {
+    "message": "Pink",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_burgundy": {
+    "message": "Bordeaux",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_red": {
+    "message": "Rot",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeporange": {
+    "message": "Rotorange",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_orange": {
+    "message": "Orange",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_amber": {
+    "message": "Bernstein",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_yellow": {
+    "message": "Gelb",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_olive": {
+    "message": "Oliv",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lime": {
+    "message": "Limette",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightgreen": {
+    "message": "Hellgrün",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_green": {
+    "message": "Grün",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_forest": {
+    "message": "Waldgrün",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_teal": {
+    "message": "Petrol",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_cyan": {
+    "message": "Cyan",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_brown": {
+    "message": "Braun",
+    "description": "Name of a theme color swatch."
+  },
+  "backup_title": {
+    "message": "JSON-Sicherung"
+  },
+  "backup_export": {
+    "message": "JSON exportieren"
+  },
+  "backup_import": {
+    "message": "JSON importieren"
+  },
+  "backup_description": {
+    "message": "Sichere gespeicherte Fenster und Tab-Gruppen oder übertrage sie auf einen anderen Computer. Die JSON-Datei enthält Tab-Titel und Adressen. Bewahre sie sicher auf."
+  },
+  "backup_choose": {
+    "message": "JSON-Datei auswählen"
+  },
+  "backup_merge": {
+    "message": "Ergänzen – vorhandene Einträge behalten"
+  },
+  "backup_replace": {
+    "message": "Ersetzen – vorhandene Einträge überschreiben"
+  },
+  "backup_replace_warning": {
+    "message": "Alle bisher gespeicherten Fenster und Gruppen werden durch die Sicherung ersetzt. Geöffnete Browser-Tabs und andere Einstellungen bleiben unverändert."
+  },
+  "backup_confirm": {
+    "message": "Ich bestätige das Ersetzen der gespeicherten Einträge."
+  },
+  "backup_apply": {
+    "message": "Sicherung importieren"
+  },
+  "backup_invalid": {
+    "message": "Die Datei ist keine gültige oder unterstützte TabTakt-Sicherung. Es wurde nichts geändert."
+  },
+  "backup_too_large": {
+    "message": "Die JSON-Datei ist größer als 20 MB."
+  },
+  "backup_export_error": {
+    "message": "Die JSON-Sicherung konnte nicht erstellt werden."
+  },
+  "backup_import_error": {
+    "message": "Die Sicherung konnte nicht importiert werden. Prüfe den verfügbaren Browser-Speicher."
+  },
+  "backup_imported": {
+    "message": "Import abgeschlossen."
+  },
+  "backup_counts": {
+    "message": "Fenster: $WINDOWS$ · Gruppen: $GROUPS$",
+    "placeholders": {
+      "windows": {
+        "content": "$1",
+        "example": "3"
+      },
+      "groups": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "backup_added": {
+    "message": "Import abgeschlossen. Neu hinzugefügt:"
+  },
+  "search_matches_open_tabs": {
+    "message": "Geöffnete Tabs: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_recently_closed": {
+    "message": "Kürzlich geschlossene Einträge: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_bookmarks": {
+    "message": "Lesezeichen: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_recently_closed": {
+    "message": "Kürzlich geschlossene Tabs suchen",
+    "description": "Placeholder for searching recently closed tabs and windows."
+  },
+  "resolve_all_duplicates": {
+    "message": "Alle Duplikate auflösen",
+    "description": "Window menu item to manually close all duplicate tabs across windows."
+  },
+  "resolve_all_duplicates_result": {
+    "message": "Geschlossene Duplikate: $COUNT$",
+    "description": "Number of duplicate tabs closed by manual cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_partial": {
+    "message": "Geschlossene Duplikate: $COUNT$. Einige Tabs konnten nicht geschlossen werden.",
+    "description": "Partial result of manual duplicate cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_empty": {
+    "message": "Keine auflösbaren Duplikate gefunden.",
+    "description": "No removable duplicate tabs were found."
+  },
+  "resolve_all_duplicates_error": {
+    "message": "Duplikate konnten nicht bereinigt werden.",
+    "description": "Manual duplicate cleanup failed."
+  },
+  "rate_tabtakt": {
+    "message": "TabTakt bewerten",
+    "description": "Open the TabTakt review page voluntarily"
+  },
+  "badge_total_tabs": {
+    "message": "Gesamt: $COUNT$ Tabs",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  },
+  "badge_total_tab": {
+    "message": "Gesamt: $COUNT$ Tab",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  }
+}

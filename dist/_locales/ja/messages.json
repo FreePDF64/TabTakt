@@ -1,0 +1,860 @@
+{
+  "app_name": {
+    "message": "TabTakt – Tab Manager & Live Tab Counter",
+    "description": "The name of the application. Shown in the web store."
+  },
+  "app_name_short": {
+    "message": "TabTakt",
+    "description": "The short name of the application. Shown at the top of the dropdown menu."
+  },
+  "app_desc": {
+    "message": "タブマネージャー。リアルタイムのタブ数、グループ、ブックマーク検索、重複タブの削除、セッションの復元。",
+    "description": "The short description of the application. Shown in the web store."
+  },
+  "window": {
+    "message": "ウィンドウ",
+    "description": "Used as a heading for window tabs in the popup. For example, it is used as 'Window1', 'Window2', etc."
+  },
+  "current_window": {
+    "message": "現在のウィンドウ",
+    "description": "Used as a heading within the popup to indicate the current window in the window tabs section."
+  },
+  "add_window": {
+    "message": "ウィンドウを追加",
+    "description": "Text used to display the action for adding a window"
+  },
+  "save_window": {
+    "message": "ウィンドウを保存",
+    "description": "Text used to display the action for save a window"
+  },
+  "save_all_windows": {
+    "message": "すべてのウィンドウを保存",
+    "description": "Text used to display the action for save all windows"
+  },
+  "merge_right_window": {
+    "message": "右にマージ",
+    "description": "Text used to display the action for merge a right window"
+  },
+  "merge_left_window": {
+    "message": "左にマージ",
+    "description": "Text used to display the action for merge a left window"
+  },
+  "close_window": {
+    "message": "ウィンドウを閉じる",
+    "description": "Text used to display the action for closing a window"
+  },
+  "no_stored_window_header": {
+    "message": "保存されたウィンドウはありません",
+    "description": "Used to show when stored window is empty."
+  },
+  "no_stored_window_description": {
+    "message": "リストからウィンドウを保存すると、ここで復元することができます。",
+    "description": "Used to show when stored window is empty."
+  },
+  "save_current_window": {
+    "message": "現在のウィンドウを保存",
+    "description": "Text used to display the action for save the current window"
+  },
+  "new_tab_title_form_placeholder_to_stored": {
+    "message": "タイトル (URLから自動入力)",
+    "description": "Text used to display the action for save a new tab to stored window/group"
+  },
+  "pinned": {
+    "message": "固定タブ",
+    "description": "Used as a heading for grouping and displaying pinned tabs together."
+  },
+  "tab_group": {
+    "message": "グループ",
+    "description": "Used as a heading for Tab Group."
+  },
+  "no_stored_tab_group_header": {
+    "message": "保存されたグループはありません",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "no_stored_tab_group_description": {
+    "message": "リストからグループを保存すると、ここで復元することができます。",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "month": {
+    "message": "ヶ月",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 month ago'."
+  },
+  "months": {
+    "message": "ヶ月",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 months ago'."
+  },
+  "week": {
+    "message": "週間",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 week ago'."
+  },
+  "weeks": {
+    "message": "週間",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 weeks ago'."
+  },
+  "day": {
+    "message": "日",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 day ago'."
+  },
+  "days": {
+    "message": "日",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 days ago'."
+  },
+  "hour": {
+    "message": "時間",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 hour ago'."
+  },
+  "hours": {
+    "message": "時間",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 hours ago'."
+  },
+  "min": {
+    "message": "分",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 min ago'."
+  },
+  "mins": {
+    "message": "分",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "sec": {
+    "message": "秒",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 sec ago'."
+  },
+  "secs": {
+    "message": "秒",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 secs ago'."
+  },
+  "ago": {
+    "message": "前",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "url": {
+    "message": "URL",
+    "description": "Used for url"
+  },
+  "cancel": {
+    "message": "キャンセル",
+    "description": "Used for cancel"
+  },
+  "add": {
+    "message": "追加",
+    "description": "Used for add"
+  },
+  "search_tabs": {
+    "message": "タブを検索",
+    "description": "Displayed as a placeholder in the tab search form."
+  },
+  "no_results_found": {
+    "message": "結果が見つかりません",
+    "description": "Displayed when no results are found during a tab search."
+  },
+  "group_tabs_search_result_tabs": {
+    "message": "タブをグループ化",
+    "description": "Displayed as a button for the search results in the tab group."
+  },
+  "group_tabs_search_result_tabs_description": {
+    "message": "一致する開いているタブ、ブックマーク、最近閉じたタブを検索語の名前の1つのグループにまとめます。固定タブは対象外です。",
+    "description": "Displayed as a description for the button to group tabs in the search results."
+  },
+  "group_search_error": {
+    "message": "一部またはすべての結果をグループ化できませんでした。開いたタブや復元したタブは残ります。",
+    "description": "Search result grouping action or feedback."
+  },
+  "group_search_confirm": {
+    "message": "一致するページを最大$COUNT$件開くか復元してグループ化しますか？",
+    "description": "Search result grouping action or feedback.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "open_side_panel": {
+    "message": "サイドパネルを開く",
+    "description": "Action text to open the side panel."
+  },
+  "close_side_panel": {
+    "message": "サイドパネルを閉じる",
+    "description": "Action text to close the side panel."
+  },
+  "open_dashboard": {
+    "message": "ダッシュボードを開く",
+    "description": "Action text to open the dashboard."
+  },
+  "project_page": {
+    "message": "プロジェクトページ",
+    "description": "Opens the TabTakt project page on GitHub"
+  },
+  "copy_url": {
+    "message": "リンクをコピー",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "duplicate_tab": {
+    "message": "複製",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_next": {
+    "message": "隣に新しいタブを追加",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_group": {
+    "message": "グループ内に新しいタブを追加",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_window": {
+    "message": "新しいタブを追加",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "pin": {
+    "message": "固定",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "unpin": {
+    "message": "固定を解除",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_to_new_group": {
+    "message": "新しいグループに追加",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "remove_from_group": {
+    "message": "グループから削除",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "screenshot_visible_area": {
+    "message": "表示範囲をスクリーンショット",
+    "description": "Displayed within the action menu for highlighted tab."
+  },
+  "save_tab_group": {
+    "message": "グループを保存",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "ungroup": {
+    "message": "グループを解除",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "close_group": {
+    "message": "グループを閉じる",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "unpin_all": {
+    "message": "全ての固定を解除",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "close_all": {
+    "message": "タブを全て閉じる",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "duplicated": {
+    "message": "重複",
+    "description": "Displayed next to the tab title if the same tab exists across the entire window."
+  },
+  "resolve_duplicates": {
+    "message": "重複を解消",
+    "description": "Text displayed on hover over the duplicate chip next to the tab, an action to resolve duplicate tabs."
+  },
+  "cleanup_tabs_header": {
+    "message": "タブをクリーンアップ",
+    "description": "Heading for the Cleanup Tabs feature."
+  },
+  "tab_cleaner_header": {
+    "message": "タブの自動整理",
+    "description": "Heading for the feature that automatically close tabs that have not been used for a set period of time."
+  },
+  "tab_cleaner_description": {
+    "message": "この設定を有効にすると、最終アクセスからの経過期間が設定期間を過ぎると自動でタブが閉じられます。",
+    "description": "Description for the feature that automatically closes tabs that have not been used for a specified period of time."
+  },
+  "duration": {
+    "message": "期間",
+    "description": "Heading for the input form to set the duration for automatically closing tabs that have been inactive for a specified period."
+  },
+  "unit": {
+    "message": "単位",
+    "description": "Heading for the unit input form used in the feature for automatically closing tabs after a specified period of inactivity."
+  },
+  "duration_unit_day": {
+    "message": "日",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "duration_unit_hour": {
+    "message": "時間",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "options_navigation_save_and_restore": {
+    "message": "保存と復元",
+    "description": "Navigation header for Save & Restore page in options.html"
+  },
+  "options_navigation_tidy_tabs": {
+    "message": "タブ整理",
+    "description": "Navigation header for TidyTabs page in options.html"
+  },
+  "options_navigation_settings": {
+    "message": "設定",
+    "description": "Navigation header for Settings page in options.html"
+  },
+  "tab_grouping_header": {
+    "message": "タブのグループ化",
+    "description": "The main header for the tab grouping section."
+  },
+  "tab_grouping_group_tabs_now": {
+    "message": "今すぐタブをグループ化",
+    "description": "Button text to trigger immediate tab grouping."
+  },
+  "tab_grouping_group_tabs_automatically": {
+    "message": "タブを自動的にグループ化",
+    "description": "Switch label for enabling/disabling automatic tab grouping."
+  },
+  "tab_grouping_detail_settings_subheader": {
+    "message": "詳細設定",
+    "description": "Subheader for detailed tab grouping settings."
+  },
+  "tab_grouping_auto_collapse_unused_tab_groups": {
+    "message": "使用していないグループを自動的に折りたたむ",
+    "description": "Option to automatically collapse tab groups that are not in use."
+  },
+  "tab_grouping_auto_ungroup_single_tab_groups": {
+    "message": "タブが1つのグループを自動的に解除",
+    "description": "Option to automatically ungroup tab groups that contain only one tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only": {
+    "message": "自動グループの対象を現在のタブのみに限定",
+    "description": "Option to apply automatic tab grouping only to the currently active tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only_description": {
+    "message": "この設定をオンにすると、現在のタブからリンクやブックマークなどで新しく開いたタブを自動グループの対象から外すことができます。",
+    "description": "Details how enabling this option will exclude tabs opened from the current one from automatic grouping."
+  },
+  "tab_grouping_sort_groups_alphabetically": {
+    "message": "グループを名前順に整列する",
+    "description": "Label for sorting groups."
+  },
+  "tab_grouping_group_tabs_by": {
+    "message": "タブのグループ化基準",
+    "description": "Label for selecting the criterion for tab grouping."
+  },
+  "tab_grouping_group_tabs_by_menu_item_domain": {
+    "message": "ドメイン",
+    "description": "Option to group tabs by domain."
+  },
+  "tab_grouping_group_tabs_by_menu_item_subdomain": {
+    "message": "サブドメイン",
+    "description": "Option to group tabs by subdomain."
+  },
+  "theme_color_setting_header": {
+    "message": "デザインの色",
+    "description": "Heading of appearance color settings."
+  },
+  "mode": {
+    "message": "モード",
+    "description": "Label for theme mode selection."
+  },
+  "light": {
+    "message": "ライト",
+    "description": "Light theme mode option."
+  },
+  "system": {
+    "message": "システム",
+    "description": "System theme mode option that follows OS settings."
+  },
+  "dark": {
+    "message": "ダーク",
+    "description": "Dark theme mode option."
+  },
+  "popup_setting_header": {
+    "message": "ポップアップ",
+    "description": "The main header for the popup setting section."
+  },
+  "popup_size_header": {
+    "message": "ポップアップサイズ",
+    "description": "Heading for the popup size settings."
+  },
+  "popup_size_description": {
+    "message": "高さ: 200~600px, 幅: 400~800px の範囲で指定してください。",
+    "description": "Notes or cautionary advice regarding the settings for the popup size."
+  },
+  "toolbar_setting_header": {
+    "message": "ツールバー",
+    "description": "The main header for the toolbar setting section."
+  },
+  "toolbar_icon_click_behavior_setting_header": {
+    "message": "ツールバーのアイコンをクリックしたときにどのビューで開くかを選択してください。",
+    "description": "Heading for the toolbar icon click behavior settings."
+  },
+  "toolbar_icon_click_behavior_select_popup": {
+    "message": "ポップアップ",
+    "description": "Option to open the popup when the toolbar icon is clicked."
+  },
+  "toolbar_icon_click_behavior_select_side_panel": {
+    "message": "サイドパネル",
+    "description": "Option to open the side panel when the toolbar icon is clicked."
+  },
+  "scale": {
+    "message": "スケール",
+    "description": "Heading for the input form to adjust the scale of elements within the popup."
+  },
+  "height": {
+    "message": "高さ",
+    "description": "Heading for the height input form in the popup size settings."
+  },
+  "width": {
+    "message": "幅",
+    "description": "Heading for the width input form in the popup size settings."
+  },
+  "save": {
+    "message": "保存",
+    "description": "Text for the save button in the settings form."
+  },
+  "saving": {
+    "message": "保存中",
+    "description": "Text displayed on the save button in the settings form when saving is in progress."
+  },
+  "saved_successfully": {
+    "message": "保存しました",
+    "description": "Message displayed in a toast notification when settings are successfully saved in the settings form."
+  },
+  "saved_error": {
+    "message": "保存に失敗しました。再度お試しください。",
+    "description": "Message displayed in a toast notification when settings fail to save in the settings form."
+  },
+  "popup_size_validation_error_value_format": {
+    "message": "整数値を入力してください。",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "popup_size_validation_error_value_range": {
+    "message": "高さ: 200~600px, 幅: 400~800px の範囲で入力してください。",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "tab_cleaner_validation_error_value_format": {
+    "message": "1以上の整数値を入力してください。",
+    "description": "Error message displayed for validation issues in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "add_tab": {
+    "message": "タブを追加",
+    "description": "Action to add a new tab."
+  },
+  "edit_title": {
+    "message": "タイトルを編集",
+    "description": "Action to edit the title of an item."
+  },
+  "open": {
+    "message": "開く",
+    "description": "Action to open the selected item."
+  },
+  "remove": {
+    "message": "削除",
+    "description": "Action to remove the selected item."
+  },
+  "to_select": {
+    "message": "選択",
+    "description": "Instruction for selecting an item in the search dialog footer."
+  },
+  "to_navigate": {
+    "message": "移動",
+    "description": "Instruction for navigating between items in the search dialog footer."
+  },
+  "to_close": {
+    "message": "閉じる",
+    "description": "Instruction for closing the search dialog in the footer."
+  },
+  "badge_header": {
+    "message": "タブ数バッジ",
+    "description": "Heading of the tab count badge settings"
+  },
+  "badge_background_color": {
+    "message": "背景色",
+    "description": "Badge background color label"
+  },
+  "badge_text_color": {
+    "message": "文字色",
+    "description": "Badge text color label"
+  },
+  "badge_preview": {
+    "message": "プレビュー",
+    "description": "Badge appearance preview label"
+  },
+  "badge_apply": {
+    "message": "適用",
+    "description": "Apply badge settings"
+  },
+  "badge_reset_colors": {
+    "message": "既定の色に戻す",
+    "description": "Reset badge colors to defaults"
+  },
+  "badge_saved": {
+    "message": "保存しました",
+    "description": "Badge settings saved confirmation"
+  },
+  "badge_error": {
+    "message": "バッジの設定を読み込めないか、保存できませんでした。",
+    "description": "Badge settings load or save error"
+  },
+  "badge_window_tab": {
+    "message": "ウィンドウ $WINDOW$：$COUNT$ 個のタブ",
+    "description": "Tooltip line for a browser window containing one tab",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "badge_window_tabs": {
+    "message": "ウィンドウ $WINDOW$：$COUNT$ 個のタブ",
+    "description": "Tooltip line for a browser window containing multiple tabs",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "recently_closed_header": {
+    "message": "最近閉じたタブ",
+    "description": "Heading for recently closed tabs"
+  },
+  "recently_closed_empty": {
+    "message": "最近閉じたタブやウィンドウはありません。",
+    "description": "Empty state for recently closed sessions"
+  },
+  "recently_closed_load_error": {
+    "message": "最近閉じたタブを読み込めませんでした。",
+    "description": "Error loading recently closed sessions"
+  },
+  "recently_closed_restore_error": {
+    "message": "この項目を復元できませんでした。",
+    "description": "Error restoring a closed session"
+  },
+  "recently_closed_restore": {
+    "message": "復元",
+    "description": "Restore action for a closed session"
+  },
+  "recently_closed_untitled": {
+    "message": "無題のタブ",
+    "description": "Fallback title of a closed tab"
+  },
+  "recently_closed_window": {
+    "message": "閉じたウィンドウ（$COUNT$ 個のタブ）",
+    "description": "Title of a closed window",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "search_tabs_and_bookmarks": {
+    "message": "タブとブックマークを検索"
+  },
+  "search_bookmarks": {
+    "message": "ブックマークを検索"
+  },
+  "bookmarks_header": {
+    "message": "ブックマーク"
+  },
+  "bookmarks_load_error": {
+    "message": "ブックマークを読み込めませんでした。"
+  },
+  "bookmarks_open_error": {
+    "message": "このブックマークを開けませんでした。"
+  },
+  "bookmarks_show_more": {
+    "message": "さらに表示"
+  },
+  "header_menu": {
+    "message": "その他のオプション"
+  },
+  "header_back": {
+    "message": "戻る"
+  },
+  "header_clear_search": {
+    "message": "検索をクリア"
+  },
+  "font_size": {
+    "message": "Font size"
+  },
+  "font_size_default": {
+    "message": "Default"
+  },
+  "font_size_shortcuts": {
+    "message": "Ctrl + mouse wheel: change font size · Ctrl + 0: restore default. Applies to popup, dashboard and side panel."
+  },
+  "theme_color_accent": {
+    "message": "アクセントカラー",
+    "description": "Label for primary accent color."
+  },
+  "theme_color_toolbar": {
+    "message": "上部ツールバーの色を個別に設定",
+    "description": "Toggle to select an independent upper toolbar color."
+  },
+  "theme_color_toolbar_inherited": {
+    "message": "テーマの外観を使用します。",
+    "description": "Hint when the toolbar follows the theme."
+  },
+  "theme_color_custom": {
+    "message": "カスタムカラー",
+    "description": "Accessible label for custom color picker."
+  },
+  "theme_color_apply": {
+    "message": "適用",
+    "description": "Button to apply a HEX color."
+  },
+  "theme_color_reset": {
+    "message": "既定値",
+    "description": "Button to restore the default accent color."
+  },
+  "theme_color_invalid_hex": {
+    "message": "有効な HEX カラーを入力してください（例: #1769aa）。",
+    "description": "Validation help for a six-digit HEX color."
+  },
+  "theme_color_name_grey": {
+    "message": "グレー",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_bluegrey": {
+    "message": "ブルーグレー",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_navy": {
+    "message": "ネイビー",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_blue": {
+    "message": "ブルー",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightblue": {
+    "message": "ライトブルー",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_indigo": {
+    "message": "インディゴ",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeppurple": {
+    "message": "ディープパープル",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_purple": {
+    "message": "パープル",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_plum": {
+    "message": "プラム",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_pink": {
+    "message": "ピンク",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_burgundy": {
+    "message": "バーガンディ",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_red": {
+    "message": "レッド",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeporange": {
+    "message": "ディープオレンジ",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_orange": {
+    "message": "オレンジ",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_amber": {
+    "message": "アンバー",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_yellow": {
+    "message": "イエロー",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_olive": {
+    "message": "オリーブ",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lime": {
+    "message": "ライム",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightgreen": {
+    "message": "ライトグリーン",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_green": {
+    "message": "グリーン",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_forest": {
+    "message": "フォレストグリーン",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_teal": {
+    "message": "ティール",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_cyan": {
+    "message": "シアン",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_brown": {
+    "message": "ブラウン",
+    "description": "Name of a theme color swatch."
+  },
+  "backup_title": {
+    "message": "JSON backup"
+  },
+  "backup_export": {
+    "message": "Export JSON"
+  },
+  "backup_import": {
+    "message": "Import JSON"
+  },
+  "backup_description": {
+    "message": "Back up saved windows and tab groups or transfer them to another computer. The JSON file contains tab titles and addresses. Keep it private."
+  },
+  "backup_choose": {
+    "message": "Choose JSON file"
+  },
+  "backup_merge": {
+    "message": "Merge – keep existing entries"
+  },
+  "backup_replace": {
+    "message": "Replace – overwrite existing entries"
+  },
+  "backup_replace_warning": {
+    "message": "All saved windows and groups will be replaced by the backup. Open browser tabs and other settings remain unchanged."
+  },
+  "backup_confirm": {
+    "message": "I confirm replacing the saved entries."
+  },
+  "backup_apply": {
+    "message": "Import backup"
+  },
+  "backup_invalid": {
+    "message": "The file is not a valid or supported TabTakt backup. Nothing was changed."
+  },
+  "backup_too_large": {
+    "message": "The JSON file is larger than 20 MB."
+  },
+  "backup_export_error": {
+    "message": "Could not create the JSON backup."
+  },
+  "backup_import_error": {
+    "message": "Could not import the backup. Check available browser storage."
+  },
+  "backup_imported": {
+    "message": "Import complete."
+  },
+  "backup_counts": {
+    "message": "Windows: $WINDOWS$ · Groups: $GROUPS$",
+    "placeholders": {
+      "windows": {
+        "content": "$1",
+        "example": "3"
+      },
+      "groups": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "backup_added": {
+    "message": "Import complete. Newly added:"
+  },
+  "search_matches_open_tabs": {
+    "message": "開いているタブ：$COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_recently_closed": {
+    "message": "最近閉じた項目：$COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_bookmarks": {
+    "message": "ブックマーク：$COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_recently_closed": {
+    "message": "最近閉じたタブを検索",
+    "description": "Placeholder for searching recently closed tabs and windows."
+  },
+  "resolve_all_duplicates": {
+    "message": "すべての重複タブを解消",
+    "description": "Window menu item to manually close all duplicate tabs across windows."
+  },
+  "resolve_all_duplicates_result": {
+    "message": "閉じた重複タブ: $COUNT$",
+    "description": "Number of duplicate tabs closed by manual cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_partial": {
+    "message": "閉じた重複タブ: $COUNT$。一部のタブを閉じられませんでした。",
+    "description": "Partial result of manual duplicate cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_empty": {
+    "message": "閉じられる重複タブはありません。",
+    "description": "No removable duplicate tabs were found."
+  },
+  "resolve_all_duplicates_error": {
+    "message": "重複タブの解消に失敗しました。",
+    "description": "Manual duplicate cleanup failed."
+  },
+  "rate_tabtakt": {
+    "message": "TabTakt を評価",
+    "description": "Open the TabTakt review page voluntarily"
+  },
+  "badge_total_tabs": {
+    "message": "合計: $COUNT$ タブ",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  },
+  "badge_total_tab": {
+    "message": "合計: $COUNT$ タブ",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  }
+}

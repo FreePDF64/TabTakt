@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "TabTakt – Tab Manager & Live Tab Counter",
+  "short_name": "TabTakt",
+  "description": "__MSG_app_desc__",
+  "default_locale": "en",
+  "version": "1.1.1",
+  "action": {
+    "default_title": "TabTakt",
+    "default_icon": {
+      "16": "tabtakt_16.png",
+      "32": "tabtakt_32.png",
+      "48": "tabtakt_48.png",
+      "128": "tabtakt_128.png"
+    }
+  },
+  "permissions": [
+    "alarms",
+    "activeTab",
+    "contextMenus",
+    "tabGroups",
+    "tabs",
+    "storage",
+    "sidePanel",
+    "sessions",
+    "bookmarks"
+  ],
+  "side_panel": {
+    "default_path": "side_panel.html"
+  },
+  "background": {
+    "service_worker": "js/background.js",
+    "type": "module"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": "Alt+Shift+T",
+      "description": "Open TabTakt popup"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "tabtakt_16.png",
+    "32": "tabtakt_32.png",
+    "48": "tabtakt_48.png",
+    "128": "tabtakt_128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "js/assets/*"
+      ],
+      "matches": [
+        "*://*/*"
+      ]
+    }
+  ]
+}

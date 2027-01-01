@@ -1,0 +1,860 @@
+{
+  "app_name": {
+    "message": "TabTakt – Tab Manager & Live Tab Counter",
+    "description": "The name of the application. Shown in the web store."
+  },
+  "app_name_short": {
+    "message": "TabTakt",
+    "description": "The short name of the application. Shown at the top of the dropdown menu."
+  },
+  "app_desc": {
+    "message": "실시간 탭 카운터, 탭 그룹, 북마크 검색, 중복 탭 제거 및 세션 복원을 제공하는 탭 관리자.",
+    "description": "The short description of the application. Shown in the web store."
+  },
+  "window": {
+    "message": "창",
+    "description": "Used as a heading for window tabs in the popup. For example, it is used as 'Window1', 'Window2', etc."
+  },
+  "current_window": {
+    "message": "현재 창",
+    "description": "Used as a heading within the popup to indicate the current window in the window tabs section."
+  },
+  "add_window": {
+    "message": "창 추가",
+    "description": "Text used to display the action for adding a window"
+  },
+  "save_window": {
+    "message": "창 저장",
+    "description": "Text used to display the action for save a window"
+  },
+  "save_all_windows": {
+    "message": "모든 창 저장",
+    "description": "Text used to display the action for save all windows"
+  },
+  "merge_right_window": {
+    "message": "오른쪽으로 병합",
+    "description": "Text used to display the action for merge a right window"
+  },
+  "merge_left_window": {
+    "message": "왼쪽으로 병합",
+    "description": "Text used to display the action for merge a left window"
+  },
+  "close_window": {
+    "message": "창 닫기",
+    "description": "Text used to display the action for closing a window"
+  },
+  "no_stored_window_header": {
+    "message": "저장된 창 없음",
+    "description": "Used to show when stored window is empty."
+  },
+  "no_stored_window_description": {
+    "message": "목록에서 창을 저장하면 여기에서 복원할 수 있습니다.",
+    "description": "Used to show when stored window is empty."
+  },
+  "save_current_window": {
+    "message": "현재 창 저장",
+    "description": "Text used to display the action for save the current window"
+  },
+  "new_tab_title_form_placeholder_to_stored": {
+    "message": "제목 (URL에서 자동 입력됨)",
+    "description": "Text used to display the action for save a new tab to stored window/group"
+  },
+  "pinned": {
+    "message": "고정됨",
+    "description": "Used as a heading for grouping and displaying pinned tabs together."
+  },
+  "tab_group": {
+    "message": "그룹",
+    "description": "Used as a heading for Tab Group."
+  },
+  "no_stored_tab_group_header": {
+    "message": "저장된 그룹이 없습니다",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "no_stored_tab_group_description": {
+    "message": "목록에서 그룹을 저장하면, 여기에서 복원할 수 있습니다.",
+    "description": "Used to show when stored tab group is empty."
+  },
+  "month": {
+    "message": "개월",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 month ago'."
+  },
+  "months": {
+    "message": "개월",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 months ago'."
+  },
+  "week": {
+    "message": "주",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 week ago'."
+  },
+  "weeks": {
+    "message": "주",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 weeks ago'."
+  },
+  "day": {
+    "message": "일",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 day ago'."
+  },
+  "days": {
+    "message": "일",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 days ago'."
+  },
+  "hour": {
+    "message": "시간",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 hour ago'."
+  },
+  "hours": {
+    "message": "시간",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 hours ago'."
+  },
+  "min": {
+    "message": "분",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 min ago'."
+  },
+  "mins": {
+    "message": "분",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "sec": {
+    "message": "초",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '1 sec ago'."
+  },
+  "secs": {
+    "message": "초",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 secs ago'."
+  },
+  "ago": {
+    "message": "전",
+    "description": "Used to display the elapsed time since the tab was last active, for example, '2 mins ago'."
+  },
+  "url": {
+    "message": "URL",
+    "description": "Used for url"
+  },
+  "cancel": {
+    "message": "취소",
+    "description": "Used for cancel"
+  },
+  "add": {
+    "message": "추가",
+    "description": "Used for add"
+  },
+  "search_tabs": {
+    "message": "탭 검색",
+    "description": "Displayed as a placeholder in the tab search form."
+  },
+  "no_results_found": {
+    "message": "결과 없음",
+    "description": "Displayed when no results are found during a tab search."
+  },
+  "group_tabs_search_result_tabs": {
+    "message": "탭 그룹화",
+    "description": "Displayed as a button for the search results in the tab group."
+  },
+  "group_tabs_search_result_tabs_description": {
+    "message": "일치하는 열린 탭, 북마크, 최근 닫은 탭을 검색어 이름의 하나의 그룹으로 모읍니다. 고정된 탭은 제외합니다.",
+    "description": "Displayed as a description for the button to group tabs in the search results."
+  },
+  "group_search_error": {
+    "message": "일부 또는 모든 결과를 그룹화하지 못했습니다. 열린 탭이나 복원된 탭은 유지됩니다.",
+    "description": "Search result grouping action or feedback."
+  },
+  "group_search_confirm": {
+    "message": "일치하는 페이지를 최대 $COUNT$개 열거나 복원하여 그룹화할까요?",
+    "description": "Search result grouping action or feedback.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "open_side_panel": {
+    "message": "사이드 패널 열기",
+    "description": "Action text to open the side panel."
+  },
+  "close_side_panel": {
+    "message": "사이드 패널 닫기",
+    "description": "Action text to close the side panel."
+  },
+  "open_dashboard": {
+    "message": "대시보드 열기",
+    "description": "Action text to open the dashboard."
+  },
+  "project_page": {
+    "message": "프로젝트 페이지",
+    "description": "Opens the TabTakt project page on GitHub"
+  },
+  "copy_url": {
+    "message": "URL 복사",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "duplicate_tab": {
+    "message": "복제",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_next": {
+    "message": "옆에 새 탭 추가",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_group": {
+    "message": "그룹 내 새 탭 추가",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_new_tab_in_window": {
+    "message": "새 탭 추가",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "pin": {
+    "message": "핀 고정",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "unpin": {
+    "message": "고정 해제",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "add_to_new_group": {
+    "message": "새 그룹에 추가",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "remove_from_group": {
+    "message": "그룹에서 제거",
+    "description": "Displayed within the action menu for tabs."
+  },
+  "screenshot_visible_area": {
+    "message": "보이는 영역 캡쳐",
+    "description": "Displayed within the action menu for highlighted tab."
+  },
+  "save_tab_group": {
+    "message": "그룹 저장",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "ungroup": {
+    "message": "그룹 해제",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "close_group": {
+    "message": "그룹 닫기",
+    "description": "Displayed within the action menu for tab group."
+  },
+  "unpin_all": {
+    "message": "모두 고정 해제",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "close_all": {
+    "message": "모두 닫기",
+    "description": "Displayed within the action menu for pinned."
+  },
+  "duplicated": {
+    "message": "중복됨",
+    "description": "Displayed next to the tab title if the same tab exists across the entire window."
+  },
+  "resolve_duplicates": {
+    "message": "중복 해결",
+    "description": "Text displayed on hover over the duplicate chip next to the tab, an action to resolve duplicate tabs."
+  },
+  "cleanup_tabs_header": {
+    "message": "탭 정리",
+    "description": "Heading for the Cleanup Tabs feature."
+  },
+  "tab_cleaner_header": {
+    "message": "사용하지 않는 탭 자동 종료",
+    "description": "Heading for the feature that automatically close tabs that have not been used for a set period of time."
+  },
+  "tab_cleaner_description": {
+    "message": "이 설정을 활성화하면, 일정 기간 이상 사용하지 않은 탭들이 자동으로 종료됩니다.",
+    "description": "Description for the feature that automatically closes tabs that have not been used for a specified period of time."
+  },
+  "duration": {
+    "message": "기간",
+    "description": "Heading for the input form to set the duration for automatically closing tabs that have been inactive for a specified period."
+  },
+  "unit": {
+    "message": "단위",
+    "description": "Heading for the unit input form used in the feature for automatically closing tabs after a specified period of inactivity."
+  },
+  "duration_unit_day": {
+    "message": "일",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "duration_unit_hour": {
+    "message": "시간",
+    "description": "One of the selectable units for the duration in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "options_navigation_save_and_restore": {
+    "message": "저장 및 복원",
+    "description": "Navigation header for Save & Restore page in options.html"
+  },
+  "options_navigation_tidy_tabs": {
+    "message": "깔끔한 탭들",
+    "description": "Navigation header for TidyTabs page in options.html"
+  },
+  "options_navigation_settings": {
+    "message": "설정",
+    "description": "Navigation header for Settings page in options.html"
+  },
+  "tab_grouping_header": {
+    "message": "탭 그룹화",
+    "description": "The main header for the tab grouping section."
+  },
+  "tab_grouping_group_tabs_now": {
+    "message": "지금 탭 그룹화",
+    "description": "Button text to trigger immediate tab grouping."
+  },
+  "tab_grouping_group_tabs_automatically": {
+    "message": "탭 자동 그룹화",
+    "description": "Switch label for enabling/disabling automatic tab grouping."
+  },
+  "tab_grouping_detail_settings_subheader": {
+    "message": "세부 설정",
+    "description": "Subheader for detailed tab grouping settings."
+  },
+  "tab_grouping_auto_collapse_unused_tab_groups": {
+    "message": "사용하지 않는 탭 그룹 자동 축소",
+    "description": "Option to automatically collapse tab groups that are not in use."
+  },
+  "tab_grouping_auto_ungroup_single_tab_groups": {
+    "message": "단일 탭 그룹 자동 해제",
+    "description": "Option to automatically ungroup tab groups that contain only one tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only": {
+    "message": "활성 탭에만 자동 그룹화 대상을 제한",
+    "description": "Option to apply automatic tab grouping only to the currently active tab."
+  },
+  "tab_grouping_apply_auto_grouping_to_current_tab_only_description": {
+    "message": "켜져 있으면, 현재 탭에서 새로 열린 탭(링크나 북마크 등)은 자동으로 그룹화되지 않습니다.",
+    "description": "Details how enabling this option will exclude tabs opened from the current one from automatic grouping."
+  },
+  "tab_grouping_sort_groups_alphabetically": {
+    "message": "그룹을 알파벳 순으로 정렬",
+    "description": "Label for sorting groups."
+  },
+  "tab_grouping_group_tabs_by": {
+    "message": "탭 그룹화 기준",
+    "description": "Label for selecting the criterion for tab grouping."
+  },
+  "tab_grouping_group_tabs_by_menu_item_domain": {
+    "message": "도메인 별",
+    "description": "Option to group tabs by domain."
+  },
+  "tab_grouping_group_tabs_by_menu_item_subdomain": {
+    "message": "서브도메인 별",
+    "description": "Option to group tabs by subdomain."
+  },
+  "theme_color_setting_header": {
+    "message": "디자인 색상",
+    "description": "Heading of appearance color settings."
+  },
+  "mode": {
+    "message": "모드",
+    "description": "Label for theme mode selection."
+  },
+  "light": {
+    "message": "라이트",
+    "description": "Light theme mode option."
+  },
+  "system": {
+    "message": "시스템",
+    "description": "System theme mode option that follows OS settings."
+  },
+  "dark": {
+    "message": "다크",
+    "description": "Dark theme mode option."
+  },
+  "popup_setting_header": {
+    "message": "팝업",
+    "description": "The main header for the popup setting section."
+  },
+  "popup_size_header": {
+    "message": "팝업 창 크기 조절",
+    "description": "Heading for the popup size settings."
+  },
+  "popup_size_description": {
+    "message": "높이 범위: 200-600px, 너비 범위: 400-800px.",
+    "description": "Notes or cautionary advice regarding the settings for the popup size."
+  },
+  "toolbar_setting_header": {
+    "message": "도구 모음",
+    "description": "The main header for the toolbar setting section."
+  },
+  "toolbar_icon_click_behavior_setting_header": {
+    "message": "도구 모음 아이콘을 클릭할 때 열릴 뷰를 선택하세요.",
+    "description": "Heading for the toolbar icon click behavior settings."
+  },
+  "toolbar_icon_click_behavior_select_popup": {
+    "message": "팝업",
+    "description": "Option to open the popup when the toolbar icon is clicked."
+  },
+  "toolbar_icon_click_behavior_select_side_panel": {
+    "message": "사이드 패널",
+    "description": "Option to open the side panel when the toolbar icon is clicked."
+  },
+  "scale": {
+    "message": "비율",
+    "description": "Heading for the input form to adjust the scale of elements within the popup."
+  },
+  "height": {
+    "message": "높이",
+    "description": "Heading for the height input form in the popup size settings."
+  },
+  "width": {
+    "message": "너비",
+    "description": "Heading for the width input form in the popup size settings."
+  },
+  "save": {
+    "message": "저장",
+    "description": "Text for the save button in the settings form."
+  },
+  "saving": {
+    "message": "저장 중",
+    "description": "Text displayed on the save button in the settings form when saving is in progress."
+  },
+  "saved_successfully": {
+    "message": "성공적으로 저장했습니다.",
+    "description": "Message displayed in a toast notification when settings are successfully saved in the settings form."
+  },
+  "saved_error": {
+    "message": "설정 값을 저장하지 못했습니다. 다시 시도해주세요.",
+    "description": "Message displayed in a toast notification when settings fail to save in the settings form."
+  },
+  "popup_size_validation_error_value_format": {
+    "message": "정수 값을 입력하세요.",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "popup_size_validation_error_value_range": {
+    "message": "높이는 200px에서 600px 사이, 너비는 400px에서 800px 사이 값을 입력해야 합니다.",
+    "description": "Error message displayed for validation issues in the popup size settings."
+  },
+  "tab_cleaner_validation_error_value_format": {
+    "message": "자연수를 입력하세요.",
+    "description": "Error message displayed for validation issues in the feature that automatically closes tabs after a specified period of inactivity."
+  },
+  "add_tab": {
+    "message": "탭 추가",
+    "description": "Action to add a new tab."
+  },
+  "edit_title": {
+    "message": "제목 편집",
+    "description": "Action to edit the title of an item."
+  },
+  "open": {
+    "message": "열기",
+    "description": "Action to open the selected item."
+  },
+  "remove": {
+    "message": "삭제",
+    "description": "Action to remove the selected item."
+  },
+  "to_select": {
+    "message": "선택",
+    "description": "Instruction for selecting an item in the search dialog footer."
+  },
+  "to_navigate": {
+    "message": "탐색",
+    "description": "Instruction for navigating between items in the search dialog footer."
+  },
+  "to_close": {
+    "message": "닫기",
+    "description": "Instruction for closing the search dialog in the footer."
+  },
+  "badge_header": {
+    "message": "탭 수 배지",
+    "description": "Heading of the tab count badge settings"
+  },
+  "badge_background_color": {
+    "message": "배경색",
+    "description": "Badge background color label"
+  },
+  "badge_text_color": {
+    "message": "글자색",
+    "description": "Badge text color label"
+  },
+  "badge_preview": {
+    "message": "미리보기",
+    "description": "Badge appearance preview label"
+  },
+  "badge_apply": {
+    "message": "적용",
+    "description": "Apply badge settings"
+  },
+  "badge_reset_colors": {
+    "message": "기본 색상",
+    "description": "Reset badge colors to defaults"
+  },
+  "badge_saved": {
+    "message": "저장됨",
+    "description": "Badge settings saved confirmation"
+  },
+  "badge_error": {
+    "message": "배지 설정을 불러오거나 저장할 수 없습니다.",
+    "description": "Badge settings load or save error"
+  },
+  "badge_window_tab": {
+    "message": "$WINDOW$번 창: 탭 $COUNT$개",
+    "description": "Tooltip line for a browser window containing one tab",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "badge_window_tabs": {
+    "message": "$WINDOW$번 창: 탭 $COUNT$개",
+    "description": "Tooltip line for a browser window containing multiple tabs",
+    "placeholders": {
+      "window": {
+        "content": "$1",
+        "example": "1"
+      },
+      "count": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "recently_closed_header": {
+    "message": "최근 닫은 탭",
+    "description": "Heading for recently closed tabs"
+  },
+  "recently_closed_empty": {
+    "message": "최근 닫은 탭 또는 창이 없습니다.",
+    "description": "Empty state for recently closed sessions"
+  },
+  "recently_closed_load_error": {
+    "message": "최근 닫은 탭을 불러오지 못했습니다.",
+    "description": "Error loading recently closed sessions"
+  },
+  "recently_closed_restore_error": {
+    "message": "이 항목을 복원하지 못했습니다.",
+    "description": "Error restoring a closed session"
+  },
+  "recently_closed_restore": {
+    "message": "복원",
+    "description": "Restore action for a closed session"
+  },
+  "recently_closed_untitled": {
+    "message": "제목 없는 탭",
+    "description": "Fallback title of a closed tab"
+  },
+  "recently_closed_window": {
+    "message": "닫은 창 (탭 $COUNT$개)",
+    "description": "Title of a closed window",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "search_tabs_and_bookmarks": {
+    "message": "탭 및 북마크 검색"
+  },
+  "search_bookmarks": {
+    "message": "북마크 검색"
+  },
+  "bookmarks_header": {
+    "message": "북마크"
+  },
+  "bookmarks_load_error": {
+    "message": "북마크를 불러올 수 없습니다."
+  },
+  "bookmarks_open_error": {
+    "message": "이 북마크를 열 수 없습니다."
+  },
+  "bookmarks_show_more": {
+    "message": "더 보기"
+  },
+  "header_menu": {
+    "message": "추가 옵션"
+  },
+  "header_back": {
+    "message": "뒤로"
+  },
+  "header_clear_search": {
+    "message": "검색 지우기"
+  },
+  "font_size": {
+    "message": "Font size"
+  },
+  "font_size_default": {
+    "message": "Default"
+  },
+  "font_size_shortcuts": {
+    "message": "Ctrl + mouse wheel: change font size · Ctrl + 0: restore default. Applies to popup, dashboard and side panel."
+  },
+  "theme_color_accent": {
+    "message": "강조 색상",
+    "description": "Label for primary accent color."
+  },
+  "theme_color_toolbar": {
+    "message": "상단 도구 모음 색상 별도 설정",
+    "description": "Toggle to select an independent upper toolbar color."
+  },
+  "theme_color_toolbar_inherited": {
+    "message": "테마의 모양을 사용합니다.",
+    "description": "Hint when the toolbar follows the theme."
+  },
+  "theme_color_custom": {
+    "message": "사용자 지정 색상",
+    "description": "Accessible label for custom color picker."
+  },
+  "theme_color_apply": {
+    "message": "적용",
+    "description": "Button to apply a HEX color."
+  },
+  "theme_color_reset": {
+    "message": "기본값",
+    "description": "Button to restore the default accent color."
+  },
+  "theme_color_invalid_hex": {
+    "message": "유효한 HEX 색상을 입력하세요 (예: #1769aa).",
+    "description": "Validation help for a six-digit HEX color."
+  },
+  "theme_color_name_grey": {
+    "message": "회색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_bluegrey": {
+    "message": "청회색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_navy": {
+    "message": "남색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_blue": {
+    "message": "파란색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightblue": {
+    "message": "하늘색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_indigo": {
+    "message": "인디고",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeppurple": {
+    "message": "진한 보라색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_purple": {
+    "message": "보라색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_plum": {
+    "message": "자두색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_pink": {
+    "message": "분홍색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_burgundy": {
+    "message": "버건디",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_red": {
+    "message": "빨간색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_deeporange": {
+    "message": "진한 주황색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_orange": {
+    "message": "주황색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_amber": {
+    "message": "호박색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_yellow": {
+    "message": "노란색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_olive": {
+    "message": "올리브색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lime": {
+    "message": "라임색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_lightgreen": {
+    "message": "연두색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_green": {
+    "message": "초록색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_forest": {
+    "message": "숲 녹색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_teal": {
+    "message": "청록색",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_cyan": {
+    "message": "시안",
+    "description": "Name of a theme color swatch."
+  },
+  "theme_color_name_brown": {
+    "message": "갈색",
+    "description": "Name of a theme color swatch."
+  },
+  "backup_title": {
+    "message": "JSON backup"
+  },
+  "backup_export": {
+    "message": "Export JSON"
+  },
+  "backup_import": {
+    "message": "Import JSON"
+  },
+  "backup_description": {
+    "message": "Back up saved windows and tab groups or transfer them to another computer. The JSON file contains tab titles and addresses. Keep it private."
+  },
+  "backup_choose": {
+    "message": "Choose JSON file"
+  },
+  "backup_merge": {
+    "message": "Merge – keep existing entries"
+  },
+  "backup_replace": {
+    "message": "Replace – overwrite existing entries"
+  },
+  "backup_replace_warning": {
+    "message": "All saved windows and groups will be replaced by the backup. Open browser tabs and other settings remain unchanged."
+  },
+  "backup_confirm": {
+    "message": "I confirm replacing the saved entries."
+  },
+  "backup_apply": {
+    "message": "Import backup"
+  },
+  "backup_invalid": {
+    "message": "The file is not a valid or supported TabTakt backup. Nothing was changed."
+  },
+  "backup_too_large": {
+    "message": "The JSON file is larger than 20 MB."
+  },
+  "backup_export_error": {
+    "message": "Could not create the JSON backup."
+  },
+  "backup_import_error": {
+    "message": "Could not import the backup. Check available browser storage."
+  },
+  "backup_imported": {
+    "message": "Import complete."
+  },
+  "backup_counts": {
+    "message": "Windows: $WINDOWS$ · Groups: $GROUPS$",
+    "placeholders": {
+      "windows": {
+        "content": "$1",
+        "example": "3"
+      },
+      "groups": {
+        "content": "$2",
+        "example": "5"
+      }
+    }
+  },
+  "backup_added": {
+    "message": "Import complete. Newly added:"
+  },
+  "search_matches_open_tabs": {
+    "message": "열린 탭: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_recently_closed": {
+    "message": "최근에 닫힌 항목: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_matches_bookmarks": {
+    "message": "북마크: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "search_recently_closed": {
+    "message": "최근에 닫힌 탭 검색",
+    "description": "Placeholder for searching recently closed tabs and windows."
+  },
+  "resolve_all_duplicates": {
+    "message": "모든 중복 탭 정리",
+    "description": "Window menu item to manually close all duplicate tabs across windows."
+  },
+  "resolve_all_duplicates_result": {
+    "message": "닫은 중복 탭: $COUNT$",
+    "description": "Number of duplicate tabs closed by manual cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_partial": {
+    "message": "닫은 중복 탭: $COUNT$. 일부 탭을 닫지 못했습니다.",
+    "description": "Partial result of manual duplicate cleanup.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resolve_all_duplicates_empty": {
+    "message": "닫을 수 있는 중복 탭이 없습니다.",
+    "description": "No removable duplicate tabs were found."
+  },
+  "resolve_all_duplicates_error": {
+    "message": "중복 탭 정리에 실패했습니다.",
+    "description": "Manual duplicate cleanup failed."
+  },
+  "rate_tabtakt": {
+    "message": "TabTakt 평가",
+    "description": "Open the TabTakt review page voluntarily"
+  },
+  "badge_total_tabs": {
+    "message": "전체: 탭 $COUNT$개",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  },
+  "badge_total_tab": {
+    "message": "전체: 탭 $COUNT$개",
+    "description": "Exact total number of accessible tabs in the toolbar tooltip",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "42"
+      }
+    }
+  }
+}
