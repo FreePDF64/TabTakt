@@ -17,7 +17,7 @@
 - Text and icon sizes, button widths and backup functions remain unchanged.
 - No new browser permissions. The separate Firefox release remains at 1.0.8.
 
-## 1.0.9 – December 29, 2026
+## 1.0.9 – December 29, 2026 (Chromium)
 
 - Live search hit counts directly in the search field, with separate icons for open tabs, recently closed entries and bookmarks.
 - Counts update while typing and when browser data changes. Dedicated bookmark and Recently searches show only their respective results and hit counts.
@@ -27,7 +27,7 @@
 - Localized one-second tooltips in all ten language variants. Counters adapt to the selected font size and toolbar foreground color.
 - No new browser permissions or extra browser API requests for calculating search hit counts.
 
-## 1.0.8 – December 27, 2026
+## 1.0.8 – December 27, 2026 (Chromium and Firefox)
 
 - Expanded the interface palette from 9 to 24 preset colors, plus a custom color picker and HEX entry.
 - Optional independent upper toolbar color, shared across the popup, dashboard and side panel.
