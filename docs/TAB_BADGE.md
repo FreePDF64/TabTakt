@@ -32,6 +32,8 @@ Bei vorhandener Store-Version handelt es sich um eine separate Installation. Bis
 - Vollständiger Quellcode mit MIT-Lizenz und fertiger Build in `dist`.
 
 ## Kurzprüfung
+
+Die nachfolgende Liste enthält historische Prüfungen früherer Versionen. Den aktuellen Stand der automatisierten Prüfungen für 1.1.1 dokumentiert das [Prüfprotokoll 1.1.1](PRUEFPROTOKOLL-1.1.1.md).
 - [ ] Schriftgröße in den Einstellungen und per Strg+Mausrad ändern, Strg+0 prüfen und Chrome neu starten. Dashboard und Seitenleiste mitprüfen.
 - [ ] Lesezeichen in Unterordnern anlegen; nach Titel und URL suchen, Treffer öffnen und bei erneutem Öffnen den bestehenden Tab aktivieren. Auch die Seitenleiste prüfen.
 - [x] Manifest und alle zehn Sprachdateien: neuer Paketname, lokalisierte Kurzbeschreibung (max. 132 Zeichen), Versionsnummer 1.0.6; Kurzname und Tooltip unverändert.

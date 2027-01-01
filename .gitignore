@@ -1,0 +1,10 @@
+# Dependencies and local caches
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local release archives
+*.zip
+
+# dist/ is intentionally tracked: it contains the ready-to-load extension.
