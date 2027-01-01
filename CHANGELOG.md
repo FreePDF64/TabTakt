@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.1 – Chromium
+## 1.1.1 – January 01, 2027 (Chromium)
 
 - Renamed to TabTakt – Tab Manager & Live Tab Counter; improved localized store summaries.
 - Restored live counter tooltip with exact total and per-window counts.
