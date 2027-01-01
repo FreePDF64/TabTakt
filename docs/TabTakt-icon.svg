@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>TabTakt</title>
+  <g stroke="#112C4D" stroke-width="5.5" stroke-linejoin="round">
+    <path d="M17 7h30l12 12h32q7 0 7 7v57q0 7-7 7H17q-7 0-7-7V14q0-7 7-7Z" fill="#2879E8"/>
+    <path d="M29 22h30l12 12h32q7 0 7 7v57q0 7-7 7H29q-7 0-7-7V29q0-7 7-7Z" fill="#0B9BC1"/>
+    <path d="M41 37h30l12 12h32q7 0 7 7v58q0 7-7 7H41q-7 0-7-7V44q0-7 7-7Z" fill="#36DCCB"/>
+  </g>
+  <path d="M49 73h56M49 88h38" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+</svg>
