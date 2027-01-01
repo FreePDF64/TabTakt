@@ -1,5 +1,8 @@
 # TabTakt – Privacy Policy
 
+**Last updated:** January 1, 2027  
+**Applies from:** TabTakt 1.0.8
+
 ### 1. Controller and contact
 
 Michael Tesch, FreePDF64@outlook.com
@@ -15,8 +18,8 @@ To provide these features, the extension processes:
 - tab, window and group information, such as identifiers, group names, colors and status;
 - last tab activity timestamps for display and optional automatic tab cleanup;
 - URLs, page titles and closing timestamps of recently closed tabs and windows from the local browser session list, for display and restoration;
-- names, URLs and folder paths of browser bookmarks for local search;
-- preferences selected by the user, such as tab counter colors;
+- names, URLs and folder paths of browser bookmarks for local display and search;
+- preferences selected by the user, such as tab counter colors, interface accent and toolbar colors and the selected interface font size;
 - a screenshot of the visible area of the active tab only when requested by the user. It is downloaded locally as a PNG file.
 
 The extension does not specifically extract passwords, payment information, messages or form data. Such information may nevertheless be present in a user-requested screenshot or URL.
@@ -27,9 +30,11 @@ Preferences, saved windows, tab groups and the associated tab data are kept in t
 
 The recently closed list is read from the browser session list only while displayed and held in the view’s memory. TabTakt does not create its own history copy or access sessions from other devices. Retention and deletion of these records are controlled by the browser.
 
-Bookmarks are read only while searching and processed in the view’s memory. TabTakt does not create a persistent bookmark index, modify or delete bookmarks, or store search terms.
+Bookmarks are read only while the bookmark view is open or a search is active and processed in the view’s memory. TabTakt does not create a persistent bookmark index, modify or delete bookmarks, or store search terms.
 
-Users can delete saved tabs, groups and windows in the extension. Session data is cleared when the browser session ends, and obsolete activity records are cleaned up when tabs close. Uninstalling the extension removes its browser storage. Downloaded PNG files remain in the selected download directory until deleted by the user.
+Users can delete saved tabs, groups and windows in the extension. Session data is cleared when the browser session ends, and obsolete activity records are cleaned up when tabs close. Uninstalling the extension removes its browser storage. Downloaded PNG and JSON files remain in the selected download directory until deleted by the user.
+
+On explicit request, TabTakt exports saved windows and tab groups (including titles, URLs, favicon addresses, group colors and save dates) to a local JSON file. When the user selects a backup file, its contents are validated locally and the saved collections are merged or replaced after confirmation. No backup file is uploaded to a TabTakt server. The file may contain private addresses and titles and should be stored securely.
 
 ### 4. Network access and sharing
 
@@ -55,7 +60,7 @@ When users open or restore tabs, their browser loads those websites normally. Th
 | `contextMenus` | Provide tab management context menu commands |
 | `sidePanel` | Display the tab manager in the browser side panel |
 | `sessions` | Display and restore recently closed tabs and windows |
-| `bookmarks` | Read-only local bookmark search in the search view |
+| `bookmarks` | Read-only local display and search of bookmarks |
 
 ### 6. Legal bases and rights
 
@@ -66,3 +71,7 @@ Subject to the applicable legal requirements, users may request access, rectific
 ### 7. Chrome Web Store – Limited Use
 
 TabTakt uses information received from Google APIs solely for the described user-facing features and in accordance with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/policies), including the Limited Use requirements. User data is not used for advertising, sale or creditworthiness assessment.
+
+
+### Voluntary review link (1.1.1)
+The Rate TabTakt menu item opens the public Chrome Web Store review page only on user request. No tab list or usage data is sent by TabTakt; the browser loads the page normally. Google’s privacy policy applies.
