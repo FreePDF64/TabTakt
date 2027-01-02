@@ -8,7 +8,7 @@
     "description": "The short name of the application. Shown at the top of the dropdown menu."
   },
   "app_desc": {
-    "message": "실시간 탭 카운터, 탭 그룹, 북마크 검색, 중복 탭 제거 및 세션 복원을 제공하는 탭 관리자.",
+    "message": "실시간 탭 카운터, 그룹, 방문 기록 및 북마크 검색, 중복 제거, 세션 복원, JSON 백업을 제공하는 탭 관리자.",
     "description": "The short description of the application. Shown in the web store."
   },
   "window": {
@@ -552,7 +552,7 @@
     }
   },
   "search_tabs_and_bookmarks": {
-    "message": "탭 및 북마크 검색"
+    "message": "모든 영역 검색"
   },
   "search_bookmarks": {
     "message": "북마크 검색"
@@ -856,5 +856,65 @@
         "example": "42"
       }
     }
+  },
+  "history_header": {
+    "message": "방문 기록"
+  },
+  "history_search": {
+    "message": "방문 기록 검색"
+  },
+  "history_range": {
+    "message": "기간"
+  },
+  "history_all": {
+    "message": "전체"
+  },
+  "history_today": {
+    "message": "오늘"
+  },
+  "history_yesterday": {
+    "message": "어제"
+  },
+  "history_week": {
+    "message": "최근 7일"
+  },
+  "history_month": {
+    "message": "최근 30일"
+  },
+  "history_permission_explanation": {
+    "message": "방문한 페이지를 찾고 다시 열 수 있도록 TabTakt에 방문 기록 읽기 권한을 허용하세요. 방문 기록은 브라우저에 남으며 복사하거나 전송하지 않습니다."
+  },
+  "history_allow": {
+    "message": "방문 기록 접근 허용"
+  },
+  "history_revoke": {
+    "message": "접근 권한 취소"
+  },
+  "history_unavailable": {
+    "message": "이 환경에서는 방문 기록을 사용할 수 없습니다."
+  },
+  "history_load_error": {
+    "message": "방문 기록을 불러올 수 없습니다. 다시 시도하세요."
+  },
+  "history_open_error": {
+    "message": "페이지를 열 수 없습니다."
+  },
+  "history_capped": {
+    "message": "검색당 최대 10,000개의 URL을 표시합니다. 이전 결과를 찾으려면 검색어 또는 기간을 좁히세요."
+  },
+  "history_show_more": {
+    "message": "더 보기"
+  },
+  "search_matches_history": {
+    "message": "방문 기록: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_grouping_note": {
+    "message": "일괄 그룹화에는 방문 기록이 포함되지 않습니다."
   }
 }

@@ -8,7 +8,7 @@
     "description": "The short name of the application. Shown at the top of the dropdown menu."
   },
   "app_desc": {
-    "message": "Tab-Manager mit Live-Tab-Zähler, Tab-Gruppen, Lesezeichensuche, Duplikatbereinigung, Sitzungsverwaltung und JSON-Backup.",
+    "message": "Tab-Manager mit Live-Tab-Zähler, Gruppen, Verlaufs- und Lesezeichensuche, Duplikatbereinigung, Sitzungen und JSON-Backup.",
     "description": "The short description of the application. Shown in the web store."
   },
   "window": {
@@ -552,7 +552,7 @@
     }
   },
   "search_tabs_and_bookmarks": {
-    "message": "Tabs & Lesezeichen suchen"
+    "message": "Alle Bereiche durchsuchen"
   },
   "search_bookmarks": {
     "message": "Lesezeichen suchen"
@@ -856,5 +856,65 @@
         "example": "42"
       }
     }
+  },
+  "history_header": {
+    "message": "Verlauf"
+  },
+  "history_search": {
+    "message": "Browserverlauf durchsuchen"
+  },
+  "history_range": {
+    "message": "Zeitraum"
+  },
+  "history_all": {
+    "message": "Alle"
+  },
+  "history_today": {
+    "message": "Heute"
+  },
+  "history_yesterday": {
+    "message": "Gestern"
+  },
+  "history_week": {
+    "message": "Letzte 7 Tage"
+  },
+  "history_month": {
+    "message": "Letzte 30 Tage"
+  },
+  "history_permission_explanation": {
+    "message": "Erlaube TabTakt den Lesezugriff auf deinen Browserverlauf, um besuchte Seiten zu finden und erneut zu öffnen. Der Verlauf bleibt im Browser und wird weder kopiert noch übertragen."
+  },
+  "history_allow": {
+    "message": "Verlaufszugriff erlauben"
+  },
+  "history_revoke": {
+    "message": "Verlaufszugriff entziehen"
+  },
+  "history_unavailable": {
+    "message": "Der Browserverlauf ist in diesem Kontext nicht verfügbar."
+  },
+  "history_load_error": {
+    "message": "Der Browserverlauf konnte nicht geladen werden. Bitte erneut versuchen."
+  },
+  "history_open_error": {
+    "message": "Die Seite konnte nicht geöffnet werden."
+  },
+  "history_capped": {
+    "message": "Bis zu 10.000 URLs pro Abfrage. Suche oder Zeitraum eingrenzen, um ältere Treffer zu finden."
+  },
+  "history_show_more": {
+    "message": "Weitere anzeigen"
+  },
+  "search_matches_history": {
+    "message": "Verlauf: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_grouping_note": {
+    "message": "Der Browserverlauf ist von der Sammelgruppierung ausgenommen."
   }
 }

@@ -8,7 +8,7 @@
     "description": "The short name of the application. Shown at the top of the dropdown menu."
   },
   "app_desc": {
-    "message": "タブマネージャー。リアルタイムのタブ数、グループ、ブックマーク検索、重複タブの削除、セッションの復元。",
+    "message": "タブ数の表示、グループ、履歴とブックマークの検索、重複削除、セッション復元、JSONバックアップに対応するタブ管理ツール。",
     "description": "The short description of the application. Shown in the web store."
   },
   "window": {
@@ -552,7 +552,7 @@
     }
   },
   "search_tabs_and_bookmarks": {
-    "message": "タブとブックマークを検索"
+    "message": "すべての項目を検索"
   },
   "search_bookmarks": {
     "message": "ブックマークを検索"
@@ -856,5 +856,65 @@
         "example": "42"
       }
     }
+  },
+  "history_header": {
+    "message": "閲覧履歴"
+  },
+  "history_search": {
+    "message": "閲覧履歴を検索"
+  },
+  "history_range": {
+    "message": "期間"
+  },
+  "history_all": {
+    "message": "すべて"
+  },
+  "history_today": {
+    "message": "今日"
+  },
+  "history_yesterday": {
+    "message": "昨日"
+  },
+  "history_week": {
+    "message": "過去7日間"
+  },
+  "history_month": {
+    "message": "過去30日間"
+  },
+  "history_permission_explanation": {
+    "message": "訪問したページを検索して開くため、TabTakt に閲覧履歴の読み取りを許可してください。履歴はブラウザー内に留まり、コピーや送信はされません。"
+  },
+  "history_allow": {
+    "message": "履歴へのアクセスを許可"
+  },
+  "history_revoke": {
+    "message": "履歴へのアクセスを取り消す"
+  },
+  "history_unavailable": {
+    "message": "この環境では閲覧履歴を利用できません。"
+  },
+  "history_load_error": {
+    "message": "閲覧履歴を読み込めませんでした。再試行してください。"
+  },
+  "history_open_error": {
+    "message": "ページを開けませんでした。"
+  },
+  "history_capped": {
+    "message": "1回の検索につき最大10,000件のURLを表示します。古い結果を探すには検索語や期間を絞り込んでください。"
+  },
+  "history_show_more": {
+    "message": "もっと表示"
+  },
+  "search_matches_history": {
+    "message": "履歴: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_grouping_note": {
+    "message": "一括グループ化の対象に閲覧履歴は含まれません。"
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "tabtakt",
-  "version": "1.1.1",
-  "description": "Tab Manager with Live Tab Counter, session restore and bookmark search",
+  "version": "1.2.0",
+  "description": "Tab manager with live tab counter, browsing history and bookmark search, session restore",
   "private": true,
   "type": "module",
   "scripts": {

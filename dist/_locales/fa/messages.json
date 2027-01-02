@@ -8,7 +8,7 @@
     "description": "The short name of the application. Shown at the top of the dropdown menu."
   },
   "app_desc": {
-    "message": "مدیریت زبانه‌ها با شمارندهٔ زنده، گروه‌ها، جستجوی نشانک‌ها، حذف موارد تکراری و بازیابی نشست‌ها.",
+    "message": "مدیریت تب با شمارنده زنده، گروه‌ها، تاریخچه، نشانک‌ها، حذف موارد تکراری، نشست‌ها و پشتیبان JSON.",
     "description": "The short description of the application. Shown in the web store."
   },
   "window": {
@@ -552,7 +552,7 @@
     }
   },
   "search_tabs_and_bookmarks": {
-    "message": "جستجوی زبانه‌ها و نشانک‌ها"
+    "message": "جستجو در همه بخش‌ها"
   },
   "search_bookmarks": {
     "message": "جستجوی نشانک‌ها"
@@ -856,5 +856,65 @@
         "example": "42"
       }
     }
+  },
+  "history_header": {
+    "message": "تاریخچه"
+  },
+  "history_search": {
+    "message": "جستجوی تاریخچه مرور"
+  },
+  "history_range": {
+    "message": "بازه زمانی"
+  },
+  "history_all": {
+    "message": "همه"
+  },
+  "history_today": {
+    "message": "امروز"
+  },
+  "history_yesterday": {
+    "message": "دیروز"
+  },
+  "history_week": {
+    "message": "۷ روز گذشته"
+  },
+  "history_month": {
+    "message": "۳۰ روز گذشته"
+  },
+  "history_permission_explanation": {
+    "message": "برای یافتن و باز کردن صفحات بازدیدشده به TabTakt اجازه خواندن تاریخچه مرور را بدهید. تاریخچه در مرورگر باقی می‌ماند و کپی یا ارسال نمی‌شود."
+  },
+  "history_allow": {
+    "message": "اجازه دسترسی"
+  },
+  "history_revoke": {
+    "message": "لغو دسترسی"
+  },
+  "history_unavailable": {
+    "message": "تاریخچه مرور در این محیط در دسترس نیست."
+  },
+  "history_load_error": {
+    "message": "بارگیری تاریخچه ممکن نیست. دوباره تلاش کنید."
+  },
+  "history_open_error": {
+    "message": "باز کردن این صفحه ممکن نیست."
+  },
+  "history_capped": {
+    "message": "حداکثر ۱۰٬۰۰۰ نشانی در هر جستجو. برای نتایج قدیمی‌تر، جستجو یا بازه زمانی را محدود کنید."
+  },
+  "history_show_more": {
+    "message": "نمایش بیشتر"
+  },
+  "search_matches_history": {
+    "message": "تاریخچه: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_grouping_note": {
+    "message": "گروه‌بندی انبوه شامل تاریخچه مرور نمی‌شود."
   }
 }

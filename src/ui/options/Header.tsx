@@ -39,7 +39,16 @@ const Header = ({ backupPage = false }: { backupPage?: boolean }) => {
         )
       }
     >
-      <Toolbar>
+      <Toolbar
+        sx={{
+          "& > .MuiIconButton-root": {
+            p: 0.5,
+            width: 32,
+            minWidth: 32,
+            minHeight: 36,
+          },
+        }}
+      >
         <Typography variant="h6" component="h1" sx={{ flexGrow: 1 }}>
           TabTakt
         </Typography>

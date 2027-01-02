@@ -4,6 +4,7 @@ import BookmarkIcon from "@mui/icons-material/Bookmark";
 import ClearIcon from "@mui/icons-material/Clear";
 import HistoryIcon from "@mui/icons-material/History";
 import MoreVertIcon from "@mui/icons-material/MoreVert";
+import PublicIcon from "@mui/icons-material/Public";
 import SearchIcon from "@mui/icons-material/Search";
 import SettingsIcon from "@mui/icons-material/Settings";
 import SyncIcon from "@mui/icons-material/Sync";
@@ -56,7 +57,7 @@ const SearchIconWrapper = styled("div")(({ theme }) => ({
   display: "flex",
   alignItems: "center",
   justifyContent: "center",
-  [`@container (max-width: ${theme.typography.fontSize >= 17 ? 300 : 245}px)`]:
+  [`@container (max-width: ${theme.typography.fontSize >= 17 ? 350 : 295}px)`]:
     {
       height: theme.typography.pxToRem(28),
     },
@@ -73,7 +74,7 @@ const StyledInputBase = styled(InputBase)(({ theme }) => ({
     minWidth: 0,
   },
   // Keep the search text usable on narrow panels, including large font sizes.
-  [`@container (max-width: ${theme.typography.fontSize >= 17 ? 300 : 245}px)`]:
+  [`@container (max-width: ${theme.typography.fontSize >= 17 ? 350 : 295}px)`]:
     {
       flexWrap: "wrap",
       "& .MuiInputBase-input": {
@@ -152,6 +153,7 @@ const Header = (props: HeaderProps) => {
   if (
     [
       "recentlyClosed",
+      "history",
       "bookmarks",
       "saveAndRestore",
       "tidyTabs",
@@ -168,7 +170,9 @@ const Header = (props: HeaderProps) => {
             theme.palette.mode,
             theme.palette.primary.main,
             theme.palette.background.paper,
-            currentPage === "recentlyClosed" || currentPage === "bookmarks",
+            currentPage === "recentlyClosed" ||
+              currentPage === "history" ||
+              currentPage === "bookmarks",
           )
         }
       >
@@ -189,6 +193,7 @@ const Header = (props: HeaderProps) => {
           </IconButton>
           <Typography variant="h6" sx={{ flexGrow: 1 }}>
             {currentPage === "recentlyClosed" && t.recentlyClosedHeader}
+            {currentPage === "history" && t.historyHeader}
             {currentPage === "bookmarks" && t.bookmarksHeader}
             {currentPage === "saveAndRestore" &&
               t.optionsNavigationSaveAndRestore}
@@ -222,6 +227,11 @@ const Header = (props: HeaderProps) => {
           "&&": { minHeight: 32, py: 0 },
           flexWrap: "wrap",
           rowGap: 0.25,
+          "& > :first-of-type": { flexGrow: 1 },
+          "@media (max-width: 325px)": {
+            "& > :first-of-type": { flexBasis: "100%" },
+            justifyContent: "flex-end",
+          },
         }}
       >
         <Search>
@@ -262,7 +272,12 @@ const Header = (props: HeaderProps) => {
           sx={{
             display: "flex",
             flexShrink: 0,
-            "& .MuiIconButton-root": { p: 0.75, minWidth: 30, minHeight: 32 },
+            "& .MuiIconButton-root": {
+              p: 0.5,
+              width: 25,
+              minWidth: 25,
+              minHeight: 32,
+            },
             "& .MuiSvgIcon-root": { fontSize: "1.0625rem" },
           }}
         >
@@ -294,6 +309,20 @@ const Header = (props: HeaderProps) => {
                   onClick={() => setCurrentPage("recentlyClosed")}
                 >
                   <HistoryIcon />
+                </IconButton>
+              </Tooltip>
+              <Tooltip
+                title={t.historyHeader}
+                enterDelay={1000}
+                enterNextDelay={1000}
+                disableInteractive
+              >
+                <IconButton
+                  color="inherit"
+                  aria-label={t.historyHeader}
+                  onClick={() => setCurrentPage("history")}
+                >
+                  <PublicIcon />
                 </IconButton>
               </Tooltip>
               <Tooltip

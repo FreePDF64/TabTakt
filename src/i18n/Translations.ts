@@ -132,6 +132,57 @@ class Translations {
   get searchBookmarks() {
     return chrome.i18n.getMessage("search_bookmarks");
   }
+  get historyHeader() {
+    return chrome.i18n.getMessage("history_header");
+  }
+  get historySearch() {
+    return chrome.i18n.getMessage("history_search");
+  }
+  get historyRange() {
+    return chrome.i18n.getMessage("history_range");
+  }
+  get historyAll() {
+    return chrome.i18n.getMessage("history_all");
+  }
+  get historyToday() {
+    return chrome.i18n.getMessage("history_today");
+  }
+  get historyYesterday() {
+    return chrome.i18n.getMessage("history_yesterday");
+  }
+  get historyWeek() {
+    return chrome.i18n.getMessage("history_week");
+  }
+  get historyMonth() {
+    return chrome.i18n.getMessage("history_month");
+  }
+  get historyPermissionExplanation() {
+    return chrome.i18n.getMessage("history_permission_explanation");
+  }
+  get historyAllow() {
+    return chrome.i18n.getMessage("history_allow");
+  }
+  get historyRevoke() {
+    return chrome.i18n.getMessage("history_revoke");
+  }
+  get historyUnavailable() {
+    return chrome.i18n.getMessage("history_unavailable");
+  }
+  get historyLoadError() {
+    return chrome.i18n.getMessage("history_load_error");
+  }
+  get historyOpenError() {
+    return chrome.i18n.getMessage("history_open_error");
+  }
+  get historyCapped() {
+    return chrome.i18n.getMessage("history_capped");
+  }
+  get historyShowMore() {
+    return chrome.i18n.getMessage("history_show_more");
+  }
+  get historyGroupingNote() {
+    return chrome.i18n.getMessage("history_grouping_note");
+  }
   get bookmarksHeader() {
     return chrome.i18n.getMessage("bookmarks_header");
   }

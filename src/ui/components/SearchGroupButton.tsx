@@ -45,7 +45,7 @@ const SearchGroupButton = ({
 
   if (!query.trim() || count === 0) return null;
   const label = t.groupTabsSearchResultTabs;
-  const description = t.groupTabsSearchResultTabsDescription;
+  const description = `${t.groupTabsSearchResultTabsDescription} ${t.historyGroupingNote}`;
 
   const group = async () => {
     if (running.current || disabled) return;

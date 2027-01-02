@@ -28,6 +28,10 @@ import {
   type BookmarkEntry,
   findBookmarks,
 } from "../../platform/repository/BookmarksRepository";
+import {
+  HISTORY_PAGE_SIZE,
+  type HistoryEntry,
+} from "../../platform/repository/HistoryRepository";
 import { openBookmarkMaximized } from "../../platform/repository/MaximizedNavigationRepository";
 import type { RecentlyClosedEntry } from "../../platform/repository/RecentlyClosedRepository";
 import { focusTab } from "../../platform/repository/TabsRepository";
@@ -35,6 +39,12 @@ import SearchGroupButton from "../components/SearchGroupButton";
 import TabItem from "../components/TabItem";
 import { WindowsContext } from "../contexts/WindowsContext";
 import { useBookmarks } from "../hooks/useBookmarks";
+import useBrowserHistory from "../hooks/useBrowserHistory";
+import {
+  HistoryAccessPanel,
+  HistoryRows,
+  openHistoryEntry,
+} from "./HistoryPage";
 import RecentlyClosedPage from "./RecentlyClosedPage";
 
 const pageSize = 100;
@@ -72,6 +82,11 @@ const SearchResult = ({
     [bookmarks, query, bookmarksOnly],
   );
   const [limit, setLimit] = useState(pageSize);
+  const [historyLimit, setHistoryLimit] = useState(HISTORY_PAGE_SIZE);
+  const history = useBrowserHistory(!bookmarksOnly && Boolean(query), query);
+  const historyVisible = history.entries.slice(0, historyLimit);
+  const historyRef = useRef<HTMLDivElement>(null);
+  const [historyOpenError, setHistoryOpenError] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [openError, setOpenError] = useState(false);
   const opening = useRef(false);
@@ -79,7 +94,7 @@ const SearchResult = ({
   const selectedBookmarkRef = useRef<HTMLDivElement>(null);
   const revealSelection = useRef(false);
   const visible = matches.slice(0, limit);
-  const count = tabs.length + visible.length;
+  const count = tabs.length + visible.length + historyVisible.length;
   const index = Math.min(selectedIndex, Math.max(0, count - 1));
   const [recentCountState, setRecentCountState] =
     useState<RecentlyClosedMatchCount | null>(null);
@@ -123,14 +138,27 @@ const SearchResult = ({
             tabs: tabCount,
             bookmarks: bookmarkCount,
             recently: bookmarksOnly ? undefined : recentCount,
+            history: bookmarksOnly ? undefined : history.count,
+            historyCapped: history.capped,
           }
         : null,
     );
-  }, [onCounts, query, bookmarksOnly, tabCount, bookmarkCount, recentCount]);
+  }, [
+    onCounts,
+    query,
+    bookmarksOnly,
+    tabCount,
+    bookmarkCount,
+    recentCount,
+    history.count,
+    history.capped,
+  ]);
 
   // biome-ignore lint/correctness/useExhaustiveDependencies: reset selection when the search term changes.
   useEffect(() => {
     setLimit(pageSize);
+    setHistoryLimit(HISTORY_PAGE_SIZE);
+    setHistoryOpenError(false);
     setSelectedIndex(0);
     setOpenError(false);
   }, [query]);
@@ -144,6 +172,20 @@ const SearchResult = ({
       onActivate?.();
     } catch {
       setOpenError(true);
+    } finally {
+      opening.current = false;
+    }
+  };
+
+  const activateHistory = async (entry: HistoryEntry) => {
+    if (opening.current) return;
+    opening.current = true;
+    setHistoryOpenError(false);
+    try {
+      await openHistoryEntry(entry);
+      onActivate?.();
+    } catch {
+      setHistoryOpenError(true);
     } finally {
       opening.current = false;
     }
@@ -177,6 +219,10 @@ const SearchResult = ({
           onActivate?.();
         } else if (visible[index - tabs.length])
           void activateBookmark(visible[index - tabs.length]);
+        else if (historyVisible[index - tabs.length - visible.length])
+          void activateHistory(
+            historyVisible[index - tabs.length - visible.length],
+          );
       }
     };
     document.addEventListener("keydown", onKeyDown);
@@ -187,7 +233,11 @@ const SearchResult = ({
   useEffect(() => {
     if (revealSelection.current) {
       revealSelection.current = false;
-      (selectedTabRef.current ?? selectedBookmarkRef.current)?.scrollIntoView({
+      (
+        selectedTabRef.current ??
+        selectedBookmarkRef.current ??
+        historyRef.current
+      )?.scrollIntoView({
         block: "nearest",
       });
     }
@@ -345,6 +395,39 @@ const SearchResult = ({
               groupingEnabled ? setRecentGroupingMatches : undefined
             }
           />
+          {query && (
+            <>
+              <Divider />
+              <ListSubheader component="div">
+                {t.historyHeader}
+                {history.count != null
+                  ? ` (${history.count}${history.capped ? "+" : ""})`
+                  : ""}
+              </ListSubheader>
+              <HistoryAccessPanel history={history} />
+              {historyOpenError && (
+                <Alert severity="error" sx={{ m: 1 }}>
+                  {t.historyOpenError}
+                </Alert>
+              )}
+              <HistoryRows
+                entries={historyVisible}
+                selectedIndex={index - tabs.length - visible.length}
+                selectedRef={historyRef}
+                onOpen={(entry) => void activateHistory(entry)}
+              />
+              {history.entries.length > historyLimit && (
+                <Button
+                  fullWidth
+                  onClick={() =>
+                    setHistoryLimit((old) => old + HISTORY_PAGE_SIZE)
+                  }
+                >
+                  {t.historyShowMore}
+                </Button>
+              )}
+            </>
+          )}
         </>
       )}
     </>

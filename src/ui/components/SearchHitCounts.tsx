@@ -1,5 +1,6 @@
 import BookmarkIcon from "@mui/icons-material/Bookmark";
 import HistoryIcon from "@mui/icons-material/History";
+import PublicIcon from "@mui/icons-material/Public";
 import WebAssetIcon from "@mui/icons-material/WebAsset";
 import Box from "@mui/material/Box";
 import Tooltip from "@mui/material/Tooltip";
@@ -19,6 +20,7 @@ type SearchHitCountsProps = {
 const categories = [
   ["tabs", "search_matches_open_tabs", WebAssetIcon],
   ["recently", "search_matches_recently_closed", HistoryIcon],
+  ["history", "search_matches_history", PublicIcon],
   ["bookmarks", "search_matches_bookmarks", BookmarkIcon],
 ] as const;
 
@@ -48,7 +50,7 @@ const SearchHitCounts = ({
         display: "inline-flex",
         alignItems: "center",
         flexShrink: 0,
-        gap: "5px",
+        gap: "4px",
         whiteSpace: "nowrap",
         color: "inherit",
         fontSize: theme.typography.pxToRem(13),
@@ -58,7 +60,9 @@ const SearchHitCounts = ({
       })}
     >
       {visibleCategories.map(([key, message, Icon]) => {
-        const display = displaySearchCount(result?.[key]);
+        const display =
+          displaySearchCount(result?.[key]) +
+          (key === "history" && result?.historyCapped ? "+" : "");
         const label = chrome.i18n.getMessage(message, [display]);
         return (
           <Tooltip

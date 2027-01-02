@@ -1,6 +1,7 @@
 import BookmarkIcon from "@mui/icons-material/Bookmark";
 import ClearIcon from "@mui/icons-material/Clear";
 import HistoryIcon from "@mui/icons-material/History";
+import PublicIcon from "@mui/icons-material/Public";
 import SearchIcon from "@mui/icons-material/Search";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -20,6 +21,7 @@ import t from "../../i18n/Translations";
 import type { SearchCounts } from "../../model/SearchCounts";
 import SearchHitCounts from "../components/SearchHitCounts";
 import { WindowsProvider } from "../contexts/WindowsContext";
+import HistoryPage from "../popup/HistoryPage";
 import RecentlyClosedPage from "../popup/RecentlyClosedPage";
 import SearchResult from "../popup/SearchResult";
 
@@ -159,9 +161,16 @@ type SearchDialogProps = {
   onClose: () => void;
   bookmarksOnly?: boolean;
   recentlyOnly?: boolean;
+  historyOnly?: boolean;
 };
 const SearchDialog = (props: SearchDialogProps) => {
-  const { open, onClose, bookmarksOnly = false, recentlyOnly = false } = props;
+  const {
+    open,
+    onClose,
+    bookmarksOnly = false,
+    recentlyOnly = false,
+    historyOnly = false,
+  } = props;
   const searchLabel = bookmarksOnly
     ? t.searchBookmarks
     : t.searchTabsAndBookmarks;
@@ -195,9 +204,15 @@ const SearchDialog = (props: SearchDialogProps) => {
       fullWidth
       open={open}
       onClose={closeDialog}
-      aria-label={recentlyOnly ? t.recentlyClosedHeader : searchLabel}
+      aria-label={
+        historyOnly
+          ? t.historyHeader
+          : recentlyOnly
+            ? t.recentlyClosedHeader
+            : searchLabel
+      }
     >
-      {!recentlyOnly && (
+      {!recentlyOnly && !historyOnly && (
         <Container sx={{ pt: 2, px: 2 }} disableGutters>
           <TextField
             inputRef={textFieldRef}
@@ -243,13 +258,15 @@ const SearchDialog = (props: SearchDialogProps) => {
       <Box
         sx={{
           overflowY: "auto",
-          px: recentlyOnly ? 1 : 2,
-          pt: recentlyOnly ? 1 : 0,
+          px: recentlyOnly || historyOnly ? 1 : 2,
+          pt: recentlyOnly || historyOnly ? 1 : 0,
           pb: 2,
         }}
       >
         {open &&
-          (recentlyOnly ? (
+          (historyOnly ? (
+            <HistoryPage onActivate={closeDialog} />
+          ) : recentlyOnly ? (
             <RecentlyClosedPage standalone onActivate={closeDialog} />
           ) : (
             <SearchResult
@@ -271,7 +288,7 @@ const SearchDialog = (props: SearchDialogProps) => {
 const TabSearchForm = () => {
   const theme = useTheme();
   const [searchMode, setSearchMode] = useState<
-    "all" | "bookmarks" | "recently" | null
+    "all" | "bookmarks" | "recently" | "history" | null
   >(null);
   const openSearchDialog = searchMode !== null;
 
@@ -336,6 +353,20 @@ const TabSearchForm = () => {
           <HistoryIcon />
         </IconButton>
       </Tooltip>
+      <Tooltip
+        title={t.historyHeader}
+        enterDelay={1000}
+        enterNextDelay={1000}
+        disableInteractive
+      >
+        <IconButton
+          color="inherit"
+          aria-label={t.historyHeader}
+          onClick={() => setSearchMode("history")}
+        >
+          <PublicIcon />
+        </IconButton>
+      </Tooltip>
       <Tooltip title={t.bookmarksHeader} enterDelay={1000} disableInteractive>
         <IconButton
           color="inherit"
@@ -350,6 +381,7 @@ const TabSearchForm = () => {
           open={openSearchDialog}
           bookmarksOnly={searchMode === "bookmarks"}
           recentlyOnly={searchMode === "recently"}
+          historyOnly={searchMode === "history"}
           onClose={() => setSearchMode(null)}
         />
       </WindowsProvider>

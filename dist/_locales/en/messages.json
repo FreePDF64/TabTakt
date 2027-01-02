@@ -8,7 +8,7 @@
     "description": "The short name of the application. Shown at the top of the dropdown menu."
   },
   "app_desc": {
-    "message": "Tab manager with live tab counter, tab groups, bookmark search, duplicate tab removal, session restore and JSON backups.",
+    "message": "Tab manager with live tab counter, groups, history and bookmark search, duplicate removal, session restore and JSON backups.",
     "description": "The short description of the application. Shown in the web store."
   },
   "window": {
@@ -552,7 +552,7 @@
     }
   },
   "search_tabs_and_bookmarks": {
-    "message": "Search tabs & bookmarks"
+    "message": "Search all areas"
   },
   "search_bookmarks": {
     "message": "Search bookmarks"
@@ -856,5 +856,65 @@
         "example": "42"
       }
     }
+  },
+  "history_header": {
+    "message": "History"
+  },
+  "history_search": {
+    "message": "Search browsing history"
+  },
+  "history_range": {
+    "message": "Period"
+  },
+  "history_all": {
+    "message": "All"
+  },
+  "history_today": {
+    "message": "Today"
+  },
+  "history_yesterday": {
+    "message": "Yesterday"
+  },
+  "history_week": {
+    "message": "Last 7 days"
+  },
+  "history_month": {
+    "message": "Last 30 days"
+  },
+  "history_permission_explanation": {
+    "message": "Allow TabTakt to read your browser history to find and reopen visited pages. History stays in your browser and is not copied or transmitted."
+  },
+  "history_allow": {
+    "message": "Allow history access"
+  },
+  "history_revoke": {
+    "message": "Revoke history access"
+  },
+  "history_unavailable": {
+    "message": "Browsing history is unavailable in this context."
+  },
+  "history_load_error": {
+    "message": "Unable to access browsing history. Please try again."
+  },
+  "history_open_error": {
+    "message": "Unable to open this page."
+  },
+  "history_capped": {
+    "message": "Showing up to 10,000 URLs per query. Narrow your search or period to find older results."
+  },
+  "history_show_more": {
+    "message": "Show more"
+  },
+  "search_matches_history": {
+    "message": "History: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_grouping_note": {
+    "message": "Bulk grouping excludes browsing history."
   }
 }

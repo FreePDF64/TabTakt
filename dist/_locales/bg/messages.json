@@ -8,7 +8,7 @@
     "description": "The short name of the application. Shown at the top of the dropdown menu."
   },
   "app_desc": {
-    "message": "Мениджър на раздели с брояч, групи, търсене на отметки, премахване на дубликати и възстановяване на сесии.",
+    "message": "Мениджър на раздели с брояч, групи, история, отметки, премахване на дубликати, сесии и JSON архиви.",
     "description": "The short description of the application. Shown in the web store."
   },
   "window": {
@@ -552,7 +552,7 @@
     }
   },
   "search_tabs_and_bookmarks": {
-    "message": "Търсене на раздели и отметки"
+    "message": "Търсене навсякъде"
   },
   "search_bookmarks": {
     "message": "Търсене на отметки"
@@ -856,5 +856,65 @@
         "example": "42"
       }
     }
+  },
+  "history_header": {
+    "message": "История"
+  },
+  "history_search": {
+    "message": "Търсене в историята"
+  },
+  "history_range": {
+    "message": "Период"
+  },
+  "history_all": {
+    "message": "Всички"
+  },
+  "history_today": {
+    "message": "Днес"
+  },
+  "history_yesterday": {
+    "message": "Вчера"
+  },
+  "history_week": {
+    "message": "Последни 7 дни"
+  },
+  "history_month": {
+    "message": "Последни 30 дни"
+  },
+  "history_permission_explanation": {
+    "message": "Разрешете на TabTakt да чете историята, за да намирате и отваряте посетени страници. Историята остава в браузъра, без копиране или изпращане."
+  },
+  "history_allow": {
+    "message": "Разрешаване на достъп"
+  },
+  "history_revoke": {
+    "message": "Отнемане на достъпа"
+  },
+  "history_unavailable": {
+    "message": "Историята не е достъпна в този контекст."
+  },
+  "history_load_error": {
+    "message": "Историята не може да се зареди. Опитайте отново."
+  },
+  "history_open_error": {
+    "message": "Страницата не може да се отвори."
+  },
+  "history_capped": {
+    "message": "До 10 000 URL адреса на заявка. Стеснете търсенето или периода за по-стари резултати."
+  },
+  "history_show_more": {
+    "message": "Покажи още"
+  },
+  "search_matches_history": {
+    "message": "История: $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_grouping_note": {
+    "message": "Групирането не включва историята на сърфиране."
   }
 }

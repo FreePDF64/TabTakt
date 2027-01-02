@@ -5,6 +5,7 @@ import type { SearchCounts } from "../../model/SearchCounts";
 import { getPopupSizeSetting } from "../../platform/repository/SettingsRepository";
 import BookmarksPage from "./BookmarksPage";
 import Header from "./Header";
+import HistoryPage from "./HistoryPage";
 import RecentlyClosedPage from "./RecentlyClosedPage";
 import SaveAndRestorePage from "./SaveAndRestorePage";
 import SearchResult from "./SearchResult";
@@ -15,6 +16,7 @@ import WindowsContainer from "./WindowsContainer";
 export type PopupPage =
   | "root"
   | "recentlyClosed"
+  | "history"
   | "bookmarks"
   | "saveAndRestore"
   | "tidyTabs"
@@ -76,6 +78,7 @@ const Home = (props: HomeProps) => {
           resetSearch={clearSearchText}
           onCounts={setSearchCounts}
           enableGrouping={currentPage === "root"}
+          onActivate={sidePanel ? undefined : () => window.close()}
         />
       )}
       {searchText.length === 0 && currentPage === "root" && (
@@ -86,6 +89,11 @@ const Home = (props: HomeProps) => {
       )}
       {searchText.length === 0 && currentPage === "bookmarks" && (
         <BookmarksPage />
+      )}
+      {searchText.length === 0 && currentPage === "history" && (
+        <HistoryPage
+          onActivate={sidePanel ? undefined : () => window.close()}
+        />
       )}
       {searchText.length === 0 && currentPage === "recentlyClosed" && (
         <RecentlyClosedPage standalone />

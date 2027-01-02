@@ -8,7 +8,7 @@
     "description": "The short name of the application. Shown at the top of the dropdown menu."
   },
   "app_desc": {
-    "message": "Gestionnaire d’onglets avec compteur en direct, recherche de favoris, suppression des doublons et sauvegarde des sessions.",
+    "message": "Gestionnaire d’onglets avec compteur, groupes, historique, favoris, doublons, sessions et sauvegardes JSON.",
     "description": "The short description of the application. Shown in the web store."
   },
   "window": {
@@ -552,7 +552,7 @@
     }
   },
   "search_tabs_and_bookmarks": {
-    "message": "Chercher onglets et favoris"
+    "message": "Rechercher partout"
   },
   "search_bookmarks": {
     "message": "Rechercher des favoris"
@@ -856,5 +856,65 @@
         "example": "42"
       }
     }
+  },
+  "history_header": {
+    "message": "Historique"
+  },
+  "history_search": {
+    "message": "Rechercher dans l’historique"
+  },
+  "history_range": {
+    "message": "Période"
+  },
+  "history_all": {
+    "message": "Tout"
+  },
+  "history_today": {
+    "message": "Aujourd’hui"
+  },
+  "history_yesterday": {
+    "message": "Hier"
+  },
+  "history_week": {
+    "message": "7 derniers jours"
+  },
+  "history_month": {
+    "message": "30 derniers jours"
+  },
+  "history_permission_explanation": {
+    "message": "Autorisez TabTakt à lire votre historique pour retrouver et rouvrir des pages visitées. Il reste dans votre navigateur, sans copie ni transmission."
+  },
+  "history_allow": {
+    "message": "Autoriser l’accès"
+  },
+  "history_revoke": {
+    "message": "Révoquer l’accès"
+  },
+  "history_unavailable": {
+    "message": "L’historique est indisponible dans ce contexte."
+  },
+  "history_load_error": {
+    "message": "Impossible de charger l’historique. Réessayez."
+  },
+  "history_open_error": {
+    "message": "Impossible d’ouvrir cette page."
+  },
+  "history_capped": {
+    "message": "Jusqu’à 10 000 URL par requête. Affinez la recherche ou la période pour trouver des résultats plus anciens."
+  },
+  "history_show_more": {
+    "message": "Afficher plus"
+  },
+  "search_matches_history": {
+    "message": "Historique : $COUNT$",
+    "description": "Search hit count tooltip and accessible label.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "history_grouping_note": {
+    "message": "Le regroupement exclut l’historique de navigation."
   }
 }

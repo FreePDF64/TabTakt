@@ -1,7 +1,7 @@
 # TabTakt – Privacy Policy
 
-**Last updated:** January 1, 2027  
-**Applies from:** TabTakt 1.0.8
+**Last updated:** January 2, 2027  
+**Applies from:** TabTakt 1.0.8 (History feature from Chromium 1.2.0)
 
 ### 1. Controller and contact
 
@@ -19,6 +19,7 @@ To provide these features, the extension processes:
 - last tab activity timestamps for display and optional automatic tab cleanup;
 - URLs, page titles and closing timestamps of recently closed tabs and windows from the local browser session list, for display and restoration;
 - names, URLs and folder paths of browser bookmarks for local display and search;
+- from Chromium 1.2.0, with optional history permission: URLs, page titles and last-visit timestamps from the browser’s retained browsing history for local browsing and search;
 - preferences selected by the user, such as tab counter colors, interface accent and toolbar colors and the selected interface font size;
 - a screenshot of the visible area of the active tab only when requested by the user. It is downloaded locally as a PNG file.
 
@@ -32,6 +33,8 @@ The recently closed list is read from the browser session list only while displa
 
 Bookmarks are read only while the bookmark view is open or a search is active and processed in the view’s memory. TabTakt does not create a persistent bookmark index, modify or delete bookmarks, or store search terms.
 
+Browsing history is read only after the user explicitly grants the optional `history` permission, and only while the History view is open or a nonempty global search is active. The returned data is processed in the view’s memory. TabTakt does not create a persistent history index, modify or delete browser history, include it in JSON backups, or save history search terms. The browser controls retention and deletion. The user can revoke access at any time in the History view; doing so does not delete the browser’s history.
+
 Users can delete saved tabs, groups and windows in the extension. Session data is cleared when the browser session ends, and obsolete activity records are cleaned up when tabs close. Uninstalling the extension removes its browser storage. Downloaded PNG and JSON files remain in the selected download directory until deleted by the user.
 
 On explicit request, TabTakt exports saved windows and tab groups (including titles, URLs, favicon addresses, group colors and save dates) to a local JSON file. When the user selects a backup file, its contents are validated locally and the saved collections are merged or replaced after confirmation. No backup file is uploaded to a TabTakt server. The file may contain private addresses and titles and should be stored securely.
@@ -44,7 +47,7 @@ When a URL is manually added to a saved window or group, it is processed locally
 
 For existing tabs, the HTTP(S) favicon URLs provided by the browser may be requested directly to display website icons. The respective website or icon host may receive ordinary image-request connection information, such as the IP address and requested icon URL. TabTakt requests these images without a referrer and does not send complete tab lists to those servers. The website and icon providers involved depend on the user's tabs.
 
-Bookmark search does not transmit data or request external bookmark favicons. Clicking a result opens the website normally or activates an existing tab.
+Bookmark and browsing history searches do not transmit the search data or request external favicons for these results. Clicking a result opens the website normally or activates an existing tab.
 
 When users open or restore tabs, their browser loads those websites normally. The Project page menu item opens the TabTakt project page on GitHub in a new tab only when clicked; no tab list is transmitted to GitHub. The privacy policies of those websites and the browser apply to their respective processing.
 
@@ -61,6 +64,7 @@ When users open or restore tabs, their browser loads those websites normally. Th
 | `sidePanel` | Display the tab manager in the browser side panel |
 | `sessions` | Display and restore recently closed tabs and windows |
 | `bookmarks` | Read-only local display and search of bookmarks |
+| `history` (optional, since 1.2.0) | Read-only display and search of browser history after explicit user permission; no access unless granted |
 
 ### 6. Legal bases and rights
 

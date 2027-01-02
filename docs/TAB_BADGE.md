@@ -1,6 +1,6 @@
 # TabTakt – Tab Manager & Live Tab Counter
 
-Basis: TabTabTab 2.38.6 (MIT). Die Erweiterung heißt TabTakt – Tab Manager & Live Tab Counter, der Kurzname bleibt TabTakt. Versionsnummer: 1.1.1 (Chromium).
+Basis: TabTabTab 2.38.6 (MIT). Die Erweiterung heißt TabTakt – Tab Manager & Live Tab Counter, der Kurzname bleibt TabTakt. Versionsnummer: 1.2.0 (Chromium).
 
 ## Aktualisierung einer bereits entpackten Version
 Alle Dateien des neuen `dist`-Ordners in den Ordner der bereits geladenen Erweiterung kopieren und dort vorhandene Dateien ersetzen. In `chrome://extensions` auf „Neu laden“ klicken. Den bestehenden Installationspfad beibehalten, damit Erweiterungs-ID und gespeicherte Einstellungen gleich bleiben.
@@ -32,8 +32,6 @@ Bei vorhandener Store-Version handelt es sich um eine separate Installation. Bis
 - Vollständiger Quellcode mit MIT-Lizenz und fertiger Build in `dist`.
 
 ## Kurzprüfung
-
-Die nachfolgende Liste enthält historische Prüfungen früherer Versionen. Den aktuellen Stand der automatisierten Prüfungen für 1.1.1 dokumentiert das [Prüfprotokoll 1.1.1](PRUEFPROTOKOLL-1.1.1.md).
 - [ ] Schriftgröße in den Einstellungen und per Strg+Mausrad ändern, Strg+0 prüfen und Chrome neu starten. Dashboard und Seitenleiste mitprüfen.
 - [ ] Lesezeichen in Unterordnern anlegen; nach Titel und URL suchen, Treffer öffnen und bei erneutem Öffnen den bestehenden Tab aktivieren. Auch die Seitenleiste prüfen.
 - [x] Manifest und alle zehn Sprachdateien: neuer Paketname, lokalisierte Kurzbeschreibung (max. 132 Zeichen), Versionsnummer 1.0.6; Kurzname und Tooltip unverändert.
@@ -75,3 +73,14 @@ Die oben genannten automatisierten Tests und Produktionsbuilds beziehen sich auf
 ## Neu in 1.1.1
 - [ ] Tooltip mit mehreren Fenstern, Tab-Verschiebung und geänderter Browser-Sprache prüfen.
 - [ ] „TabTakt bewerten“ in Popup, Seitenleiste und Dashboard öffnen; korrekter Store-Link, keine automatische Aufforderung.
+
+
+## Neu in 1.2.0 – Browserverlauf
+
+- Das Globus-Symbol rechts neben „Kürzlich geschlossen“ öffnet den Browserverlauf in Popup, Seitenleiste und Dashboard.
+- „Verlaufszugriff erlauben“ fordert einmalig die optionale Browserberechtigung an. Bei Ablehnung bleiben die bisherigen Funktionen verfügbar. Falls sich das Popup bei der Browser-Abfrage schließt, erneut öffnen und das Globus-Symbol auswählen.
+- Die Ansicht zeigt die zuletzt besuchten URLs nach Datum gruppiert, mit Uhrzeit und Titel/URL. Suche und Zeitraumfilter wirken direkt auf den Browser-Verlauf. Die globale Suche hat einen separaten Verlaufszähler.
+- Pro Suchabfrage werden bis zu 10.000 URLs geladen; die Liste zeigt zunächst 100 Treffer und lädt mit „Weitere anzeigen“ weitere 100 nach. Bei einem gekappten Ergebnis die Suche oder den Zeitraum eingrenzen.
+- Der Verlauf wird nicht als eigene Chronik gespeichert. „Verlaufszugriff entziehen“ widerruft den Zugriff, ohne den Browser-Verlauf zu löschen.
+- Chronik-Einträge öffnen oder aktivieren die URL, während „Kürzlich geschlossen“ weiterhin Browser-Sitzungen wiederherstellt. Die Sammelgruppierung umfasst keine Chronik-Einträge.
+- Für die Veröffentlichung im bestehenden Chrome-Web-Store-Eintrag siehe [Chrome-Web-Store-Angaben.md](Chrome-Web-Store-Angaben.md). Die neue optionale Berechtigung und die Datennutzung müssen dort korrekt angegeben werden.

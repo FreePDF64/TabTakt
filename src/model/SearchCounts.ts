@@ -6,6 +6,8 @@ export type SearchCounts = {
   tabs: number;
   recently: SearchCount;
   bookmarks: SearchCount;
+  history?: SearchCount;
+  historyCapped?: boolean;
 };
 
 export type RecentlyClosedMatchCount = {

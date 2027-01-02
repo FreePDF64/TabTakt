@@ -12,6 +12,7 @@ const counts: SearchCounts = {
   tabs: 3,
   recently: 2,
   bookmarks: 105,
+  history: 208,
 };
 
 describe("live search hit counters", () => {
@@ -51,7 +52,7 @@ describe("live search hit counters", () => {
     expect(displaySearchCount(105)).toBe("105");
   });
 
-  it("renders three labelled, exact counts and no counters for blank queries", () => {
+  it("renders four labelled, exact counts and no counters for blank queries", () => {
     const html = render("PDF", counts);
     expect(html).toContain('data-tabtakt-search-count="tabs"');
     expect(html).toContain('data-tabtakt-search-count="recently"');
@@ -59,12 +60,14 @@ describe("live search hit counters", () => {
     expect(html).toContain("search_matches_open_tabs: 3");
     expect(html).toContain("search_matches_recently_closed: 2");
     expect(html).toContain("search_matches_bookmarks: 105");
+    expect(html).toContain("search_matches_history: 208");
     expect(render(" ", counts)).toBe("");
   });
 
   it("only shows bookmark counts in dedicated bookmark search", () => {
     const html = render("PDF", counts, true);
     expect(html).toContain("search_matches_bookmarks: 105");
+    expect(html).not.toContain('data-tabtakt-search-count="history"');
     expect(html).not.toContain('data-tabtakt-search-count="tabs"');
     expect(html).not.toContain('data-tabtakt-search-count="recently"');
   });
@@ -72,8 +75,15 @@ describe("live search hit counters", () => {
   it("only shows recently closed counts in dedicated Recently search", () => {
     const html = render("PDF", counts, false, true);
     expect(html).toContain("search_matches_recently_closed: 2");
+    expect(html).not.toContain('data-tabtakt-search-count="history"');
     expect(html).not.toContain('data-tabtakt-search-count="tabs"');
     expect(html).not.toContain('data-tabtakt-search-count="bookmarks"');
+  });
+
+  it("displays capped history as a lower bound", () => {
+    expect(
+      render("PDF", { ...counts, history: 10000, historyCapped: true }),
+    ).toContain("search_matches_history: 10000+");
   });
 
   it("does not display stale numbers when a new search starts", () => {

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0 – January 2, 2027 (Chromium)
+
+- Added a dedicated browser History view (globe icon) directly beside Recently closed in all three views.
+- Optional, revocable history permission; read-only search of browser-held titles, URLs and last-visit dates. No additional persistent history storage or tracking.
+- Filter by today, yesterday, last 7 or 30 days, or all retained dates. Group entries by date, show time and reopen a page or activate its existing tab.
+- Global search includes separate history results and live counts; history is excluded from bulk grouping to prevent opening large numbers of old pages.
+- Native history queries are bounded to 10,000 URLs, with an explicit capped count and incremental display in batches of 100.
+- Tightened toolbar icon spacing without shrinking the search field; localized all new messages in all ten locale variants.
+- Existing settings, saved sessions and backups remain compatible. Firefox remains a separate release.
+
 ## 1.1.1 – Chromium
 
 - Renamed to TabTakt – Tab Manager & Live Tab Counter; improved localized store summaries.
