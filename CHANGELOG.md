@@ -1,6 +1,5 @@
 # Changelog
 
-<<<<<<< HEAD
 ## 1.2.0 – January 2, 2027 (Chromium)
 
 - Added a dedicated browser History view (globe icon) directly beside Recently closed in all three views.
@@ -11,10 +10,7 @@
 - Tightened toolbar icon spacing without shrinking the search field; localized all new messages in all ten locale variants.
 - Existing settings, saved sessions and backups remain compatible. Firefox remains a separate release.
 
-## 1.1.1 – Chromium
-=======
-## 1.1.1 – January 01, 2027 (Chromium)
->>>>>>> b9f5188b28899127f1c189cf096cbed0e1ae4ade
+## 1.1.1 – January 1, 2027 (Chromium)
 
 - Renamed to TabTakt – Tab Manager & Live Tab Counter; improved localized store summaries.
 - Restored live counter tooltip with exact total and per-window counts.
