@@ -1,4 +1,24 @@
+<<<<<<< HEAD
 # TabTakt – Tab Manager & Live Tab Counter
+=======
+<p align="center">
+  <img src="dist/tabtakt_128.png" alt="TabTakt" width="128" height="128">
+</p>
+<h1 align="center">TabTakt – Tab Manager &amp; Live Tab Counter</h1>
+<p align="center">
+  Find, organize and restore your tabs with a customizable live counter.<br>
+  Free, open source and privacy friendly.
+</p>
+<p align="center">
+  <strong>Chromium 1.1.1</strong> · Firefox 1.0.8 (separate release) · MIT License
+</p>
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/fhgoppbcnjcefapdncaepnjhbmammggi"><strong>Install from the Chrome Web Store</strong></a> &nbsp;·&nbsp;
+  <a href="https://addons.mozilla.org/de/firefox/addon/tabtakt-tab-window-manager/"><strong>Install from Firefox Add-ons</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/FreePDF64/TabTakt/releases">Downloads / Releases</a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md">What's new</a>
+</p>
+>>>>>>> b9f5188b28899127f1c189cf096cbed0e1ae4ade
 
 <img src="dist/tabtakt_128.png" alt="TabTakt icon" width="128" height="128">
 
@@ -41,10 +61,32 @@ See [TAB_BADGE.md](TAB_BADGE.md) for installation, updating, and verification in
 
 ## JSON backup and restore
 
+<<<<<<< HEAD
 1. Open **Save and restore** in the popup or side panel (or the JSON backup icon in the dashboard).
 2. Select **Export JSON** to download a dated backup of all stored windows and groups, including tab order, pinned tabs, colors and save dates.
 3. Select **Import JSON**, choose a previously exported TabTakt backup, and review the window and group counts.
 4. Choose **Merge** (keep existing entries and skip matching saved IDs) or **Replace** (replace both saved lists after explicit confirmation). Select **Import backup**.
+=======
+- **Chrome / Chromium:** [Chrome Web Store](https://chromewebstore.google.com/detail/fhgoppbcnjcefapdncaepnjhbmammggi) or [manual installation and update guide](docs/TAB_BADGE.md) (German).
+- **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/de/firefox/addon/tabtakt-tab-window-manager/) (separate version 1.0.8). Chromium-specific features may differ.
+
+<details>
+<summary>Install or update an unpacked Chromium build</summary>
+
+The ready-to-load extension is in the [dist](dist/) folder. Open `chrome://extensions`, enable Developer mode and select **Load unpacked**.
+
+To update an existing unpacked installation, replace the contents of its existing extension directory with the new contents of `dist` and reload it without removing the extension. Keep the installation path to preserve its ID and settings. The Store and unpacked installations are separate.
+
+</details>
+
+<details>
+<summary>JSON backup and restore</summary>
+
+1. Open **Save and restore** in the popup or side panel, or the JSON backup icon in the dashboard.
+2. Select **Export JSON** to save windows and groups, including tab order, pinned tabs, colors and save dates.
+3. Select **Import JSON**, choose a TabTakt backup and review the window and group counts.
+4. Choose **Merge** (keep existing entries and skip matching saved IDs) or **Replace** (replace both saved lists after explicit confirmation), then select **Import backup**.
+>>>>>>> b9f5188b28899127f1c189cf096cbed0e1ae4ade
 
 The imported entries become available for normal restoration. Importing does not open or close browser tabs and does not change settings or bookmarks. The backup file contains saved URLs and titles; keep it private.
 

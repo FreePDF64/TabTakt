@@ -1,5 +1,6 @@
 # Changelog
 
+<<<<<<< HEAD
 ## 1.2.0 – January 2, 2027 (Chromium)
 
 - Added a dedicated browser History view (globe icon) directly beside Recently closed in all three views.
@@ -11,6 +12,9 @@
 - Existing settings, saved sessions and backups remain compatible. Firefox remains a separate release.
 
 ## 1.1.1 – Chromium
+=======
+## 1.1.1 – January 01, 2027 (Chromium)
+>>>>>>> b9f5188b28899127f1c189cf096cbed0e1ae4ade
 
 - Renamed to TabTakt – Tab Manager & Live Tab Counter; improved localized store summaries.
 - Restored live counter tooltip with exact total and per-window counts.
@@ -27,7 +31,7 @@
 - Text and icon sizes, button widths and backup functions remain unchanged.
 - No new browser permissions. The separate Firefox release remains at 1.0.8.
 
-## 1.0.9 – December 29, 2026
+## 1.0.9 – December 29, 2026 (Chromium)
 
 - Live search hit counts directly in the search field, with separate icons for open tabs, recently closed entries and bookmarks.
 - Counts update while typing and when browser data changes. Dedicated bookmark and Recently searches show only their respective results and hit counts.
@@ -37,7 +41,7 @@
 - Localized one-second tooltips in all ten language variants. Counters adapt to the selected font size and toolbar foreground color.
 - No new browser permissions or extra browser API requests for calculating search hit counts.
 
-## 1.0.8 – December 27, 2026
+## 1.0.8 – December 27, 2026 (Chromium and Firefox)
 
 - Expanded the interface palette from 9 to 24 preset colors, plus a custom color picker and HEX entry.
 - Optional independent upper toolbar color, shared across the popup, dashboard and side panel.
