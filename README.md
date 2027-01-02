@@ -11,6 +11,7 @@
 </p>
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/fhgoppbcnjcefapdncaepnjhbmammggi"><strong>Install from the Chrome Web Store</strong></a> &nbsp;·&nbsp;
+  <a href="https://addons.mozilla.org/de/firefox/addon/tabtakt-tab-window-manager/"><strong>Install from Firefox Add-ons</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/FreePDF64/TabTakt/releases">Downloads / Releases</a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md">What's new</a>
 </p>
@@ -58,7 +59,7 @@
 ## Installation
 
 - **Chrome / Chromium:** [Chrome Web Store](https://chromewebstore.google.com/detail/fhgoppbcnjcefapdncaepnjhbmammggi) or [manual installation and update guide](docs/TAB_BADGE.md) (German).
-- **Firefox:** separate version 1.0.8; see [project releases](https://github.com/FreePDF64/TabTakt/releases) for available packages. Chromium-specific features may differ.
+- **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/de/firefox/addon/tabtakt-tab-window-manager/) (separate version 1.0.8). Chromium-specific features may differ.
 
 <details>
 <summary>Install or update an unpacked Chromium build</summary>
